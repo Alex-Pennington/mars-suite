@@ -1,4 +1,4 @@
-# MARSCOM APP — MARS Amateur Radio Communication Appliance
+# MARSCOM APP — Modular Amateur Radio Station Communications Appliance
 
 Open-source HF digital station software for Military Auxiliary Radio System (MARS) operations: ALE, MIL-STD-188-110A data and digital voice, on one appliance.
 
