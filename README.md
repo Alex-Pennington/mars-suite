@@ -9,9 +9,20 @@ Open-source HF digital station software for Military Auxiliary Radio System (MAR
 
 ---
 
+## How to get a station (alpha)
+
+1. **Sign up** at [marscom.app](https://marscom.app). Check [Supported devices](https://marscom.app/devices) first.
+2. **Use a spare device.** A Raspberry Pi or a PC kept just for the station. Never your everyday computer.
+3. **Set it up from your status page.** Once you are approved, your page on marscom.app gives you one setup step for your device. On a Raspberry Pi it is a file for the SD card; the first boot does the rest.
+4. **Nothing else to change.** The station connects out to us through its own tunnel. Nothing connects in, and you change nothing on your router.
+5. **We run the checks.** We test the station from our side, and the results appear on your status page.
+
+---
+
 ## Report a problem or ask a question
 
-All questions and bug reports go in **[mars-suite issues](https://github.com/Alex-Pennington/mars-suite/issues)** — one place, whatever part of the station it is about. Please don't open issues in the other repositories.
+- **Public:** questions and bug reports go in **[mars-suite issues](https://github.com/Alex-Pennington/mars-suite/issues)**: one place, whatever part of the station it is about. Please don't open issues in the other repositories. You need a GitHub account.
+- **Private:** alpha testers can also write to us from their status page on [marscom.app](https://marscom.app).
 
 ---
 
@@ -21,7 +32,7 @@ All questions and bug reports go in **[mars-suite issues](https://github.com/Ale
 |------------|------------|
 | [**mars-suite**](https://github.com/Alex-Pennington/mars-suite) | This page. The index, and the one place for issues. Releases will be published here. |
 | **greybeard-ale** | The station: ALE scan and link, 110A/110D modems, Codec2 voice, the operator kiosk, deploy tools. Public release planned. |
-| [**phoenix_nest_mars**](https://github.com/Alex-Pennington/phoenix_nest_mars) | Appliance core: the station's message core (Communications Processor), Station Mapper Linux, propagation. Current work is on branch [`feat/appliance-core`](https://github.com/Alex-Pennington/phoenix_nest_mars/tree/feat/appliance-core). |
+| [**phoenix_nest_mars**](https://github.com/Alex-Pennington/phoenix_nest_mars) | The station's message core: message store, precedence queue, retries and acks. Current work is on branch [`feat/appliance-core`](https://github.com/Alex-Pennington/phoenix_nest_mars/tree/feat/appliance-core). |
 | [**gale-web-tutorials**](https://github.com/Alex-Pennington/gale-web-tutorials) | Operator tutorials for the station kiosk. |
 | [**phoenix-wwv**](https://github.com/Alex-Pennington/phoenix-wwv) | WWV/WWVH time-signal detection, used for station timing. |
 | [**openALE**](https://github.com/Alex-Pennington/openALE) | Fork of [dl3hc/openALE](https://github.com/dl3hc/openALE), used by the station for ALE receive. openALE began as a fork of PC-ALE (below). |
@@ -41,60 +52,13 @@ These repositories are where the work started. They are kept for history; curren
 
 ## Earlier work
 
-Earlier public repositories from this project, no longer part of the station:
+Earlier public repositories from this project, no longer part of the station. They are archived (read-only).
 
 - [brain_core](https://github.com/Alex-Pennington/brain_core): TCP wrapper around the Brain reference modem, for cross-modem testing
-- [phoenix_sdr](https://github.com/Alex-Pennington/phoenix_sdr): original SDR monolith, archived and split into the phoenix-* repos below
+- [phoenix_sdr](https://github.com/Alex-Pennington/phoenix_sdr): original SDR monolith, split into the phoenix-* repos below
 - [phoenix-kiss-fft](https://github.com/Alex-Pennington/phoenix-kiss-fft), [phoenix-sdr-core](https://github.com/Alex-Pennington/phoenix-sdr-core), [phoenix-waterfall](https://github.com/Alex-Pennington/phoenix-waterfall), [phoenix-sdr-net](https://github.com/Alex-Pennington/phoenix-sdr-net), [phoenix-sdr-utils](https://github.com/Alex-Pennington/phoenix-sdr-utils), [phoenix-reference-library](https://github.com/Alex-Pennington/phoenix-reference-library): the December 2025 Phoenix SDR suite
 - [MARS_GIS](https://github.com/Alex-Pennington/MARS_GIS): QGIS project and Python scripts for FEMA region maps
 - [MARS-History-Project](https://github.com/Alex-Pennington/MARS-History-Project): SME interview system for knowledge capture
-
----
-
-## Development Cost Tracking
-
-This project was developed using AI-assisted coding tools. In the interest of transparency, here's the running cost breakdown:
-
-### Subscription Costs (3 months: Oct-Dec 2025)
-
-| Subscription | Monthly | 3 Months |
-|--------------|---------|----------|
-| Claude Max | $100 | $300 |
-| GitHub Copilot | $50 | $150 |
-| **Subtotal** | | **$450** |
-
-### API/Usage Costs by Component
-
-| Component | Repository | Cost | Notes |
-|-----------|------------|------|-------|
-| **Pennington Modem Core** | pennington_m110a_demod | $150 | Full 110A implementation, 12 modes |
-| **Phoenix SDR Suite** | phoenix-* repos | $75 | SDR interface, WWV detection, waterfall |
-| **Brain Core Wrapper** | brain_core | $20 | TCP/IP wrapper for reference modem |
-| **HF Channel Simulator** | (in modem repo) | $5 | Watterson model, CCIR presets |
-| **Subtotal** | | **$250** | |
-
-### Total Investment
-
-| Category | Amount |
-|----------|--------|
-| Subscriptions (3 months) | $450 |
-| API/Usage Costs | $250 |
-| **Grand Total** | **$700+** |
-
-### What AI Does vs. Human Expertise
-
-**AI accelerates:**
-- Boilerplate code generation
-- Documentation drafting
-- Algorithm implementation from specifications
-- Code refactoring and test generation
-
-**Human expertise required:**
-- MIL-STD-188-110A domain knowledge (AI doesn't know this standard)
-- Architecture decisions and design choices
-- Validation against real RF signals
-- Integration with existing MARS infrastructure
-- 35 years of programming experience directing the work
 
 ---
 
