@@ -4,7 +4,7 @@ Open-source HF digital station software for the Amateur Radio Service: ALE, MIL-
 
 **Start here: [marscom.app](https://marscom.app)** — what the appliance is, alpha sign-up, supported devices, roadmap, tutorials.
 
-**Developer:** Alex Pennington (KY4OLB, formerly AAR4TE / NNN0VO)  
+**Developer:** Alex Pennington (KY4OLB, formerly AAR4TE / NNN0VOC)  
 **Contact:** projects@organicengineer.com
 
 ---
