@@ -68,7 +68,7 @@ See the LICENSE file in each repository.
 
 ## Acknowledgments
 
-- **Steve Hajducek (N2CKH)** — MS-DMT, MARS-ALE, Chief Navy MARS staff for ALE/MIL-STD development, introduction to this project space
+- **Steve Hajducek (N2CKH)** — MS-DMT, MARS-ALE, Chief Army MARS staff for ALE/MIL-STD development, introduction to this project space
 - **Charles Brain (G4GUO)** — brain_core reference implementation, PC-ALE, cross-modem interoperability validation
 - **David Mills** — NTP driver36 architecture that inspired WWV detection design
 - The MARS community
