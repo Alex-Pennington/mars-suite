@@ -31,7 +31,7 @@ Open-source HF digital station software for the Amateur Radio Service: ALE, MIL-
 | Repository | What it is |
 |------------|------------|
 | [**mars-suite**](https://github.com/Alex-Pennington/mars-suite) | This page. The index, and the one place for issues. Releases will be published here. |
-| **greybeard-ale** | The station: ALE scan and link, 110A/110D modems, Codec2 voice, the operator kiosk, deploy tools. Public release planned. |
+| [**greybeard-ale-public**](https://github.com/Alex-Pennington/greybeard-ale-public) | The station: ALE scan and link, 110A/110D modems, Codec2 voice, the operator kiosk, deploy tools. |
 | [**phoenix_nest_mars**](https://github.com/Alex-Pennington/phoenix_nest_mars) | The station's message core: message store, precedence queue, retries and acks. Current work is on branch [`feat/appliance-core`](https://github.com/Alex-Pennington/phoenix_nest_mars/tree/feat/appliance-core). |
 | [**gale-web-tutorials**](https://github.com/Alex-Pennington/gale-web-tutorials) | Operator tutorials for the station kiosk. |
 | [**phoenix-wwv**](https://github.com/Alex-Pennington/phoenix-wwv) | WWV/WWVH time-signal detection, used for station timing. |
