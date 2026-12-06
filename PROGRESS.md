@@ -50,4 +50,4 @@ Session: github-profile-presence-review (GitHub presence clean-up for MARSCOM AP
 - saga's mars-suite main is behind GitHub main. It still sits at the scaffold commit. Filed as mars-suite#12.
 - gale-web-tutorials: `npm ci` fails on an esbuild peer conflict (vite 8 wants esbuild 0.27+). This was there before the clean-up. It is for the repo's owner. Filed as gale-web-tutorials#5.
 - phoenix_nest_mars: main is 475 commits behind feat/appliance-core. The appliance-core docs (quick-start, api) are stale. Both are the ALE agent's. Filed as phoenix_nest_mars#41.
-- greybeard-ale goes public as a new clean-history repo, without the original MELPe code. No owner and no date yet. Filed as mars-suite#13.
+- greybeard-ale goes public as a new clean-history repo, without the original MELPe code. Owned by tyr-ale-orchestrator-public-1206-1311 from 2026-12-06; mars-suite#13 closed on that handover.
