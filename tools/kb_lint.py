@@ -24,9 +24,12 @@ FREQ_UNIT_RE = re.compile(r"(?<![\w.])\d[\d,]*(?:\.\d+)?\s*(?:[kKMG]?Hz)\b", re.
 FREQ_DOT_RE = re.compile(r"(?<![\w.])\d{1,3}\.\d{3,6}(?!\d|\.\d)")
 CHANNEL_RE = re.compile(r"\b(?:channel|chan|ch)\b[\s#:.-]*(?:index|id|no\.?|number)?[\s#:.-]*\d+", re.I)
 
-# Call-sign-shaped: 1-2 letters, a digit, 1-4 letters (W1AW, G4GUO, AL0R),
-# or a digit-first prefix (4X4AB). N0CALL is the one allowed example.
-CALL_RE = re.compile(r"\b(?:[A-Z]{1,2}\d[A-Z]{1,4}|\d[A-Z]{1,2}\d[A-Z]{1,3})\b")
+# Call-sign-shaped: 1-2 letters, a digit, 1-4 letters (QX1QQ, QX4QQ, QX0QQ),
+# or a digit-first prefix (4X4AB). An optional SSID follows: a bare digit
+# (QX1QQ7), -N or /N (QX1QQ-7, QX1QQ/7), up to two digits (0-15). The call
+# itself is group "call". N0CALL is the one allowed example, with or without
+# an SSID.
+CALL_RE = re.compile(r"\b(?P<call>[A-Z]{1,2}\d[A-Z]{1,4}|\d[A-Z]{1,2}\d[A-Z]{1,3})(?:[-/]?\d{1,2})?\b")
 CALL_ALLOWED = {"N0CALL"}
 
 KEY_WORDS = (
@@ -148,7 +151,7 @@ def check_forbidden(text):
             if ch:
                 problems.append("line %d: channel index next to a frequency ('%s')" % (n, ch.group(0).strip()))
         for m in CALL_RE.finditer(line):
-            if m.group(0) not in CALL_ALLOWED:
+            if m.group("call") not in CALL_ALLOWED:
                 problems.append("line %d: call-sign-shaped token '%s'" % (n, m.group(0)))
         for pat, label in KEY_WORDS:
             km = re.search(pat, line, 0 if pat == r"\bCRYPTO\b" else re.I)
