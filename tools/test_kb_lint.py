@@ -1,3 +1,4 @@
+# Test calls are made up; never use a real call sign in this public repo.
 """Tests for tools/kb_lint.py. Run: python3 -m unittest tools/test_kb_lint.py -v"""
 import sys
 import tempfile
@@ -101,11 +102,11 @@ class ForbiddenTests(unittest.TestCase):
         self.flagged("1. Channel 5 is 7.1020.", "channel index")
 
     def test_call_sign(self):
-        self.flagged("1. Ask W1AW.", "call-sign")
+        self.flagged("1. Ask QX1QQ.", "call-sign")
 
     def test_call_sign_other_shapes(self):
-        self.flagged("1. Ask G4GUO.", "call-sign")
-        self.flagged("1. Ask AL0R.", "call-sign")
+        self.flagged("1. Ask QX4QQ.", "call-sign")
+        self.flagged("1. Ask QX0QQ.", "call-sign")
 
     def test_n0call_allowed(self):
         self.assertEqual(kb_lint.lint_text(bad("1. Sign up.", "1. Use N0CALL as the example.")), [])

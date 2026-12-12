@@ -24,9 +24,9 @@ FREQ_UNIT_RE = re.compile(r"(?<![\w.])\d[\d,]*(?:\.\d+)?\s*(?:[kKMG]?Hz)\b", re.
 FREQ_DOT_RE = re.compile(r"(?<![\w.])\d{1,3}\.\d{3,6}(?!\d|\.\d)")
 CHANNEL_RE = re.compile(r"\b(?:channel|chan|ch)\b[\s#:.-]*(?:index|id|no\.?|number)?[\s#:.-]*\d+", re.I)
 
-# Call-sign-shaped: 1-2 letters, a digit, 1-4 letters (W1AW, G4GUO, AL0R),
+# Call-sign-shaped: 1-2 letters, a digit, 1-4 letters (QX1QQ, QX4QQ, QX0QQ),
 # or a digit-first prefix (4X4AB). An optional SSID follows: a bare digit
-# (W1AW7), -N or /N (W1AW-7, W1AW/7), up to two digits (0-15). The call
+# (QX1QQ7), -N or /N (QX1QQ-7, QX1QQ/7), up to two digits (0-15). The call
 # itself is group "call". N0CALL is the one allowed example, with or without
 # an SSID.
 CALL_RE = re.compile(r"\b(?P<call>[A-Z]{1,2}\d[A-Z]{1,4}|\d[A-Z]{1,2}\d[A-Z]{1,3})(?:[-/]?\d{1,2})?\b")
