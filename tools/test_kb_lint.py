@@ -110,6 +110,35 @@ class ForbiddenTests(unittest.TestCase):
     def test_n0call_allowed(self):
         self.assertEqual(kb_lint.lint_text(bad("1. Sign up.", "1. Use N0CALL as the example.")), [])
 
+    # The calls in the SSID tests below are made up: Q and X prefixes that
+    # are not issued amateur prefixes. Never use a real call sign here.
+    def test_call_trailing_digit(self):
+        self.flagged("1. Ask QX9QQ7.", "call-sign")
+        self.flagged("1. Ask QX9QQ15.", "call-sign")
+
+    def test_call_trailing_digit_reports_whole_token(self):
+        self.flagged("1. Ask QX9QQ15.", "'QX9QQ15'")
+
+    def test_call_ssid_dash(self):
+        self.flagged("1. Ask QX9QQ-7.", "'QX9QQ-7'")
+        self.flagged("1. Ask QX9QQ-15.", "'QX9QQ-15'")
+
+    def test_call_ssid_slash(self):
+        self.flagged("1. Ask QX9QQ/7.", "'QX9QQ/7'")
+        self.flagged("1. Ask QX9QQ/15.", "'QX9QQ/15'")
+
+    def test_digit_first_call_ssid(self):
+        self.flagged("1. Ask 4QX4QQ7.", "'4QX4QQ7'")
+        self.flagged("1. Ask 4QX4QQ-3.", "'4QX4QQ-3'")
+
+    def test_n0call_with_ssid_allowed(self):
+        for form in ("N0CALL-7", "N0CALL/7", "N0CALL7", "N0CALL-15"):
+            self.assertEqual(kb_lint.lint_text(bad("1. Sign up.", "1. Use " + form + ".")), [], form)
+
+    def test_plain_tokens_with_digits_pass(self):
+        ok = "1. Use RSP2, FT857D, ACP127, T1 and H1 at 22.3 on Linux."
+        self.assertEqual(kb_lint.lint_text(bad("1. Sign up.", ok)), [])
+
     def test_key_words(self):
         for phrase in ("Load the key tape.", "Copy the key file.", "The roster is kept.", "See the net schedule."):
             self.flagged("1. " + phrase, "forbidden word")
