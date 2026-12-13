@@ -1,0 +1,958 @@
+=== page 1 ===
+                                                                   AM 5-203
+
+
+
+
+                BASIC ELECTRONICS,
+                    GROUNDING
+                                  AND
+                            BONDING
+
+
+
+                      November 2011
+                            Version 2, July 2013
+
+
+
+
+DISTRIBUTION RESTRICTION:      Approved for public release. Distribution is unlimited \
+
+
+
+
+             DEPARTMENT OF THE ARMY
+         MILITARY AUXILIARY RADIO SYSTEM
+        FORT HUACHUCA ARIZONA 85613-7070
+
+=== page 2 ===
+AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+
+       This Page Intentionally Left Blank
+
+
+
+
+                         A
+
+=== page 3 ===
+                            AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+                                              CHANGE PAGE
+                                                INSERT LATEST CHANGED PAGES. DISTROY SUPERSEDED PAGES
+LIST OF EFFECTIVE PAGES                         NOTE         The portion of this text effected by the changes is indicated by a
+                                                             vertical line in the outer margins of the page. Changes to illustrations
+                                                             are indicated by shaded or screened areas or by miniature pointing
+                                                             hands.
+
+
+
+      Changes of issue for original and changed pages are:
+      ORIGIONAL……….0………………….
+      Version 1………..ALL
+      Version 2 ………ALL
+
+
+
+
+Page                     Change             Page                               Change     Page                                Change
+ NO.                       No.              NO.                                 No.       No.                                  No.
+Title – ………………………………………….0
+1-1 –- ……………………………………….0
+
+Title – ………………………………………….1
+1-1 –6-2 ……………………………………….1
+
+All – …………………………………………….2
+
+
+
+
+                                        *Zero in this column indicates an original page
+A                Change 0                                                                                                    US Army
+
+      2.        RETAIN THIS NOTICE AND INSERT BEFORE TABLE OF CONTENTS.
+      3.        Holders of this document will verify that page changes and additions indicated above have been entered.
+      This notice page will be retained as a check sheet. This issuance, together with appended pages, is a separate
+      publication. Each notice is to be retained by the stocking points until the standard is completely revised of canceled.
+
+
+
+
+                                                                A
+
+=== page 4 ===
+           AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+
+                  This Page Intentionally Left Blank
+
+
+
+
+Ver. 1.0                                                          i
+
+=== page 5 ===
+                            AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+                                          CONTENTS
+1     GROUNDING, BONDING AND LIGHTNING:....................................................... 1-1
+    1.1 GENERAL: ................................................................................................. 1-1
+    1.2 GROUNDING: .............................................................................................. 1-1
+    1.3 BONDING: ................................................................................................. 1-1
+      1.3.1 Role of Bonding: .................................................................................. 1-1
+      1.3.2 Bonding Objectives: .............................................................................. 1-2
+      1.3.3 Effects of Poor Bonds:............................................................................ 1-2
+      1.3.4 Importance of Bonding: .......................................................................... 1-2
+2     LIGHTNING ......................................................................................... 2-1
+    2.1    INTRODUCTION: ........................................................................................... 2-1
+    2.2    PHENOMENOLOGY OF LIGHTNING:.......................................................................... 2-1
+    2.3    NONCONVENTIONAL SYSTEMS: ............................................................................. 2-2
+3     LIGHTNING RODS .................................................................................. 3-1
+    3.1    DOWN-CONDUCTORS: ..................................................................................... 3-1
+4     TRANSIENTS AND SURGES:........................................................................ 4-1
+5     THE UFER GROUND SYSTEM ...................................................................... 5-3
+    5.1 INTRODUCTION: ........................................................................................... 5-3
+    5.2 BASIC CONNECTIONS: ..................................................................................... 5-4
+    5.3 TYPICAL SYSTEM INSTALLATION: ........................................................................... 5-2
+      5.3.1 REBAR Footing INSTALLATION: .................................................................. 5-2
+      5.3.2 System of Connecting REBAR in a Floor: ...................................................... 5-2
+      5.3.3 Ground Bus (bar) Connection: .................................................................. 5-2
+      5.3.4 Ground Plate Connection: ....................................................................... 5-3
+    5.4 SUGGESTED METHODS OF SUPPORT AND INSTALLATION: .................................................... 5-4
+6     UFER SYSTEM FOR TOWER GROUNDING ......................................................... 6-5
+7     GROUND RODS: .................................................................................... 7-1
+8     EXOTHERMIC WELDING ........................................................................... 8-1
+    8.1    PROPERTIES: .............................................................................................. 8-2
+    8.2    APPLICATIONS ............................................................................................. 8-2
+
+
+
+
+Ver. 1.0                                                                                                               ii
+
+=== page 6 ===
+           AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+
+              This Page Intentionally Left Blank
+
+
+
+
+Ver. 1.0                                                          iii
+
+=== page 7 ===
+                       AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+REFERENCES:
+
+                                NS PUBLICATIONS (ACP):
+           ACP - 121 - Communications Instruction, General
+           ACP - 124 - Radiotelegraph Procedures
+           ACP - 125 - Radiotelephone Procedures
+           ACP - 126 - Communications Instructions – Radio Teletypewriter
+           ACP - 131 - Communications Instructions Operating Signals
+
+US ARMY REGULATIONS
+           1.    AR 25-6 - Military Auxiliary Radio System (MARS) and Amateur Radio Program
+
+US ARMY FM/TM MANUALS AND HANDBOOKS
+           1.   FM 6-02.52     Tactical Radio Operations
+           2.   TM 5-811-3     Electrical Design, Lightning and Static Electricity Protection
+           3.   TM 5-682       Facilities Engineering Electrical Facilities Safety
+           4.   TM 5-690       Grounding and Bonding in Command, Control, Communications,
+                               Computer, Intelligence, Surveillance, and Reconnaissance (C4ISR)
+                               Facilities
+           5. TM 11-661        Electrical Fundamentals, Direct Current
+           6. TM-664           Basic Theory and Use of Electronic Test Equipment
+
+US ARMY HANDBOOKS
+           1. MIL-HDBK 1857 - Grounding, Bonding and Shielding Design Practices
+
+US ARMY MARS DOCUMENTS
+           1. AM 5-201         Basic Electronics, DC Circuit Analysis
+           2. AM 5-202         Basic Electronics, AC Circuit Analysis
+           3. AM 5-206         Basic Electronics, Power Supplies and Regulators
+           4. AM 5-266         System Fundamentals – Circuit testing Methods
+           5. AM 5-267         System Fundamentals - Advanced AC Circuits
+           6. AM 5-299         Charts Equations and Data Tables
+
+COMMERCIAL REFERENCES
+           1. Standard Handbook for Electrical Engineers - McGraw Hill Publishing Co.
+
+Contributors
+This document has been produced by the Army MARS Technical Writing Team under the authority
+of: Army MARS HQ, Ft Huachuca, AZ. The following individuals are subject matter experts who
+made significant contributions to this document.
+
+           William P Hand,
+
+
+
+
+Ver. 1.0                                                                                          i
+
+=== page 8 ===
+                    AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+ACRONYMS AND ABBREVIATIONS:
+
+           Abbreviations             Definition
+
+           AM              Amplitude Modulated
+           ANCS            Alternate Net Control Station
+           APC             Allied Communications Publication
+           AR              Army Regulation
+           BT              Break
+           C               Celsius
+           CCTV            Closed Circuit Television
+           COMSEC          Communication Security
+           CK              Check the count of words
+           CW              Continuous Wave (Morse Code)
+           DoD             Department of Defense
+           DoT             U.S. Department of Transportation
+           DTG             Date Time Group
+           ECOM            Emergency Communications
+           EPA             Environmental Protection Agency
+           F               Fahrenheit
+           FOUO            Official Use Only
+           FM                   1. Frequency modulated
+                                2. From
+                                3. Field Manual
+
+           GHz             Gigahertz 1,000,000 Hertz
+           HVAC            High Voltage AC
+           HM              Hazardous Materials
+           Hz              Hertz, one cycle per second
+           KA              Kilo Amperes (1,000 amperes)
+           KHz             Kilohertz, 1,000 Hertz
+           L               Length
+           LAN             Local Area Network
+           MF              Field Manual
+           MHz             Megahertz, 1,000,000 Hertz
+           MIL             Military
+           MSDS            Material Safety Data Sheets
+
+
+
+
+Ver. 1.0                                                                   1-ii
+
+=== page 9 ===
+                      AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+1      GROUNDING, BONDING AND LIGHTNING
+1.1    GENERAL:
+Grounds can solve problems, however if the grounds are not correctly done, they can cause serious
+problems. Unsafe lightning protection, added noise, ground loops etc.
+
+1.2    GROUNDING:
+A grounding system must address low earth impedance as well as low resistance. A spectral study of
+lightning's typical impulse reveals both a high and low frequency content. The high frequency is
+associated with an extremely fast rising "front" on the order of 10 microseconds to peak current.
+The lower frequency component resides in the long, high energy "tail" or follow-on current in the
+impulse. The grounding system appears to the lightning impulse as a transmission line where wave
+propagation theory applies. (Reference TM 5-811-3)
+
+A single point grounding system is achieved when all equipment within the structure(s) are
+connected to a master bus bar which in turn is bonded to the external grounding system at one
+point only. Earth loops and differential rise times must be avoided. The grounding system should be
+designed to reduce ac impedance and dc resistance. The shape and dimension of the earth
+termination system is more important a specific value of the earth electrode. The use of
+counterpoise or "crow's foot" radial techniques can lower impedance as they allow lightning energy
+to diverge as each buried conductor shares voltage gradients. Ground rings around structures are
+useful. They should be connected to the facility ground. Exothermic (welded) connectors are
+recommended in all circumstances.
+
+Cathodic reactance should be considered during the site analysis phase. Man-made earth additives
+and backfills are useful in difficult soils circumstances: they should be considered on a case-by-case
+basis where lowering grounding impedances are difficult and/or expensive by traditional means.
+Regular physical inspections and testing should be a part of an established preventive maintenance
+program.
+1.3    BONDING:
+1.3.1 ROLE OF BONDING:
+Bonding refers to the process by which a low impedance path for the flow of an electric current is
+established between two metallic objects. In any realistic electronic system, whether it is only one
+piece of equipment or an entire facility, numerous interconnections between metallic objects must
+be made in order to minimize electric shock hazards, provide lightning protection; establish
+references for electronic signals, etc. Ideally, each of these interconnections should be made so
+that the mechanical and electrical properties of the path are determined by the connected
+members and not by the interconnection junction.
+
+Further, the joint must maintain its properties over an extended period of time in order to prevent
+progressive degradation of the degree of performance initially established by the interconnection.
+
+Bonding is concerned with those techniques and procedures necessary to achieve a mechanically
+strong, low impedance interconnection between metal objects and to prevent the path thus
+established from subsequent deterioration through corrosion or mechanical looseness.
+
+
+
+
+Ver. 2.0                                                                                           1-1
+
+=== page 10 ===
+                      AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+1.3.2 BONDING OBJECTIVES:
+In terms of the results to be achieved, bonding is necessary for the:
+       1. Protection of equipment and personnel from the hazards of lightning discharges
+       2. Establishment of fault current return paths
+       3. Establishment of homogeneous and stable paths for signal currents
+       4. Minimization of RF potentials on enclosures and housings
+       5. Protection of personnel from shock hazards arising from accidental power ground
+       6. Prevention of static charge accumulation.
+1.3.3 EFFECTS OF POOR BONDS:
+With proper design and implementation, bonds minimize differences in potential between points
+within the fault protection, signal reference, shielding, and lightning protection networks of an
+electronic system. Poor bonds, however, lead to a variety of hazardous and interference producing
+situations.
+
+For example, loose connections in ac power lines can produce unacceptable voltage drops at the
+load, and the heat generated by the load current through the increased resistance of the poor joint
+can be sufficient to damage the insulation of the wires which may produce a power line fault or
+develop a fire hazard or both. Loose or high impedance joints in signal lines are particularly
+annoying because of intermittent signal behavior such as decreases in signal amplitude, increases in
+noise level, or both. Poor joints in lightning protection networks can be particularly dangerous. The
+high current of a lightning discharge may generate several thousand volts across a poor joint.
+
+Degradation in system performance from high noise levels is frequently traceable to poorly bonded
+joints in circuit returns and signal referencing networks. As noted previously, the reference network
+provides low impedance paths for potentially incompatible signals. Poor connections between
+elements of the reference network increase the resistance of the current paths. The voltages
+developed by the currents flowing through these resistances prevent circuit and equipment signal
+references from being at the same reference potential.
+
+Poor bonds in the presence of high-level RF fields, such as those in the immediate vicinity of high
+powered transmitters, can produce a particularly troublesome type of interference. Poorly bonded
+joints have been shown to generate cross modulation and other mix products when irradiated by
+two or more high level signals. Some metal oxides are semiconductors and behave as nonlinear
+devices to provide the mixing action between the incident signals. Interference thus generated can
+couple into nearby susceptible equipment.
+1.3.4 IMPORTANCE OF BONDING:
+Bonding is also important to the performance of other interference control measures. For example,
+adequate bonding of connector shells to equipment enclosures is essential to the maintenance of
+the integrity of cable shields and to the retention of the low loss transmission properties of the
+cables. The careful bonding of seams and joints in EM shields is essential to the achievement of a
+high degree of shielding effectiveness. Interference reduction components and devices also must be
+well bonded for optimum performance.
+
+
+
+
+Ver. 2.0                                                                                          1-2
+
+=== page 11 ===
+                      AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+2      LIGHTNING
+2.1    INTRODUCTION:
+Lightning is a capricious, random and unpredictable event. Its' physical characteristics include
+current levels sometimes in excess of 400 KA, temperatures to 50,000 F., and speeds approaching
+one third the speed of light. Globally, some 2000 on-going thunderstorms cause about 100 lightning
+strikes to earth each second. USA insurance company information shows one homeowner's damage
+claim for every 57 lightning strikes. Data about commercial, government, and industrial lightning-
+caused losses is not available. Annually in the USA lightning causes more than 26,000 fires with
+damage to property (NFPA estimates) in excess of $5-6 billion. (Reference TM 5-811-3)
+2.2    PHENOMENOLOGY OF LIGHTNING:
+The phenomenology of lightning strikes to earth, as presently understood, follows an approximate
+behavior:
+
+           1.     The downward Leaders from a thundercloud pulse towards earth seeking out
+                  active electrical ground targets.
+
+           2.     Ground-based objects (fences, trees, blades of grass, corners of buildings,
+                  people, lightning rods, etc., etc.) emit varying degrees of electric activity during
+                  this event. Upward Streamers are launched from some of these objects. A few
+                  tens of meters off the ground, a "collection zone" is established according to the
+                  intensified local electrical field.
+
+           3.     Some Leader(s) likely will connect with some Streamer(s). Then, the "switch" is
+                  closed and the current flows. We see lightning.
+
+           4.     Lightning effects can be direct and/or indirect. Direct effects are from resistive
+                  (ohmic) heating, arcing and burning. Indirect effects are more probable. They
+                  include capacitive, inductive and magnetic behavior. Lightning "prevention" or
+                  "protection" (in an absolute sense) is impossible. A diminution of its
+                  consequences, together with incremental safety improvements, can be obtained
+                  by the use of a holistic or systematic hazard mitigation approach, described
+                  below in generic terms.
+
+Thunderstorms supply electrons back to earth by an opposite electron potential gradient of perhaps
+10 kilovolts per meter within a thundercloud. This feedback forms a potential difference of from 10
+to 100 megavolts in a single discharge between the center of a cloud and earth. These lightning
+discharges carry currents varying from 10 to 345 kiloamperes to earth at an average rate of 100
+times per second with duration of less than ½ second per flash. Each flash consists of up to 40
+separate strokes, Each stroke of lightning lasting for this brief instant releases about 250 kilowatt
+hours of energy-enough to operate a 100-watt light bulb continuously for more than three months
+at the rated voltage of the lamp. Stroke appears to move in opposite directions, but lightning is not
+an alternating current, since the transferred electrical recharge current moves back to earth.
+
+
+
+
+Ver. 2.0                                                                                           2-1
+
+=== page 12 ===
+                      AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+2.3    NONCONVENTIONAL SYSTEMS:
+Nonconventional and unacceptable systems include the so-called dissipation array, and those using
+radioactive lightning rods, radioactive lightning rods have been proven less effective than passive
+air terminals in storm situations. These systems have not been recognized by NFPA or UL. Use of
+these systems will not be permitted unless specifically approved by the appropriate using agency.
+
+
+
+
+Ver. 2.0                                                                                        2-2
+
+=== page 13 ===
+                      AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+3      LIGHTNING RODS
+In Franklin's day, lightning rods conducted current away from buildings to earth. Lightning rods, now
+known as air terminals, are believed to send Streamers upward at varying distances and times
+according to shape, height and other factors. Different designs of air terminals may be employed
+according to different protection requirements. For example, the utility industry prefers overhead
+shielding wires for electrical substations. In some cases, no use whatsoever of air terminals is
+appropriate (example: munitions bunkers). Air terminals do not provide for safety to modern
+electronics within structures. (Reference TM 5-811-3)
+
+Air terminal design may alter Streamer behavior. In equivalent e-fields, a blunt pointed rod is seen
+to behave differently than a sharp pointed rod. Faraday Cage and overhead shield designs produce
+yet other effects. Air terminal design and performance is a controversial and unresolved issue.
+Commercial claims of the elimination of lightning deserve a skeptical reception. Further research
+and testing is on-going in order to understand more fully the behavior of various air terminals.
+3.1    DOWN-CONDUCTORS:
+Down-conductors should be installed in a safe manner through a known route, outside of the
+structure. They should not be painted, since this will increase impedance. Gradual bends (min.
+eight inch radius) should be adopted to avoid flashover problems. Building steel may be used in
+place of down-conductors where practical as a beneficial part of the earth electrode subsystem.
+(Reference TM 5-811-3)
+
+
+
+
+Ver. 2.0                                                                                          3-1
+
+=== page 14 ===
+           AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+
+                               NOTES
+
+
+
+
+Ver. 2.0                                                          3-2
+
+=== page 15 ===
+                      AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+4      TRANSIENTS AND SURGES:
+Ordinary fuses and circuit breakers are not capable of dealing with lightning-induced transients.
+Lightning protection equipment may shunt current, block energy from traveling down the wire,
+filter certain frequencies, clamp voltage levels, or perform a combination of these tasks. Voltage
+clamping devices capable of handling extremely high amperages of the surge, as well as reducing
+the extremely fast rising edge (dv/dt and di/dt) (the durative of voltage with respect to time and
+the durative of current with respect to time) of the transient are recommended. Adopting a fortress
+defense against surges is prudent: protect the main panel (AC power) entry first; then also protect
+all relevant secondary distribution panels. Individually protect all valuable plug-in devices such as
+process control instrumentation, computers, printers, fire alarms, data recording & SCADA
+equipment, etc.
+
+Further, protect incoming and outgoing data and signal lines. Protect electric devices which serve
+the primary asset such as well heads, remote security alarms, CCTV cameras, high mast lighting,
+etc. HVAC vents which penetrates one structure from another should not be ignored as possible
+troublesome electrical pathways. (Reference TM 5-811-3)
+
+If you do not purchase over the counter surge protectors you can protect each outlet as shown in
+Figure 4-1. The MOVs shown are 250 volt AC range devices. This will protect ageist almost all but
+direct lightning strikes. A direct strike will overwhelm anything made by man.
+
+
+
+
+                                           Figure 4-1
+                                   MOV Outlet Surge Protection
+
+
+
+
+Ver. 2.0                                                                                         4-1
+
+=== page 16 ===
+           AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+
+                               NOTES
+
+
+
+
+Ver. 2.0                                                          4-2
+
+=== page 17 ===
+                       AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+5        THE UFER GROUND SYSTEM
+5.1      INTRODUCTION:
+The term “Ufer” grounding is named after a consultant working for the US Army during World War
+II. The technique Mr. Ufer came up with was necessary because the site needing grounding had no
+underground water table and little rainfall. The desert site was a series of bomb storage vaults in
+the area of Flagstaff, Arizona. The principle of the Ufer ground is simple, it is very effective and
+inexpensive to install during new construction. The Ufer ground takes advantage of concrete’s
+properties to good advantage. Concrete absorbs moisture quickly and looses moisture very slowly.
+The mineral properties of concrete (lime and others) and their inherent pH mean concrete has a
+supply of ions to conduct current. The soil around concrete becomes “doped” by the concrete; as a
+result, the pH of the soil rises and reduces what would normally be 1000 ohm meter soil conditions
+(hard to get a good ground). The moisture present, (concrete gives up moisture very slowly), in
+combination with “doped” soil, make a good conductor for electrical energy or lightning currents.
+
+Ufer ground techniques can be used in building footers, concrete floors, radio and television
+towers, tower guy wire anchors, light poles, etc. Copper wire does not function well as a “Ufer”
+ground due to the pH factor of concrete (+7pH is common). The use of steel reinforcement as a
+“Ufer” ground works and concrete does not chip or flake as with copper. The use of copper wire
+tied to the reinforcement rods outside the concrete shows none of these problems.
+
+The minimum REBAR necessary to avoid concrete problems depends on:
+
+    1.     The type of concrete, its content, density, resistively, pH factor, etc
+    2.     Amount of concrete surface area in contact with the soil
+    3.     Soil resistively and ground water content
+    4.     Size and length of the reinforcement rod, wire, or plate
+    5.     Size of the lighting strike current
+
+Table 5-1 shows the conductivity of lightning current per foot of REBAR (reinforcement rod). Only
+the outside REBAR should be counted. REBAR in the center of the footer or foundation has little
+impact on this calculation. In trench footing, only the REBAR in the sides and bottom of the footer
+should be counted.
+
+                                            Table 5-1
+                       Conductivity of Lightning Current per foot of REBAR
+
+                      REBAR Diameter In Inches       Surge Amperes Per Foot
+                                  0.375                         3,400
+                                  0.500                         4,500
+                                  0.625                         5,500
+                                  0.750                         6,400
+                                  1.000                         8,150
+
+When bonded to the electrical ground, building steel, etc., the buildings reinforced floor and
+foundation become part of the building grounding system. The result is a much-improved grounding
+system with a very low overall resistance to earth reference.
+
+
+
+
+Ver. 2.0                                                                                         5-3
+
+=== page 18 ===
+                       AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+5.2    BASIC CONNECTIONS:
+The lower resistance of the Ufer grounding system can be explained by both the large diameter or
+cross section of the concrete as compared to a ground rod and the lower resistively of the concrete
+as compared to the earth. Concrete is hygroscopic (absorbs moisture from the surrounding earth).
+This aids in lowering the resistance, even in arid regions.
+
+Each point where a cable connects to REBAR and crosses or connects with any other REBAR should
+be exothermic welded (Reference Section 7.0) also known as CADWELD, together as shown in Figure
+5-1.
+
+
+
+
+                       A                                                 B
+           Cable Connections to REBAR                        REBAR-to-REBAR Connections
+
+
+
+
+                                                C
+                                     Cable-to-Rod Connections
+
+                                            Figure 5-1
+                                        REBAR Connections
+
+
+
+Ver. 2.0                                                                                        5-4
+
+=== page 19 ===
+                      AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+5.3    TYPICAL SYSTEM INSTALLATION:
+The following is a typical Ufer System grounding system. This system is normal for applications
+where the REBAR Mesh is used for the reference ground (SRG). The REBAR is embedded in the
+concrete floor with a standard System Ground bus attached that is mounted near the equipment
+needing the ground.
+5.3.1 REBAR FOOTING INSTALLATION:
+Reference the previous section for details of interconnecting the REBAR. When using #4 (½ inch)
+REBAR, the following minimums shall be followed if REBAR is used in footings and not in a Floor:
+
+   1. REBAR placed horizontally in bottom of footing per local code or as shown in Figure 5-2
+
+   2. Installed at center of footing and 3” from bottom.
+
+   4. Minimum of 4 substantial supports – equally spaced with braces not to extend at either end
+      more than 12”.
+
+
+
+
+                                           Figure 5-2
+                                   Placing REBAR in the Floor
+
+5.3.2 SYSTEM OF CONNECTING REBAR IN A FLOOR:
+An additional feature that can be accomplished using the Ufer Ground system is the use of floor
+REBAR grid as a good ground. This system allows the connection of ground bus at almost any point
+where the floor has a REBAR installed according to the previous section
+
+Additionally Ground Plates, as shown in Figure 5-3, may be placed at points anywhere in the REBAR
+system as required and interconnected for use as an Ufer Ground.
+5.3.3 GROUND BUS (BAR) CONNECTION:
+A Ground Bus, (Bar) is usually connected with a large mesh cable cadwelded to the REBAR along a
+wall, or in a rack of equipment, as shown in Figure 5-3.
+
+
+Ver. 2.0                                                                                          5-2
+
+=== page 20 ===
+                      AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+
+                                         Figure 5-3
+                       Typical Ground Bus and Ground Plate Installation
+
+5.3.4 GROUND PLATE CONNECTION:
+Another common method of connecting to the REBAR Ufer Ground System is through the use of a
+grounding Plate. An advantage of this method of connection is that the Ground Plate could well be
+placed in a small covered box mounted in the floor wherever it is thought that a ground even might
+be used in the future.
+
+A Ground Plate as shown in Figure 5-3, is simply a short rod it cadwelded to the REBAR with a
+Ground plate connection on the surface of the floor allowing a solid ground point at various places
+in the building. This Ground Plate assembly could then be attached as required to a machine or
+ground bus for other equipment requiring a good ground.
+
+
+
+
+Ver. 2.0                                                                                        5-3
+
+=== page 21 ===
+                    AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+5.4    SUGGESTED METHODS OF SUPPORT AND INSTALLATION:
+
+                                          NOTE
+           1.   UFER ground electrode must be securely supported to insure placement while
+                concrete is being poured
+
+           2.   REBAR Stakes may be used for support of UFER only when steel is sleeved/
+                enclosed with a piece of PVC conduit
+
+           3.   REBAR should be cleaned prior to use. It must be free of foreign material to
+                enable maximum conductivity.
+
+           4.   A maximum of 8” of REBAR should extend above plate
+
+           5.   When using #4 AWG bare copper conductor, the conductor shall be supported
+                every 30” or less and be properly tensioned to prevent sag when pouring
+                concrete. A minimum of 3” of concrete encasement
+
+
+
+
+Ver. 2.0                                                                                       5-4
+
+=== page 22 ===
+                      AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+6      UFER   SYSTEM FOR TOWER GROUNDING
+A Ufer grounding system can be used safely and effectively for your tower grounding system as
+shown in Figure 5-4. It is a common misconception to think that a lightning strike will blow up a
+concrete pad. However, consider first, a myth-perpetuating case of an improperly designed system
+where the tower leg "J"-bolts are imbedded directly into the concrete pad. In this case, due to the
+poor nature of the tower ground system, each of these J-bolts will actually share a significant
+amount of strike current which in turn will flow through the concrete. Since the surface area
+interface between the J-bolts and the concrete is small, the surge current density is very large.
+
+The corresponding heat generated by the energy transfer can turn the concrete moisture into steam
+and will likely crack the pad. We have only seen this happen once on a mountain top in the Nevada
+desert. However, a few poorly implemented occurrences can give a valuable technique a bad
+reputation.
+
+
+
+
+                                          Figure 5-4
+                           Typical Antenna Ufer Ground Connections
+
+
+
+
+Ver. 2.0                                                                                         6-5
+
+=== page 23 ===
+                       AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+If during construction, all of the REBAR in the concrete pad becomes an integral part of your
+ground system, the overall surge current density will be several orders of magnitude lower than the
+myth-perpetuating case above. With the surge current distributed over all of the REBAR there will
+be little to no opportunity to develop the temperatures necessary to vaporize the imbedded
+moisture. The pad will not crack. To successfully implement a Ufer ground system it is necessary to
+bond each of the independent pieces of REBAR together. This is best accomplished using an
+exothermic process. Failure to bond all elements of REBAR could allow for a spark gap between the
+unconnected elements and thus an opportunity for localized heating of the imbedded moisture. The
+electrically unified REBAR is connected to the tower leg with a pigtail as shown in the sketches.
+
+The subsurface radial lines, used with ground rods to further dissipate the strike energy, are also
+bonded to the REBAR. The Ufer ground, enhanced by the local earth resistance, will be lower due
+to the leaching of the concrete pH into the earth which in turn lowers its impedance. The better
+the ground system, the more current flows through the tower leg into the Ufer ground. Also, since
+the strike charge is all of the same polarity, it naturally wants to spread out. With the large surface
+area of the REBAR closer to the earth surface than the tower J-bolts, the current passes easily
+through the concrete to get to earth where it continues to spread out even further.
+
+The Ufer ground should not be used alone despite how well it works, it. Radials or even better are
+Radials with ground rods, be used as the main ground system and that the Ufer ground be used to
+further reduce the ground resistance of your system. Many tests have been done, dating back to
+1968, which prove that the Ufer is a safe and very effective way of augmenting a ground system.
+Note the combination of Ufer and ground rods shown in Figure 5-4.
+
+
+
+
+Ver. 2.0                                                                                            6-6
+
+=== page 24 ===
+                        AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+7      GROUND RODS:
+If Ufer grounding alone was enough, the manufacturers of ground rods would go out of business.
+However, a Ufer ground system alone is generally not enough. Few buildings, even those under
+construction today are built to take advantage of the Ufer ground. It is common to see the use of
+“Ufer grounding” in military installations, computer rooms, and other structures with very specific
+grounding specifications. It is not common in most industrial plants, office buildings and homes.
+More common today is grounding to national and local electrical codes. This will involve one or
+more driven ground rods connected (bonded) to the neutral wire of the electrical service entrance.
+The purpose of this bond is what is known as ‘life safety ground’. It is used for many other things
+but the code required life safety ground is why it is there to begin with.
+
+Ground rods come in many forms, but the most common used in electrical service grounding are
+galvanized steel ground rods. Please remember, the best day a ground rod will normally see
+(resistively) is the day it is installed. Corrosion, glazing, etc., all of these are a part of a list of
+factors, that lessen the effectiveness of ground rods.
+
+Ground rods in general are divided into one of the following sizes; 1/2”,5/8”,3/4” and 1”. They
+come in steel with stainless, galvanized or copper cladding and can be solid stainless or mild
+(unclad) steel. They can be purchased in unthreaded or threaded sections that vary in length. The
+most common lengths are 8’ and 10’. Some will have a pointed end, others will be threaded and
+can be coupled together to form longer rods when driven.
+
+The effectiveness of a 1” ground rod over the 1/2” ground rod is minimal when resistance readings
+are taken. The larger rods are chosen for more difficult soil conditions. Clay or rocky conditions
+often dictate the use of power drivers, similar to an impact driver used by mechanics when working
+on your automobile. They are typically electric or pneumatic. The power drivers when used with
+the heavy 1” ground rods will drive in most soils.
+
+A 1” copper clad rod when compared to a 1/2” copper clad rod in the same soil conditions will yield
+about a 23% improvement is performance. The surface area of the 1/2” rod is 1.57 compared to
+the 1” rod at 3.14 (3.14 x .5 = 1.57 and 3.14 x 1 = 3.14). So, for double the surface area, you only
+get about 23% improvement in performance.
+
+The cladding of ground rods is to protect the steel from rusting. Most think the cladding; (copper
+on a steel rod) is for the increase in conductivity of the rod. It does aid in conduction, but the
+main purpose of the cladding is to keep the rod from rusting away. Not all clad ground rods are the
+same and it is important the clad rod have a reasonably thick cladding. High quality industrial
+quality copper clad steel ground rods may cost a little more but they are worth the small extra
+cost.
+
+When a ground rod is driven into rocky soil, it can scratch off the cladding and the rod will rust.
+Rust is not conductive when dry; in fact it is a good insulator. When it is wet it is still not as
+conductive as the copper on the rod. Soil pH can be tested and that should determine the type of
+rod used. In high pH soil conditions only high quality clad rods should be used. If the soil is
+extremely acidic, stainless rods are the best choice.
+
+One of the most popular ground rods is the galvanized (hot dipped zinc) steel ground rod. This rod
+is used with copper and aluminum conductors to form the service entrance ground in most buildings
+
+
+
+Ver. 2.0                                                                                                   7-1
+
+=== page 25 ===
+                      AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+and homes. This is a poor choice for ground restively over time. The joint between the ground rod
+and conductor are made above or below the surface of the ground and in most cases subject to
+constant moisture. Under the best of conditions, the joint between two dissimilar materials will
+result in corrosion and increased resistance over time.
+
+When dissimilar materials are joined, electrolysis occurs. If Aluminum is used with copper that is
+not tinned the aluminum will pit to the copper leaving less surface area for contact and the
+connection could come loose and even allow arcing. Any sharp blow or impact could cause the
+connection to be broken. When installing in the soil it is not recommended tinned wire be used.
+Tin, lead, zinc and aluminum are all more anodic than copper and they will sacrifice (disappear) in
+the soil. When the connection is made above the surface of the soil in the electrical distribution
+panel tinned wire is acceptable.
+
+Another treatment for joint corrosion problems is using a joint compound to prevent moisture
+bridging between the metals. The more popular compounds are copper or graphite particles
+imbedded in a grease compound. Using similar material is a better solution as even joint
+compounds can loose their effectiveness if not maintained but their use is preferable to a dry joint.
+Joint compounds work by imbedding particles into the metals to form a virgin junction of low
+resistance void of air when they are placed under pressure. The act of tightening the clamp on the
+conductor and rod provide this pressure.
+
+The problem of dissimilar material is not found in copper clad steel rods. Of all the reasonably
+priced choices, the copper clad steel rod with a copper conductor is your best choice. If money
+were no object a gold conductor, and ground rod would be ideal, but hardly economically practical.
+
+The effective performance of ground rods is reduced by soil conditions, lightning currents, physical
+damage, corrosion, etc., and should be checked for resistance on a regular basis. Just because
+your ground was good last year it does not mean it is today. Have it checked by the fall of potential
+testing method.
+
+A driven rod, when compared to a back filled rod, is much better. The density of undisturbed soil is
+much higher than even compacted soil. The connection of the soil is the key to the rod
+performance.
+
+Installing ground rods is not difficult but proper procedures must be followed and the resulting
+rod(s) should be checked for performance. Testing for resistance by the fall of potential method is
+the only way to be sure what looks good is good, a low resistance ground.
+
+
+
+
+Ver. 2.0                                                                                          7-2
+
+=== page 26 ===
+                      AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+
+8      EXOTHERMIC WELDING
+The most common exothermic welding, occurs when aluminum (Al) dust reduces the oxide of
+another metal, generally iron oxide (Fe2O3), because aluminum (Al) is highly reactive:
+
+       Fe2O3 + 2 Al → 2 Fe + Al2O3
+
+                                             NOTE
+       The arrow in the equation means yields. Or To say that when Ferric Oxide (Fe2O3)
+       when mixed with 2 parts of Aluminum (AL) makes the change to Iron (Fe) and 2 parts
+       of Aluminum Oxide.
+
+
+
+
+                                        WARNING
+                ALL FORMS OF EXOTHERMIC WELDING MATERIALS ARE
+                HIGHLY FLAMEABLE AND MUST BE USED WITH CAUTION.
+                ANYONE THAT CADWELDS MUST BE TRAINED IN THE USE OF
+                THE VARIOUS CADWELD COMPOUNDS.
+
+
+
+
+The products are aluminum oxide (Al2O3)(the O is Oxygen), free elemental iron (2 Fe), and a large
+amount of heat. The reactants are usually a powder and mixed with a binder to keep the material
+solid and prevent separation.
+
+Commonly the reacting composition is five parts iron oxide red (rust) powder (Fe2O3 ) and three
+parts aluminum powder (2 Al ) by weight. When this mixture is ignited, a strongly exothermic
+(heat-generating) reaction occurs that via reduction and oxidation produces a white hot mass of
+molten iron and a slag of refractory aluminum oxide. The molten iron is the actual welding
+material; the aluminum oxide is much less dense than the liquid iron and so floats to the top of the
+reaction, so the set-up for welding must take into account that the actual molten metal is at the
+bottom of the crucible and covered by floating slag.
+
+Copper (Cu) thermite, using copper oxide (CuO), is used for creating electric joints in a process
+called cadwelding:
+
+       3 CuO + 2 Al → 3 Cu + Al2O3
+
+
+
+
+Ver. 2.0                                                                                            8-1
+
+=== page 27 ===
+                      AM 5 – 203 Basic Electronics – Grounding and Bonding
+
+
+When welding copper conductors, cadwelding employs a semi-permanent mould, where the molten
+copper, produced by the reaction, flows through the mould and over and around the conductors to
+be welded, forming an electrically conductive weld between them. When the copper cools, the
+mould is either broken off or left in place. Alternatively, hand-held graphite crucibles can be used.
+The advantages of these crucibles include portability, lower cost (because they can be reused), and
+flexibility, especially in field applications.
+
+8.1    PROPERTIES:
+A well done Cadweld has higher mechanical strength than other forms of welding, and has excellent
+corrosion resistance. One feature that is useful in grounding is that the connection is highly stable
+when subject to repeated short-circuit pulses, and does not suffer from increased electrical
+resistance over the lifetime of the installation. However, the process is costly relative to other
+welding processes, requires a supply of replaceable moulds, suffers from a lack of repeatability,
+and can be impeded by wet conditions or bad weather (when performed outdoors).
+8.2    APPLICATIONS
+Exothermic welding is utilized for welding copper conductors but is often used for welding a wide
+range of metals, including stainless steel, cast iron, common steel, brass, and bronze. It is
+especially useful for joining dissimilar metals such as a Copper cable to REBAR.. Because of the
+good electrical conductivity and high stability in the face of short-circuit pulses, exothermic welds
+is an option available by United States National Electrical Code #250.7 for grounding conductors and
+bonding jumpers. It is the preferred method of bonding, and indeed it is the only acceptable means
+of bonding copper to galvanized cable. The NEC does not require such exothermically welded
+connections to be listed or labeled, but some engineering specifications require that completed
+exothermic welds be examined using X-ray equipment.
+
+
+
+
+Ver. 2.0                                                                                          8-2
+

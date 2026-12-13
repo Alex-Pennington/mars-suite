@@ -1,0 +1,1669 @@
+=== page 1 ===
+                                                                AM 5-266
+
+
+
+
+          SYSTEM FUNDIMENTALS
+             CIRCUIT TEST METHODS
+
+
+
+
+                     December 2012
+
+
+
+
+DISTRIBUTION RESTRICTION:   Approved for public release. Distribution is unlimited \
+
+
+
+
+             DEPARTMENT OF THE ARMY
+         MILITARY AUXILIARY RADIO SYSTEM
+        FORT HUACHUCA ARIZONA 85613-7070
+
+=== page 2 ===
+
+=== page 3 ===
+                             AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+                                                 CHANGE PAGE
+                                                    INSERT LATEST CHANGED PAGES. DISTROY SUPERSEDED PAGES
+LIST OF EFFECTIVE PAGES                             NOTE         The portion of this text affected by the changes is indicated by a
+                                                                 vertical line in the outer margins of the page. Changes to illustrations
+                                                                 are indicated by shaded or screened areas or by miniature pointing
+                                                                 hands.
+
+
+
+          Changes of issue for original and changed pages are:
+          ORIGIONAL………..0………………….
+
+
+
+
+Page                     Change                  Page                             Change      Page                                Change
+ NO.                       No.                   NO.                               No.        No.                                  No.
+Title – ………………………………………………….0
+1-1 –-7-10……………………………………………0
+
+
+
+
+                                            *Zero in this column indicates an original page
+A                    Change 0                                                                                                    US Army
+
+      2.         RETAIN THIS NOTICE AND INSERT BEFORE TABLE OF CONTENTS.
+      3.         Holders of this document will verify that page changes and additions indicated above have been entered. This notice
+      page will be retained as a check sheet. This issuance, together with appended pages, is a separate publication. Each notice is to
+      be retained by the stocking points until the standard is completely revised of canceled
+
+
+
+
+Ver 2.0                                                                                                                                     i
+
+=== page 4 ===
+                           AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+                                            CONTENTS
+1     INTERPRETING DATA SHEETS ..................................................................... 1-1
+2     TROUBLESHOOTING TRANSISTORS .............................................................. 2-1
+2.1       NORMAL BIAS:............................................................................................. 2-1
+2.2       MEASURING TRANSISTOR VOLTAGE: ........................................................................ 2-2
+2.3       TROUBLESHOOTING TRANSISTOR VOLTAGES: ............................................................... 2-3
+      2.3.1 Transistor and Diode Tests with a Meter: ...................................................... 2-5
+      2.3.2 Diode Continuity Test: ........................................................................... 2-5
+      2.3.3 Transistor Leakage Test: ......................................................................... 2-6
+      2.3.4 Transistor Gain Test:.............................................................................. 2-6
+3     AUDIO CIRCUIT TESTING: ......................................................................... 3-1
+3.1       GENERAL: ................................................................................................. 3-1
+3.2       TESTING OF AUDIO CIRCUITS: ............................................................................. 3-1
+      3.2.1 Frequency Response of Audio Circuits: ........................................................ 3-1
+      3.2.2 Voltage Gain Measurement: ..................................................................... 3-3
+      3.2.3 Power Output and Gain Measurement: ........................................................ 3-3
+      3.2.4 Power Bandwidth Measurement: ............................................................... 3-3
+      3.2.5 Load Sensitivity Measurement: ................................................................. 3-3
+      3.2.6 Audio Amplifier Signal Tracing: ................................................................. 3-4
+      3.2.7 Checking Distortion by Sine-Wave Analysis: ................................................... 3-4
+4     RF CIRCUIT TESTING: ............................................................................. 4-6
+4.1       BASIC RF VOLTAGE MEASUREMENT: ........................................................................ 4-6
+      4.1.1 Half Wave Probe Construction: ................................................................. 4-6
+      4.1.2 Demodulator Probe: .............................................................................. 4-8
+      4.1.3 Measuring Resonant Frequency of LC Circuits ................................................ 4-9
+      4.1.4 Measuring Inductance of a Coil: ...............................................................4-10
+      4.1.5 Measuring Self-Resonance and Distributed Capacitance of a Coil: .......................4-11
+      4.1.6 Measuring, Q of Resonant Circuits:............................................................4-12
+      4.1.7 Measuring Impedance of Resonant Circuits: .................................................4-14
+      4.1.8 AM and PM Receiver Alignment: ...............................................................4-15
+      4.1.9 AM and FM RF Alignment: .......................................................................4-16
+5     TESTING TRANSMITTER RF CIRCUITS: ........................................................... 5-1
+6     TESTING ANTENNAS: .............................................................................. 6-1
+      6.1.1    General: ............................................................................................ 6-1
+      6.1.2    Measuring Voltage Standing Wave Ratio (VSWR): ............................................ 6-1
+      6.1.3    Equipment Required to Measure VSWR): ...................................................... 6-1
+7     TESTING POWER SOURCES:....................................................................... 7-2
+7.1       POWER SUPPLIES .......................................................................................... 7-2
+      7.1.1 Measuring Power-Supply Output: ............................................................... 7-2
+      7.1.2 Measuring Power-Supply Regulation:........................................................... 7-3
+      7.1.3 Measuring Power-Supply Internal Resistance: ................................................ 7-4
+      7.1.4 Measuring Power-Supply Ripple: ................................................................ 7-4
+      7.1.5 Measuring Transformer Characteristics: ....................................................... 7-6
+
+
+Ver. 2.0                                                                                                              ii
+
+=== page 5 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+IMPROVEMENTS
+Suggested corrections, or changes to this document, should be submitted through your State
+Director to the Regional Director. Any Changes will be made by the National documentation team.
+
+DISTRIBUTION
+Distribution is unlimited.
+
+VERSIONS
+The Versions are designated in the footer of each page if no version number is designated the
+version is considered to be 1.0 or the original issue. Documents may have pages with different
+versions designated; if so verify the versions on the “Change Page” at the beginning of each
+document.
+
+REFERENCES:
+
+US ARMY DOCUMENTS
+       US Army Regulations
+                1. AR 25-6 - Military Auxiliary Radio System (MARS) and Amateur Radio Program
+       US Army FM/TM Manuals and Handbooks
+                1. FM 6-02.52 – Tactical Radio Operations
+                2. TM 5-811-3 - Electrical Design, Lightning and Static Electricity Protection
+                3. TM 5-682 - Facilities Engineering Electrical Facilities Safety
+                4. TM-664 – Basic Theory and Use of Electronic Test Equipment
+       US Army Handbooks
+                1. MIL-HDBK 1857 - Grounding, Bonding and Shielding Design Practices
+       US Army MARS Documents
+                1. AM 2-200 - US Army MARS Net Plan
+                2. AM 5- Series of Manuals
+
+COMMERCIAL REFERENCES
+           1. Basic Electronics, Components, Devices and Circuits; ISBN 0-02-81860-X, By William P
+              Hand and Gerald Williams Glencoe/McGraw Hill Publishing Co.
+           2. Standard Handbook for Electrical Engineers - McGraw Hill Publishing Co.
+
+CONTRIBUTORS
+This document has been produced by the Army MARS Technical Writing Team under the authority of
+Army MARS HQ, Ft Huachuca, AZ. The following individuals are subject matter experts who made
+significant contributions to this document.
+
+              William P Hand, A
+
+
+
+
+Ver 2.0                                                                                          iii
+
+=== page 6 ===
+
+=== page 7 ===
+                   AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+
+Acronyms and Abbreviations:
+           Abbreviations   Definition
+
+           AGC             Automatic Gain Control
+           AM              Amplitude Modulated
+           AR              Army Regulation
+           AVG             Automatic Volume Control
+           BT              Break
+           C               Celsius
+           CCTV            Closed Circuit Television
+           CK              Check the count of words
+           CMR             common mode rejection
+           CMS             common mode signals
+           CW              Continuous Wave (Morse Code)
+           DVM             Digital Voltmeter
+           ECOM            Emergency Communications
+           F               Fahrenheit
+           FM              1. Frequency modulated
+                           2. From
+                           3. Field Manual
+           GHz             Gigahertz 1,000,000 Hertz
+           HM              Hazardous Materials ()
+           HVAC            High Voltage AC
+           Hz              Hertz, one cycle per second
+           IF              Intermediate Frequency
+           KHz             Kilohertz, 1,000 Hertz
+           L               1. Length
+                           2. Impedance
+           LAN             Local Area Network
+           MF              Field Manual
+           MHz             Megahertz, (1,000,000 Hertz)
+           MIL             Military
+           mV              Millivolt
+           RF              Radio Frequency
+           RMS             Root Mean Square
+           SSB             Single Side Band
+           VOM             Volt-ohmmeters
+
+
+
+
+Ver. 1.0                                                                 1-1
+
+=== page 8 ===
+
+=== page 9 ===
+            AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+
+1     INTERPRETING DATA SHEETS
+
+
+                                 TBD
+
+
+
+
+Ver 2.0                                                           1-1
+
+=== page 10 ===
+                       AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+
+
+                                 Engineering Truths
+Every Engineer must learn that is never in good taste to designate the sum of two quantities in the
+form:
+
+                          1 + 1 =2                                                               (1)
+
+Anyone that has made a study of mathematics is aware that 1=ln e and 1 = sin2X + cos2X
+
+
+               Further that 2=
+
+
+Therefore, Equation 1 can be expressed more scientifically as:
+
+
+                ln e + (sin2X + cos2X) =
+
+
+
+This can be further simplified by using the relations:
+
+
+
+
+Equation 2 may therefore be rewritten as:
+
+
+
+                                                                                                  (3)
+
+
+
+At this point, it should be obvious that Equation (3) is much clearer and more easily understood than
+Equation (1). Other methods of a similar nature could be used to further clarify Equation (1) . These
+are discovered once the reader grasps the underlying principles of engineering.
+
+
+
+
+Ver. 2.0                                                                                              1-2
+
+=== page 11 ===
+                       AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+
+2       TROUBLESHOOTING TRANSISTORS
+It is often necessary to troubleshoot inoperative equipment or an experimental circuit you have
+built. After rechecking all wiring connections, the next step in troubleshooting is to check the basic
+bias circuit. If bias relationships are correct, it should be possible to isolate other circuit problems
+(either in design, or because of defective components).
+2.1     NORMAL BIAS:
+Figure 2-1 shows the basic bias connections for both PNP and NPN transistor circuits. The basic bias
+circuit can include a diode for temperature compensation, or could omit one of the resistance
+values: However, the relationships remain the same. Figure 2-1 establishes "normal" transistor
+circuit voltage relationships. With a "normal" pattern established, it is relatively simple to find an
+"abnormal" condition.
+
+
+
+
+                                       PNP              NPN
+                                           Figure 2-1
+                          Basic Connections for PNP and NPN Transistors
+
+In most (not all) transistor circuits, the emitter-base junction must be forward-biased to get
+electron flow through a transistor. In a PNP transistor, this means the base must be made more
+negative (or less positive) than the emitter. Under these conditions, the emitter-base junction will
+draw current and cause a heavy current to flow from collector to emitter. In an NPN transistor, the
+base must be more positive (or less negative) than the emitter in order for current to flow from
+emitter to collector.
+
+                                                 Note
+        The term "current flow" refers to electron flow, and is from negative to positive.
+
+The following general rules can be helpful in practical analysis of transistor voltages in
+experimental circuits.
+
+     1. The middle letter in PNP or NPN always applies to the base.
+     2. The first two letters in PNP or NPN refers to the relative bias polarities of the emitter with
+        respect to either the base or collector. For example, the letters PN (in PNP) indicate that
+        the emitter is positive with respect to both base and collector. The letters NP (NPN)
+        indicates that the emitter is negative with respect to both the base and collector.
+IF
+
+
+
+Ver 2.0                                                                                              2-1
+
+=== page 12 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+   3. The collector-base junction is always reverse-biased.
+   4. The emitter-base junction is always forward-biased, or at a voltage level that can be
+      forward-biased by a trigger signal.
+   5. A base input voltage that opposes or decreases the forward bias also decreases the emitter
+      and collector currents.
+   6. A base input voltage that aids or increases the forward bias also increases the emitter and
+      collector currents.
+   7. The DC electron flow is always against the direction of the arrow on the emitter.
+   8. If electron flow is into the emitter, electron flow will be out from the collector.
+   9. If electron flow is out from the emitter, electron flow will be into the collector.
+
+Using these rules, "normal" transistor voltage can be summed:
+
+   1. For a PNP, transistor the base is negative, the emitter is not quite as negative, and the
+      collector is far more negative.
+   2. For an NPN transistor, the base is positive, the emitter is not quite as positive, and the
+      collector is far more positive.
+2.2    MEASURING TRANSISTOR VOLTAGE:
+There are two schools of thought on how to measure transistor voltages. Some prefer to measure
+transistor voltages from element to element and note the DIFFERENCE-IN-VOLTAGE. For example,
+in the circuits of Figure 2-1, a 0.2 V differential would exist between emitter and base. (This is
+typical for a germanium transistor.) Likewise, a 3.8 V differential would exist between base and
+collector. The element-to-element method of measuring transistor voltages quickly establishes the
+existence of forward and reverse bias.
+
+Another method is to measure from the element to a common or ground.-For example, all voltages
+for the PNP transistor of Figure 2-1 are negative with respect to ground. (The positive test lead of
+the meter must be connected to ground, and the negative test lead is connected to each element,
+in turn.)
+
+This method of labeling transistor voltage is sometimes confusing to those not familiar with
+transistors, since it appears to break the rules. (In a PNP transistor, both emitter and collector
+should be positive, yet all elements are negative.) However, rules still apply.
+
+In the case of the PNP transistor, the emitter is at - 0.2 V, whereas the base is at - 0.4 V. The base is
+more negative than the emitter. Therefore, the emitter is positive with respect to the base, and
+the base-emitter junction is forward-biased (normal).
+
+On the other hand, the base is at - 0.4 V, whereas the collector is at - 4.2 V. The base is less
+negative than the collector. Therefore, the base is positive with respect to the collector, and the
+base junction is reversed biased.
+
+
+
+
+Ver. 2.0                                                                                              2-2
+
+=== page 13 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+
+2.3     TROUBLESHOOTING TRANSISTOR VOLTAGES:
+The first thing when troubleshooting any transistor circuit is a visual check of all connections. (This
+cures more problems in experimental circuits than you may realize.) Also, the circuit should be
+checked by someone other than the person who made the connections, if possible. It is very easy to
+overlook one's own mistakes (cannot see the forest for the trees effect). After the connections have
+been verified as correct, then begin to measure voltages.
+
+Assume that an experimental PNP circuit was assembled, and voltages were found to be similar to
+those in Figure 2-2. Except in one case, these voltages would indicate a defect. It is obvious that
+the transistor is not forward-biased because the emitter is more negative than the base (reverse
+bias for a PNP transistor). The only circuit where this might be normal is one that requires large
+"trigger" signal to turn it on (such as a class C amplifier).
+
+
+
+
+                                              Figure 2-2
+                          PN P transistor Circuit with Abnormal Voltages:
+      Collector High, Emitter low, Emitter - Base not Forward Biased with Abnormal Voltages
+
+The first clue in Figure 2-2 that something is wrong is the collector voltage is almost as large as the
+collector source (at R4). This means that very little current is flowing through R4 in the collector-
+emitter circuit. The transistor could be defective. The trouble is more likely caused by a problem in
+bias. The emitter voltage depends mostly on the current through R3 so, unless the value of R3 is
+completely out of limits (this would be unusual), the problem is one of incorrect bias on the base.
+
+The next step in this case would be to measure the bias source voltage at R1.
+
+                                               Note
+        R1 can be connected to the same source as R4, or to the collector, source that has a
+        common reference to the source at R4.
+
+It is assumed that R1I is connected to a 1.5-V source, as shown in the "normal" circuit of Figure 2-1.
+
+
+
+
+Ver 2.0                                                                                             2-3
+
+=== page 14 ===
+                     AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+If the source, as shown in Figure 2-3 (as 0.5 V), the problem would be obvious; an incorrect
+external bias voltage. This would probably show up as a defect in the power supply, and would
+appear as an incorrect voltage in other circuits.
+
+
+
+
+                                           Figure 2-3
+                       PN P Transistor Circuit with Incorrect Bias Source
+
+Now let us assume that we found the source voltage was correct as shown in Figure 2-4 (1.5 V), the
+trouble would then most likely be an incorrect selection of values for R1 or R2, or a defect in the
+transistor.
+
+
+
+
+                                           Figure 2-4
+                     PN P Transistor with Incorrect Bias Resistance Values
+
+The next step would be to remove all voltages from the circuit and measure resistance of R1 and R2.
+If either value is incorrect, replace the resistor. If both values are correct, the transistor would
+have to be tested and/or substituted.
+
+Do not attempt to measure resistance values in transistor circuits (experimental or otherwise) with
+the resistors still connected. This practice may be correct for vacuum tube circuits, but not with
+transistor circuits. One reason for this is that the voltage produced by the ohmmeter battery could
+
+
+
+Ver. 2.0                                                                                         2-4
+
+=== page 15 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+damage some transistors. Even if the voltages are not dangerous, the chance for an error is greater
+with a transistor circuit because the transistor junctions will pass current in one direction. This
+could complete a circuit through other resistors and produce a series or parallel combination, thus
+producing a false indication.
+
+For example, assume that an ohmmeter was connected across R2 (in Figures 2-1 through 2-4) with
+the ohmmeter battery's positive terminal connected to ground. Because R3 is also connected to
+ground, the positive terminal is connected to the ground end of R3. Since the battery's negative
+terminal is connected to the transistor base, the emitter-base junction is forward-biased and
+current flows. In effect, R3 is now in parallel with R2, and the ohmmeter reading would be false.
+2.3.1 Transistor and Diode Tests with a Meter:
+Often the failure of an experimental circuit is due to failure of the transistor or diodes. Substitution
+is a good method for checking components. If a new component works, it removes all doubt. There
+are four basic tests required for transistors (when they are checked as individual components):
+gain, leakage, breakdown, and switching time. All of these tests are best made with commercial
+transistor testers and oscilloscopes. However, it is possible to test a transistor with an ohmmeter.
+These simple tests determine if the transistor is leaking and shows some gain. Usually, a transistor
+will operate in a circuit if the transistor shows some gain and is not showing any excessive leakage.
+Likewise, an ohmmeter can provide a quick check of a diode's ability to pass current in one
+direction only.
+2.3.2 Diode Continuity Test:
+A simple resistance measurement, or continuity check, can be used to test a diode's ability to pass
+current in one direction only. An ohmmeter can be used to measure the forward and reverse
+resistance of a diode, as shown in Figure 2-5.
+
+
+
+
+                                          Figure 2-5
+                         Ohmmeter Testing of Diodes Front-to-Back Ratio
+
+A good diode shows high resistance in the reverse direction and low resistance in the forward
+direction. If high resistance is measured in both directions, the diode is probably open. A low
+resistance in both directions usually indicates a shorted diode.
+
+It is possible for a defective diode to show a difference in forward and reverse (high resistance)
+resistance. The important factor in making a diode resistance test is the ratio of forward-to-reverse
+resistance (often known as the back-to-front ratio). The actual ratio depends upon the type of
+diode. However, as a rule of thumb, a small-signal diode will have a ratio of several hundred to
+one, and a power rectifier can operate satisfactorily with a ratio of ten to one.
+
+
+
+
+Ver 2.0                                                                                             2-5
+
+=== page 16 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+Diodes used in power circuits are usually not required to operate at high frequencies. Such diodes
+may be tested effectively with direct current or low frequency alternating current. Diodes used in
+other circuits, even in audio equipment, must be capable of operation at higher frequencies and
+should be so tested.
+2.3.3 Transistor Leakage Test:
+For the purpose of this test with an ohmmeter, a transistor can be considered as two diodes
+connected back-to-back. Therefore, each diode should show low forward resistance and high
+reverse resistance. These resistances can be measured with an ohmmeter as shown in Figure 2-6.
+The same ohmmeter range should be used for each pair of measurements (base-to emitter, base-to-
+collector, and collector-to-emitter). On low-power transistors, there may be a few ohms indicated
+from collector to emitter. Avoid using the R x 1 range, or an ohmmeter with a high internal-battery
+voltage. Either of these conditions can damage a Low-power transistor.
+
+
+
+
+                                      NPN                     PNP
+                                           Figure 2-6
+                           Transistor Leakage Tests with an Ohmmeter
+
+If both forward and reverse readings are very high, the transistor is open. Likewise, if any readings
+show a short or very low resistance, the transistor is shorted. Also, if the forward and reverse
+readings are the same (or nearly equal), the transistor is defective.
+
+A typical forward resistance is 300 to 700 Ω. Typical reverse resistances are 10 to 60 KΩ. Actual
+resistance values depend upon ohmmeter range and battery voltage. Therefore, the ratio of
+forward to reverse resistance is the best indicator. Almost any transistor will show a ratio of 30:1.
+Many transistors show ratios of 100:1, or greater.
+2.3.4 Transistor Gain Test:
+Normally, there is little or no current flow between emitter and collector, until the base-emitter
+junction is forward-biased. This fact can be used to provide a general gain of a transistor using an
+ohmmeter. The test circuit is shown in Figure 2-7.
+
+
+
+
+Ver. 2.0                                                                                            2-6
+
+=== page 17 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+
+
+                                            Figure 2-7
+                         Simple Transistor Gain Test Using an Ohmmeter
+
+In this test, the R x 1 range should be used. Any internal-battery voltage can be used, provided it
+does not exceed the maximum collector-emitter breakdown voltage.
+
+In position A of switch S1, there is no voltage applied to the base, and the base-emitter junction is
+not forward-biased. Therefore, the ohmmeter should read a high resistance.
+
+                                                NOTE
+       When switch S1 is set to position B, the base-emitter circuit is forward biased (by
+       voltage across R1 and R2), and current will flow in the emitter-collector circuit. This is
+       indicated by a lower resistance reading on the ohmmeter. A 10:1 resistance ratio is
+       typical for an audio-frequency transistor.
+
+
+
+
+Ver 2.0                                                                                             2-7
+
+=== page 18 ===
+
+=== page 19 ===
+                     AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+
+3      AUDIO CIRCUIT TESTING:
+3.1    GENERAL:
+The following paragraphs describe general test procedures for audio circuits. These tests will show
+if there is any change in circuit characteristics or components.
+
+3.2    TESTING OF AUDIO CIRCUITS:
+3.2.1 Frequency Response of Audio Circuits:
+The frequency response of an audio amplifier, or filter, can be measured with an audio signal
+generator and a meter, or oscilloscope. When a meter is used, the signal generator is tuned to
+various frequencies, and resultant circuit output response is measured at each frequency. Results
+are then plotted, such as shown in Figure 3-1.
+
+
+
+
+                                            Figure 3-1
+                             Audio Circuit Frequency Response Test
+
+
+
+
+Ver 2.0                                                                                          3-1
+
+=== page 20 ===
+                     AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+This procedure is similar when an oscilloscope is used to measure audio circuit frequency response.
+An oscilloscope gives a much better picture of circuit conditions visual distortion analysis, noise
+etc. but a meter can be used if necessary when an oscilloscope is not available.
+
+In order to accomplish frequency response measurement requires a constant amplitude audio signal
+while monitoring the output. The input signal is varied in frequency, with constant amplitude,
+across the entire operating range of the circuit. Any well designed audio circuit should have a
+constant response from about 20 Hz to 20 KHz. With direct-coupled amplifiers, the response can be
+from a few Hz up to 100 kHz (and higher). The voltage output at various frequencies across the
+range is plotted on a graph similar to that shown in Figure 3-1.
+
+   1. Connect equipment as shown in Figure 3-1. Set generator, meter, and oscilloscope controls
+      as necessary. It is assumed the reader is familiar with electronic test equipment. The
+      voltage divider is shown in Figure 1-5 and described in Paragraph 1-7.
+
+   2. Initially, set generator output frequency to the low end of the frequency range. Then set the
+      generator output amplitude to the desired input level. For example: a power amplifier
+      circuit may require 1-V (RMS) input to produce fu1l power output.
+
+   3. In the absence of a realistic test input voltage, set the generator output to an arbitrary
+      value. A simple method of finding a satisfactory input level is to monitor the circuit output
+      (with the meter or oscilloscope) and increase the generator output at the circuit center
+      frequency (or at 1 kHz) until the circuit is overdriven. This point is indicated when further
+      increases in generator output do not cause further increases in meter reading (or the output
+      waveform peaks begin to flatten on the oscilloscope display). Set the generator output just
+      below this point. Then return the meter or oscilloscope to monitor the generator voltage (at
+      circuit input) and measure the voltage. Keep the generator at this voltage throughout the
+      test.
+
+   4. If the circuit is provided with any operating or adjustment controls (volume, loudness, gain,
+      treble, bass, etc.), set these controls to some arbitrary point when making the initial
+      frequency response measurement. The response measurements can then be repeated at
+      different control settings if desired.
+
+   5. Record output voltage on the graph. Without changing the generator output amplitude,
+      increase generator frequency by some fixed amount, and record the new circuit output
+      voltage. The frequency increase between each measurement is an arbitrary matter. Use an
+      increase of 10 Hz at the low end and high end (where rolloff occurs), and an increase of 100
+      Hz at the middle frequencies.
+
+   6. Repeat this process, checking and recording circuit output voltage at each check points in
+      order to obtain a frequency response curve. With a typical audio amplifier circuit, the curve
+      will resemble that of Figure 3-1, flat across the middle frequencies, and a rolloff at each
+      end. A bandpass filter will have a similar response curve. High-pass and low-pass filters will
+      produce curves with rolloff at one end only. (High-pass has a rolloff at the low end, and vice
+      versa.)
+
+
+
+
+Ver. 2.0                                                                                         3-2
+
+=== page 21 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+   7. After initial frequency response check, the effect of any adjustment controls should be
+      checked. Gain controls should have the same effect a1l across the frequency range. Treble
+      and bass control may also have some effect at all frequencies. However, a treble control
+      should have the greatest effect at the high end, and bass affects the low end most.
+
+
+
+                                               Note
+       The generator output may vary with changes in frequency, a fact often overlooked in
+       making a frequency response test of any circuit. Even precision laboratory generators
+       can vary in output with changes in frequency, thus resulting in considerable error.
+       Therefore, it is recommended that the generator output be monitored after each
+       change in frequency (some audio generators have a built-in output meter). Then, if
+       necessary, the generator output amplitude can be reset to the correct value. Within
+       extremes, it is more important that the generator output amplitude remain constant
+       rather than at some specific value when making a frequency response check.
+
+
+
+3.2.2 Voltage Gain Measurement:
+Voltage gain measurement in an audio amplifier is made similar to frequency response. The ratio of
+output voltage to input voltage (at any given frequency, or across entire frequency range) is me
+voltage gain. Since input voltage (generator output) must be held constant for a .frequency
+response test, a voltage gain curve should be identical to a frequency response curve.
+3.2.3 Power Output and Gain Measurement:
+The power output of an audio amplifier is found by measuring the output voltage EO across the load
+resistance RL (Figure 4-1), at any frequency, or across the entire frequency range. Power output is:
+
+              E02 / RL
+To determine the power gain of an amplifier, it is necessary to find both input and output power.
+Input power is measured the same way as output power, except that the impedance at the input
+must be known (or calculated). This is not always practical in some amplifiers, especially in designs
+where input impedance is dependent upon transistor gain. With input power known (or estimated),
+the power gain is the ratio of output power to input power.
+
+Generally, a power gain is not required by design specifications. Instead, an input sensitivity
+specification is used. Input sensitivity specifications require a minimum power output with a given
+voltage input (such as 1O0-W output with 1-V RMS input).
+3.2.4 Power Bandwidth Measurement:
+Many audio amplifier design specifications include a power bandwidth factor. This factor specifies
+that the audio amplifier will deliver a given power output across a given frequency range.
+3.2.5 Load Sensitivity Measurement:
+All audio amplifier circuits are sensitive to changes in load. This is especially true of power
+amplifiers but can also be the case with voltage amplifiers. An amplifier produces maximum power
+when the output impedance of the amplifier is designed to be the same as the load impedance.
+This is known as the sensitivity curve. If the load is twice the output impedance (ratio of 2.0), the
+
+
+
+Ver 2.0                                                                                            3-3
+
+=== page 22 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+output power is reduced to approximately 50 % of nominal. If the load is 40 % of the output
+impedance (ratio of 0.4) the output power is reduced to approximately 25 %.
+
+The circuit for load sensitivity measurement is the same as for frequency response (Figure 3-1),
+except that load resistance RL should be variable.
+
+                                              NOTE
+       Never use a wire wound load resistance. The reactance can result in considerable
+       error. If a non-wire-wound variable resistance of sufficient wattage rating is not
+       available, use several fixed resistances (carbon or composite arranged to produce the
+       desired resistance values/wattage).
+
+Measure the power output at various load impedance/output impedance ratios. To make a
+comprehensive test of the circuit under test, repeat load sensitivity test across the entire
+frequency range.
+3.2.6 Audio Amplifier Signal Tracing:
+An oscilloscope is the most logical instrument for checking circuits, whether they are complete
+audio amplifier systems, or a single stage. The oscilloscope will duplicate every function of an
+electronic voltmeter in troubleshooting, signal tracing, and repairing circuits. In addition, the
+oscilloscope offers the advantage of a visual display for such common audio equipment conditions
+as distortion, hum, noise, ripple, and oscillation.
+
+An oscilloscope is used a electronic voltmeter when signal tracing audio circuits. A signal is
+introduced into the input by the signal generator. The amplitude and waveform of the input signal
+are measured on the oscilloscope. The oscilloscope probe is then moved to the input and output of
+each stage, in turn, until the final output is reached. The gain of each stage is measured as a
+voltage on the oscilloscope. In addition; it is possible to observe any change in waveform from that
+applied to the input. Thus, stage gain and distortion (if any) are established quickly with an
+oscilloscope.
+3.2.7 Checking Distortion by Sine-Wave Analysis:
+The connections for audio circuit signal tracing with sine waves are shown in Figure 3-2.
+
+Checking amplifier distortion by means of sine waves; is essentially the same as previously
+described. The primary concern, however, is deviation of the amplifier (or stage) output waveform
+from the input waveform. If there is no change (except in amplitude), there is DC distortion. If
+there is a change in the waveform, the nature of the change will often reveal the cause of
+distortion. For example, the presence of second or third harmonics distorts the fundamental.
+
+In practice, analyzing sine waves to pinpoint design problems that produce distortion is a difficult
+job, requiring considerable experience. Unless distortion is severe, it may pass unnoticed.
+Therefore, sine waves are used where harmonic distortion or intermodulation distortion are of
+concern.
+
+
+
+
+Ver. 2.0                                                                                           3-4
+
+=== page 23 ===
+          AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+
+
+                    Amplitude increases with each stage
+                      Waveform remains the same
+
+                              Figure 3-2
+            Basic Audio Signal Tracing with an Oscilloscope
+
+
+
+
+Ver 2.0                                                         3-5
+
+=== page 24 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+
+4      RF CIRCUIT TESTING:
+The following sections describe test procedures for RF circuits. The first sections are devoted to
+test and measurement procedures for the resonant circuits used at resonant frequency
+measurements, Q measurement, etc.. The remaining sections cover test procedures for specific RF
+circuits (RF amplifiers, transmitters, receivers, detectors, etc.).
+
+The procedures can be applied at any time during design. As a minimum, the tests should be made
+when the circuit is first completed in breadboard form. If the test results are not as desired, the
+component values should changed as necessary to obtain the desired results.
+
+Radio-frequency circuits that you build should always be retested in final form with all components
+soldered in place. This shows if there is any change in circuit characteristics due to the physical
+relocation of components. Such tests are especially important at the higher radio frequencies.
+Often, there is capacitance or inductance between components, from components to wiring, and
+between wires. These stray "components" can add reactance, or impedance, to circuit components.
+When the physical location of parts and wiring are changed, the stray reactances change, and alter
+circuit performance.
+4.1    BASIC RF VOLTAGE MEASUREMENT:
+When voltages to be measured are at radio frequencies and are beyond capabilities of the meter
+circuits or oscilloscopes, an RF probe is required. Such probes rectify the RF signals into a d-c
+output which is almost equal to the peak RF voltage. The d-c output of the probe is then applied to
+the meter or oscilloscope input and is displayed as a voltage readout in the normal manner.
+
+If a probe is available as an accessory for a particular meter, that probe should be used in favor of
+any home-made probe. The manufacturer's probe will be matched to the meter in calibration,
+frequency compensation, if a probe is not available for a particular meter or oscilloscope, the
+following cover the fabrication of probes suitable for measurement and test of RF circuits.
+4.1.1 Half Wave Probe Construction:
+The half-wave probe, reference Figure 4-1; will provide an output to a meter (or oscilloscope) that
+is approximately equal to the peak value of voltage being measured. Since most meters are
+calibrated to read in RMS values, the probe output must be reduced to 0.707 of the peak value, by
+means of R1. The value of R1 could be found by calculation. But for practical purposes, a variable
+resistor should be used during calibration, and then replaced by a fixed resistor of the correct
+value. The following steps describe the calibration and fabrication procedure:
+
+    1. Connect breadboard probe circuit to a signal generator and meter.
+    2. Set meter to measure d-c voltage. Either a VOM or electronic voltmeter can be used, but
+       best results will be found with a high input impedance meter.
+    3. Adjust signal-generator voltage amplitude to 10V (RMS), as measured on generator's output
+       meter.
+    4. Adjust calibrating resistor R1 until meter indicates same value (10V RMS).
+    5. As an alternate procedure, adjust signal generator for a 10V peak output, then adjust R1 for
+       a reading of 0.707 V on the meter being calibrated.
+    6. Remove power, disconnect circuit, measure R1, and replace with a fixed resistor of the same
+       value.
+    7. Repeat test with fixed resistance in place. If reading is correct, mount circuit in a suitable
+
+
+
+Ver. 2.0                                                                                           4-6
+
+=== page 25 ===
+                    AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+      package, such as within a test prod. Repeat test with circuit in final form over entire
+      frequency range of circuits to be tested. This will check frequency response of probe.
+      Generally, the probe will provide satisfactory response up to about 250 MHz.
+   8. Keep in mind that the meter must be set to measure direct current, since the probe output
+      is DC.
+
+
+
+
+                                          Figure 4-1
+                                     Half Wave RF Probe
+
+
+
+
+Ver 2.0                                                                                      4-7
+
+=== page 26 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+4.1.2 Demodulator Probe:
+When RF signals contain modulation, a demodulator probe (Figure 4-2) can be a most effective tool
+for testing RF circuits during repair. For example, an RF signal modulated by a fixed audio tone can
+be applied to an RF amplifier being tested. The demodulator probe will measure the RF amplifier
+response in terms of both RF signal, and audio signal.
+
+In use, the meter is set to DC, and the RF signal is measured. Then meter is set to AC, and the
+modulating voltage is measured. The calibrating resistor R1 is adjusted so that the d-c scale reads
+the RMS value. The procedure for calibration and fabrication of the demodulator probe is the
+similar to the half-wave RF probe previously described except that the schematic of Figure 4-2
+should be used. Also, keep in mind that R1 should be adjusted the basis of the RF signal (not the
+modulating signal) with the meter is set to dc.
+
+
+
+
+                                           Figure 4-2
+                                        Demodulator Probe
+
+
+
+
+Ver. 2.0                                                                                          4-8
+
+=== page 27 ===
+                     AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+4.1.3 Measuring Resonant Frequency of LC Circuits
+It is often necessary to measure the resonant frequency of an LC circuit. A meter can be used in
+conjunction an RF signal generator to find the resonant frequency of either series or parallel LC
+circuits. The generator must be capable of producing a signal at the resonant frequency of the
+circuit, and the meter must be capable of measuring the frequency. If the resonant frequency is
+beyond the normal range of the meter, an RF probe must be used. The following steps describe the
+measurement procedure.
+
+   1. Connect equipment as shown in Figure 4-3. Use connections of Figure 5-3a for parallel
+      resonant circuits, or Figure 4-3b for series resonant circuits.
+
+
+
+
+                                        Figure 4-3
+                         Measuring Resonant Frequency of LC Circuits
+
+   2. Adjust generator output until a convenient mid-scale indication is obtained on meter. Use an
+      unmodulated signal output from generator.
+   3. Starting at a frequency well below lowest possible frequency of circuit under test, slowly
+      increase generator output frequency. If there is no way to judge approximate resonant
+      frequency, use lowest generator frequency.
+   4. If circuit being tested is parallel-resonant, watch meter for a maximum or peak indication.
+   5. If circuit being tested is series-resonant, watch meter for a minimum or dip indication.
+   6. The resonant frequency of the circuit under test is the one at which there is a maximum (for
+      parallel) or minimum (for series) indication on meter.
+   7. There may be peak or dip indications at harmonics of resonant frequency. Therefore, the
+      test is most efficient when approximate resonant frequency is known.
+   8. The value of load resistor RL is not critical. The load is shunted across the LC circuit to
+      flatten or broaden resonant response (to lower the Q) Thus, the voltage maximum or
+      minimum is approached more slowly. A suitable trial value for RL is 100 KΩ. A lower value of
+      RL sharpen resonant response, and a higher value flattens the curve.
+
+
+
+Ver 2.0                                                                                        4-9
+
+=== page 28 ===
+                     AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+4.1.4 Measuring Inductance of a Coil:
+Once a coil has been designed and wound, using theoretic values, it is often convenient to measure
+actual inductance. A meter can be used in conjunction with an RF signal generator and a fixed
+capacitor, of known value and accuracy, to find inductance of a coil. The generator must be capable
+of producing a signal at the resonant frequency of the circuit, and the meter must be capable of
+measuring that frequency. If resonant frequency is beyond the usable range of the meter, an RF
+probe must be used. The following steps describe the measurement procedure.
+
+   1. Connect equipment as shown in Figure 4-4. Use a capacitance value such as 10 pF, 100 pF, or
+      some other even number to simplify calculation.
+   2. Adjust generator output until a convenient mid-scale indication is obtained on meter. Use an
+      unmodulated signal output from signal generator.
+   3. Starting at a frequency well below lowest possible resonant frequency of the LC circuit
+      under test, slowly increase generator frequency. If there is no way to judge the approximate
+      resonant frequency, use the lowest generator frequency.
+
+
+
+
+                                         Figure 4-4
+                      Measuring Inductance and Capacitance in LC Circuit
+
+   4. Watch meter for a maximum or peak indication. Note frequency for peak indication. This is
+      the resonant frequency of circuit.
+   5. Using this frequency, and known capacitance value, calculate unknown inductance using the
+      equation on Figure 4-4.
+   6. This procedure can be reversed to find an unknown capacitance value, when a known
+      inductance value is available.
+
+
+
+
+Ver. 2.0                                                                                      4-10
+
+=== page 29 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+4.1.5 Measuring Self-Resonance and Distributed Capacitance of a Coil:
+Any design or winding method is used; there will be some distributed capacitance in any coil. When
+the distributed capacitance combines with the coil's inductance, a resonant circuit is formed. The
+resonant frequency is usually quite high in relation to the frequency at which the coil will be used.
+However, since self-resonance may be at or near a harmonic of the frequency to be used, the self-
+resonant effect may limit the coil's usefulness in LC circuits. Some coils, particularly RF chokes,
+may have more than one self-resonant frequency.
+
+A meter can be used in conjunction with an RF signal generator to find both the self-resonant
+frequency and distributed capacitance of a coil. The generator must be capable of producing a
+signal at the resonant frequency of the circuit, and the meter must be capable of measuring the
+frequency. Use an RF probe if required. The following steps describe the measurement procedure:
+
+   1. Connect equipment as shown in Figure 4-5.
+   2. Adjust generator output until a 'convenient mid-scale indication is obtained on meter. Use
+      an unmodulated signal output from generator.
+   3. Tune signal generator over its entire frequency range, starting at lowest available frequency.
+      Watch meter for either peak or dip indications. Either a peak or dip indicates the inductance
+      is at a self-resonant point. The generator output frequency at that point is the self-resonant
+      frequency Make certain that peak or dip indications are not the result of changes in
+      generator output level. Even the best laboratory generators may not produce a flat
+      (constant level) output over the entire frequency range.
+   4. Since there may be more than one self-resonant point, tune through entire signal generator
+      range. Try to cover a frequency range up to least the third harmonic of the highest
+      frequency involved. Once the resonant frequency has been found, calculate the distributed,
+      capacitance using the equation of Figure 4-5.
+
+
+
+
+                                         Figure 4-5
+                 Measuring self-Resonance and Distributed Capacitance of Coil
+
+
+
+
+Ver 2.0                                                                                          4-11
+
+=== page 30 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+4.1.6 Measuring, Q of Resonant Circuits:
+As previously, the Q of a resonant circuit is pendent upon the ratio of reactance and resistance. A
+high Q circuit, where the reactance is high in relation to resistance, it will have a narrow
+bandwidth (sharp resonant peak or dip). A low Q produces a broad bandwidth. A of a resonant
+circuit is dependent upon the Q of the individual components (coil, capacitor, wiring, etc.).
+
+Since the circuit is charactericts bandwidth (nail or wide, depending upon design requirements) the
+most practical test completed resonant circuit is bandwidth at the resonant frequency.
+The Q of a circuit can be measured using a signal generator and a meter with an RF probe. An
+electronic voltmeter provides the least loading effect on the circuit and therefore provides the
+most accurate indication.
+
+Figure 4-6a shows the test circuit in which the signal generator is connected directly to the input of
+a complete stage, and Figure 4-6b shows indirect method of connecting the signal generator to the
+input.
+
+When the stage or circuit has sufficient gain to provide a good reading the meter with a nominal
+output from the generator, the indirect method (with isolating resistor) is preferred. Any signal
+generator has some output impedance (such as a 50-Ω output resistor). When this resistance is
+connected directly to the tuned circuit, the Q is lowered, and the response becomes broader. (In
+some cases, the generator output impedance can seriously detune the circuit.)
+
+Figure 4-6c shows the test circuit for a single component (such as IF transformer). The value of
+isolating resistance R is not critical; add typically in the range of 100 KΩ.
+The procedure for determine Q is as follows:
+
+   1. Connect equipment as shown in Figure 4-6a, b, or c as applicable. Note that when a circuit
+      is driving a load, the most realistic Q measurement is made with the circuit terminated in
+      that load value. A fixed resistance can be used to simulate the load. The Q of a resonant
+      circuit is often dependent upon the load value.
+   2. Tune signal generator to circuit resonance frequency and set to produce an unmodulated
+      output.
+   3. Tune generator frequency for maximum reading on the meter. Note the generator frequency.
+   4. Tune generator below resonance until meter reading is 0.707 of maximum reading. Note the
+      generator frequency. To make the calculation more convenient, adjust the generator output
+      level so that the meter reading is some even value, such as 1V or 10V, after the generator is
+      tuned to maximum. This will make it easy to find the 0.707 mark.
+   5. Tune the generator above resonance until the meter reading is 0.707 of the maximum
+      reading. Note the generator frequency.
+   6. Calculate circuit Q using the equation of Figure 4-6
+
+
+
+
+Ver. 2.0                                                                                           4-12
+
+=== page 31 ===
+          AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+
+
+                             Figure 4-6
+                   Measuring Q of Resonant Circuits
+
+
+
+
+Ver 2.0                                                         4-13
+
+=== page 32 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+4.1.7 Measuring Impedance of Resonant Circuits:
+Any resonant circuit will have some impedance at the resonant frequency. The impedance will
+change as frequency changes. This includes (transformers (tuned and untuned), tank circuits, etc.
+In theory, a serial, resonant circuit has zero impedance, while a parallel-resonant circuit has
+infinite impedance, at the resonant frequency. In practical circuits, this impossible since there will
+always be some resistance in the circuit.
+
+It is often convenient to find the actual impedance a completed circuit, at a given frequency. Also,
+it may be necessary to fine tune the impedance of a component so that circuit values can be
+designed around the impedance. For example: an IF transformer will present an impedance at both
+its primary and secondary coils and may not be specified in the receiver specifications.
+
+The impedance of a resonant circuit, or component, can be measured using a signal generator and a
+meter with an RF probe. An electronic voltmeter will provide the least loading effect on the circuit
+and will more accurate. The procedure for impedance measurement at radio frequencies is the
+same as for audio frequencies, as discussed in a previous paragraph, accept as follows:
+
+   1. An RF signal generator is used as the signal source
+   2. A meter and RF probe
+
+If the circuit or component under measurement has both an input and output (such as a
+transformer) the opposite side or winding must be terminated in its normal load. For example, if
+the input (primary) impedance of a transformer is to be measured, the output (secondary)
+impedance should be terminated in a load. A fixed resistance can be used to simulate the
+resistance. If impedance of a tuned circuit is to be measured, tune circuit to peak or dip, then
+measure impedance at resonance. Once resonant impedance is found, the signal generally can be
+tuned to other frequencies to find the corresponding impedance.
+
+
+
+
+Ver. 2.0                                                                                          4-14
+
+=== page 33 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+4.1.8 AM and PM Receiver Alignment:
+The alignment procedures for the IF stages of an AM receiver are essentially the same as those for
+an FM receiver. However, the meter must be connected at different points in the corresponding
+detector, as shown in Figure 4-7. In either case the meter is set to measure direct current, and the
+RF probe is not used. In those cases where IF stages are being tested without a detector (such as
+during design), an RF probe is required. As shown in Figure 4-7 the RF probe is connected to the
+secondary of the final IF output transformer.
+
+
+
+
+                                            Figure 4-7
+                                          Aligning the IF
+
+   1. Connect equipment as shown in Figure 4-7
+   2. Set meter to measure DC, and connect it to the appropriate test point (with or without an
+      RF probe as applicable).
+   3. Place signal generator in operation and adjust the generator frequency to the receiver
+      intermediate frequency. Check the receiver specifications to verify correct frequency. Use
+      an unmodulated output from the signal generator.
+   4. Adjust windings of the IF transformers (capacitor or tuning slug) in turn, starting with the
+      last stage and working toward the first stage. Adjust each winding for maximum reading.
+   5. Repeat the procedure to make sure the tuning of one transformer has no effect on the
+      remaining adjustments. Often, the adjustments will interact.
+
+
+
+
+Ver 2.0                                                                                         4-15
+
+=== page 34 ===
+                     AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+4.1.9 AM and FM RF Alignment:
+The alignment procedures for the RF stages (RF amplifier, local oscillator, and mixer/converter) of
+an AM receiver are essentially the same as for an FM receiver. Again, it is a matter of connecting
+the meter to the appropriate test point. The same test points used for IF alignment can be used for
+aligning RF stages as shown in Figure 4-8. However, if an individual RF. stage is to be aligned, the
+meter must be connected to the secondary winding of the RF stage output transformer, through an
+RF probe.
+
+
+
+
+                                            Figure 4-8
+                                      Aligning the RF Stages
+
+The procedure is as follows:
+
+   1. Connect equipment as shown in Figure 4-8
+   2. Set meter to measure dc, and connect it to the appropriate test point (with or without an
+      RF probe as applicable)
+   3. Adjust generator frequency to some point near high end of receiver operating frequency Use
+      an unmodulated output from the signal generator
+   4. Adjust RF stage trimmer for maximum reading on the meter
+   5. Adjust generator frequency to the low end of the receiver operating frequency
+   6. Adjust oscillator stage trimmer for maximum reading on the meter
+   7. Repeat to make sure resonant circuits "track" across the entire required tuning range
+
+
+
+
+Ver. 2.0                                                                                        4-16
+
+=== page 35 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+
+5      TESTING TRANSMITTER RF CIRCUITS:
+It is possible to test and adjust transmitter RF circuits using a meter with an RF probe. If an RF
+probe not available, or as an alternate, it is possible to use a circuit such as shown in Figure 5-1.
+This circuit is essentially a pick-up coil which is placed near the RF circuit inductance, and a
+rectifier that converts the RF into a d-c voltage for measurement on a meter. The basic procedures
+are as follows:
+
+
+
+
+                                             Figure 5-1
+                                             RF Pick-Up
+
+    1. Connect equipment as shown in Figure 5-2. If the circuit being measured is an amplifier,
+       without an oscillator, a drive signal must be supplied by means of a signal generator. Use an
+       unmodulated signal, at the correct operating frequency.
+
+
+
+
+                                          Figure 5-2
+                            Measuring Transmitter Resonant Circuits
+
+
+
+
+Ver 2.0                                                                                           5-1
+
+=== page 36 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+   1. In turn, connect meter (through an RF probe or special circuit of Figure 5-1 to each stage or
+      RF circuit. Start with the first stage (this will be the oscillator if the circuit under test is a
+      complete transmitter), and work toward the final (or output) stage.
+   2. A voltage indication should be obtained at each stage. Usually, the voltage indication will
+      increase with each amplifier stage. Some stages may be frequency multipliers and provide
+      no voltage amplification.
+   3. If a particular stage is to be tuned, adjust tuning control for a maximum reading on the
+      meter. If stage is to be operated with a load (such as the final amplifier into an antenna),
+      the load should be connected, or a simulated balanced under these conditions, the fault is
+      usually a serious mismatch of diodes or other components
+
+
+
+
+Ver. 2.0                                                                                             5-2
+
+=== page 37 ===
+                       AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+
+6        TESTING ANTENNAS:
+6.1.1 General:
+Antennas and transmission lines are often a mystery to most people. The testing can be even more
+of a mystery and can give totally wrong results
+6.1.2 Measuring Voltage Standing Wave Ratio (VSWR):
+The measurement of VSWR is the measurement of the power output with respect to the reflected
+signal in an antenna system expressed in decibels (db). The VSWR is caused due to impedance
+mismatch between two or more circuits. For a simple cable assembly, there will be a mismatch
+where the connector is mated with the cable. There may be an impedance mismatch caused by nick
+or cuts in a cable. At microwave frequencies, the material properties as well as the dimensions of
+the cable or connector plays important role in determining the impedance match or mismatch. A
+high value of return-loss denotes quality of the system under test (or device under test). For
+example, a cable with a return loss of 21 db is better than another similar cable with a return loss
+of 14 db, and so on.
+6.1.3 Equipment Required to Measure VSWR):
+Typically, for a device or a system, VSWR is measured at the input. The following equipment is used
+to measure VSWR of a co-axial cable at microwave frequencies:
+
+    1.   Frequency source (transmitter at a low power setting)
+    2.   Network Analyzer (either a scalar network analyzer or a vector network analyzer)
+    3.   Detector with calibration source
+    4.   Reflection bridge (SWR Meter)
+    5.   Co-axial Short
+    6.   Cable/Antenna system under test (this could be any device under test)
+    7.   A 10dB attenuator (optional, but recommended)
+
+
+
+
+Ver 2.0                                                                                         6-1
+
+=== page 38 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+
+7      TESTING POWER SOURCES:
+7.1    POWER SUPPLIES
+The basic function of a power supply is to convert alternating current into direct current. In the
+case of a DC-DC converter, direct current is converted to direct current at a different voltage
+(usually higher). Either way, the power-supply function can be checked by measuring the output
+voltage. For a thorough test of a power supply, output voltage should be measured without load,
+with a full load, and possibly with a partial load. If a power supply delivers the full rated output
+voltage, into a full-rated load, the basic power-supply function is met. In addition, it is often
+helpful to measure the regulating effect of a power supply, the power supply internal resistance,
+and the amplitude of any ripple at the power supply output Also, since the operation of most
+power-supply circuits is dependent upon characteristics of a transformer, it is convenient
+(particularly at the breadboard stage) to test the transformer as a separate component.
+7.1.1 Measuring Power-Supply Output:
+Figure 7-1 is the working schematic of a basic power-supply test circuit. This arrangement permits
+the power supply to be tested at no load, half-load, and full-load, depending upon the position of
+load selector switch S1. With S1 in position 1, there is no load on the power supply. In positions, 2
+and 3, there is half load and full load, respectively. Load resistors R1 and R2 should be non-inductive
+so a reactance is not placed on the power-supply output. (Generally, the output load is considered
+as pure resistance, for test purposes.)
+
+
+
+
+                                            Figure 7-1
+                                  Measuring Power Supply Output
+
+
+
+Ver. 2.0                                                                                               7-2
+
+=== page 39 ===
+                        AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+As shown by equations in Figure 7-1, values of R1 and R2 are selected on the basis of output voltage,
+and load current (maximum or half load). For example, if power supply is designed for an output of
+25 VDC at 500-mA full load, the value of R2 should be:
+
+                 25
+          R2 =          =50Ω
+                 0.5
+
+The value of R1 should be:
+
+                 25
+          R1 =          =100Ω
+                 0.25
+
+For practical purposes, where more than one power supply is to be tested, R1 and R2 should be
+variable, and adjusted to correct resistance value before test (using an ohmmeter with power
+removed. If only one supply is to be tested; or as a temporary test setup, fixed resistors can be
+used. Either way, the resistors should be composition (not wire-wound), and must be capable of
+dissipating the rated power without overheating. For example, using the previous values for R1 and
+R2, the power dissipation of R1 is:
+
+        25 x 0.5 or 125 W (use at least 15 W)
+
+and the dissipation for R2 is:
+
+        25 X 0.25 or 6.25 W (use at least 10 W)
+
+To measure power-supply output, use the following procedure:
+
+   1.   Connect equipment as shown in Figure 7-2
+   2.   If R1 and R2 are adjustable, set them to the correct values, using the equations
+   3.   Apply power. Measure the output voltage at each position of S1
+   4.   Calculate current at positions 2 and 3 of S1, using the equation for actual load current. For
+        example, assume that R1 is 100 Ω, and the meter indicates 22 V at position 2 of S1. Then,
+        actual load current is 22 ÷ 100 or 220 mA. If the power supply output was 25 V at position 1,
+        and dropped to 22 V at position 2, this means that the power supply will not produce full
+        output with a load. This is an indication of poor regulation (possibly resulting from poor
+        design or overload).
+7.1.2 Measuring Power-Supply Regulation:
+Power-supply regulation is usually expressed as a percentage (%), and is determined with the
+following equation:
+
+                                      No-load voltage - Full-load voltage
+        Percentage of regulation =
+                                               Full-load voltage
+
+A low percentage-of-regulation figure is desired since it indicates that the output voltage changes
+very little with load. The following steps are used when measuring power-supply regulation. The
+same procedure can be used for power supplies with or without a regulation circuit.
+
+   1. Connect equipment as shown in Figure 7-2
+   2. If R2 is adjustable, set it to the correct value, using the equation
+
+
+Ver 2.0                                                                                           7-3
+
+=== page 40 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+   3. Apply power. Measure output voltage at position 1 (no-load) and position 3 (full-load)
+   4. Using the equation, calculate percentage of regulation. For example, if no-load voltage was
+      25 V, and full-load voltage was 20 V, percentage of regulation is (25-20) -7- 20 or 25 % (very
+      poor regulation)
+   5. The power-supply regulation is usually poor (high percentage) if the internal resistance is
+      high
+7.1.3 Measuring Power-Supply Internal Resistance:
+Power-supply internal resistance is determined with the following equation:
+
+                                      No-load voltage - Full-load voltage
+              Internal resistance =
+                                                    Current
+
+A low internal resistance is most desirable since it indicates that the output voltage will change
+very little with load. To measure power-supply internal resistance, use the following procedure.
+
+   1. Connect equipment as shown in Figure 7-2
+   2. If R2 is adjustable, set it to the correct value, using the equation
+   3. Apply power. Measure the output voltage at position 1 (no-load) and position 3 (full-load)
+   4. Calculate actual load current at position 3 (full-load). For example, if R2 was adjusted to 50
+      Ω, and output voltage, at position 3 was 20 V (as in the previous example), the actual load
+      current would be 20 -:- 50 or 400 mA
+   5. With no-load voltage, full-load voltage, and actual current established, find the internal
+      resistance using the equation given. For example, with no-load voltage of 25 V, a full-load
+      voltage of 20 V, and a current of 400 mA (0.4 A), the internal resistance is (25 - 20) -:- 0.4 or
+      12.5 Ω
+7.1.4 Measuring Power-Supply Ripple:
+Any power supply, no matter how well regulated, or filtered, will have some ripple. This ripple can
+be measured with a meter or oscilloscope. Usually, the factor of most concern is the ratio between
+ripple and full DC output voltage. For example, if 3 V of ripple is measured, together with a 1O0-V
+d-c output, the ratio would be 3/100 (or 3 per cent ripple).
+7.1.4.1 Measuring Ripple with a Meter:
+Connect equipment as shown in Figure 7-2.
+
+   1. If R2 is adjustable, set correct value, using equation. Ripple is measured under full-load
+   2. Apply power. Measure DC output voltage at position 3 (full-load)
+   3. Set meter to measure alternating current. Any voltage measured under these conditions is
+      AC ripple
+   4. Find % of ripple, as a ratio between the two voltages (AC/DC)
+   5. One problem often overlooked in measuring ripple is that any ripple voltage (single-phase,
+      three-phase, full-wave, half-wave, etc.) is not a pure sine wave. Most meters provide
+      accurate AC voltage indications only for pure sine waves. A more satisfactory method of
+      measuring ripple is with an oscilloscope, where peak value can be measured directly
+
+
+
+
+Ver. 2.0                                                                                             7-4
+
+=== page 41 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+7.1.4.2 Measuring Ripple with an Oscilloscope
+An oscilloscope can display a ripple waveform. This provides amplitude, frequency, and nature of
+any ripple voltage data.
+
+Usually, oscilloscope is set to AC when measuring ripple, this blocks DC output of the power supply.
+Normally, ripple voltage is small in relation to power-supply voltage. Therefore, if the oscilloscope
+gain is set to display the ripple, the power-supply DC voltage would deflect display off screen;
+
+   1. Connect equipment as shown in Figure 7-2 (a)
+   2. Apply power. If test is made under load conditions, close switch S1. Open switch S1 for a no-
+      load test. The value of R1 must be selected to provide the power supply with the desired
+      load.
+
+
+
+
+                                         Figure 7-2
+                      Measuring Power-Supply Ripple with an Oscilloscope
+
+   3. Adjust oscilloscope sweep frequency and "sync" controls to produce two or three stationary
+      cycles of each wave on screen.
+   4. Measure peak amplitude of ripple on voltage-calibrated vertical scale of oscilloscope.
+
+
+
+Ver 2.0                                                                                           7-5
+
+=== page 42 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+   5. Measure frequency of the ripple on horizontal scale.
+   6. When measuring ripple frequency, note that a full-wave power supply produces two ripple
+      "humps" per hertz (as shown in Figure 7-2 (b)), whereas a half-wave power supply produces
+      one "hump" per hertz (Figure 7-2 (c)).
+   7. If power-supply DC output must be measured simultaneously with ripple, set oscilloscope for
+      DC mode. Baseline should be deflected upward to DC level, and ripple should be displayed
+      at that level (Figure 7-2d). If this drives the display off screen, reduce vertical gain and
+      measure DC output. Then return gain to a level where ripple can be measured, and use the
+      vertical position control to bring display back onto screen for ripple measurement. This
+      procedure works with most oscilloscopes.
+   8. A study of ripple waveform can reveal defects in a power supply due to poor design or
+      defective components. For example, if a power supply is unbalanced (one rectifier passing
+      more current than the others), ripple "humps" are unequal in amplitude. If there is noise or
+      fluctuation in the power supply (particularly in Zener diodes, if used) the ripple "humps"
+      vary in amplitude or shape. If the ripple varies in frequency, the AC source is varying. If a
+      full-wave power supply produces a half-wave output, one rectifier is not passing current.
+7.1.5 Measuring Transformer Characteristics:
+If a regulator does not prove satisfactory, the fault may be with the transformer. While it is usually
+simple to substitute other power-supply components (rectifiers, capacitors, etc.) during the
+breadboard test, it is more practical to test a transformer (unless another transformer is readily
+available for substitution).
+
+The obvious test is to measure the transformer windings for opens, shorts, and the proper
+resistance value with an ohmmeter. In addition to basic resistance checks, it is possible to test a
+transformer's proper polarity markings, regulation, impedance ratio, and center-tap balance with a
+voltmeter.
+7.1.5.1 Measuring Transformer Phase Relationships:
+'When two supposedly identical transformers must be operated in parallel, and the transformers are
+not marked as to phase or polarity, the phase relationship can be checked using a voltmeter and
+power source. The test circuit is shown in Figure 7-3. For power transformers, the source should be
+line voltage (115 V). Other transformers can be tested with a lower voltage dropped from a line
+source or (in extreme cases) from an audio generator.
+
+
+
+
+                                           Figure 7-3
+                           Measuring Transformer Phase Relationships
+
+The transformers are connected in proper phase relationship if the meter Input voltage reading is
+zero or very low. The transformers are out-of-phase if the secondary output voltage is double that
+of the normal secondary output. This condition can be corrected by reversing either primary or
+
+
+
+Ver. 2.0                                                                                            7-6
+
+=== page 43 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+secondary leads (but not both) of one transformer (but not both transformers). If meter indicates
+some secondary voltage, it is possible that one transformer has a greater output than the other.
+This condition results in considerable local current in the secondary winding and produces a power
+loss (if not actual damage to the transformers).
+7.1.5.2 Checking Transformer Polarity Markings:
+Many transformers are marked as to polarity or phase. These markings may consist of dots, color-
+coded wires, or some similar system. Unfortunately, transformer polarity markings are not always
+standard. This can prove very confusing during the breadboard stage of design.
+
+Generally, transformer polarities are indicated on schematics as dots next to terminals. When
+standard markings are used, dots indicate electrons are flowing into the terminal with the dot and
+out of the secondary terminal with the dot. Therefore, dots have the same polarity so far as the
+external circuits are concerned. No matter what system is used, the dots or other markings show
+relative phase, since instantaneous polarities are changing in the windings.
+
+From a practical design standpoint, there are only two problems of concern:
+
+   1. Relationship of primary to secondary
+   2. Relationship of markings on one transformer to those on another
+
+The phase relationship of primary to secondary can be found using test circuit of Figure 7-4. First
+check voltage across terminals 1 and 3, then across 1 and 4 (or 1 and 2). Assume that there is 3 V
+across primary, with 7 V across secondary. If windings are as shown in Figure 6-4a, 3 V will be added
+to the 7 V and will appear as 10 V across terminals 1 and 3. If windings are as shown in Figure 7-4b,
+voltages oppose each other, and appear as 4 V (7 - 3) across terminals 1 and 3.
+
+
+
+
+                                           Figure 7-4
+                             Checking Transformer Polarity Markings
+
+
+Ver 2.0                                                                                           7-7
+
+=== page 44 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+The phase relationship of one transformer marking to another can be found using the test circuit of
+Figure 7-5. Assume that there is a 3 V output from the secondary of transformer A, and a 7 V output
+from transformer B. If the markings are consistent on both transformers, the two voltages will
+oppose, and 4 V is indicated. If the markings are not consistent, the two voltages will add, resulting
+in a 10 V reading.
+
+
+
+
+                                            Figure 7-5
+                             Verifying Transformer Polarity Markings
+
+7.1.5.3 Checking Transformer Regulation
+All transformers have some regulating effect, even though not used in a power supply with a
+regulator circuit. That is, the output voltage of a transformer tends to remain constant with
+changes in load. Regulation is usually expressed as:
+
+                                          No-load voltage - Full-load voltage
+           Percentage of regulation =
+                                                    Full-load voltage
+
+However, some manufacturers rate their transformers by:
+
+                                          No-load voltage - Full-load voltage
+           Percentage of regulation =
+                                                     No-load voltage
+
+Whichever factor is used, keep in mind that transformers do not provide good regulation, even
+though designed for power supply use. The regulation effect produced by a transformer is
+determined by core material, winding arrangement, wire size, etc. From a practical design
+standpoint a transformer with very poor regulation requires extra filtering and/or regulation.
+Often, an inexpensive transformer will show poor regulation. Thus savings on the main transformer
+are offset by increased cost of filter and regulator components.
+
+Transformer regulation can be tested using the circuit of Figure 7-5. The value of R1 (load) should
+be selected to draw maximum rated current from the secondary. For example, if the transformer is
+to be used with a power supply designed to deliver 100 Watts and the secondary output voltage is
+25 V, the value of R1 should be such that 4 Amps should flow.
+
+
+
+
+Ver. 2.0                                                                                           7-8
+
+=== page 45 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+
+
+                                            Figure 6-5
+                                 Testing Transformer Regulation
+
+                         25
+                  R1 =         6.25 Ω
+                         4
+
+First, measure the secondary output voltage without a load, and then with a load. Use either
+equation to find the percentage of regulation.
+
+7.1.5.4 Checking Transformer Impedance Ratio:
+The impedance ratio of a transformer is the square of the winding ratio. For example, if the
+winding ratio of a transformer is 15-to-1, the impedance ratio is 225-to-1. Any impedance value
+placed across one winding is reflected onto the other by a value equal to the impedance ratio.
+Assuming an impedance ratio of 225 to-1, and 1800Ω impedance placed on the primary, the
+secondary would then have reflected impedance of 8Ω. Likewise, if 1OΩ impedance were placed on
+the secondary, the primary would have a reflected impedance of 2250Ω.
+
+Impedance ratio is related to turns ratio (primary to secondary). However, turns ratio information is
+not always available, so the ratio must be calculated using a test circuit as shown in Figure 6-26.
+Measure both the primary and secondary voltage. Divide the larger voltage by the smaller, noting
+which is primary and which is secondary. For convenience, set either the primary or secondary to
+some exact voltage.
+
+   1. The turns ratio is equal to one voltage divided by the other.
+   2. The impedance ratio is the square of the turns ratio.
+
+For example, assume the primary shows 115 V, with 23 V at the secondary. This indicates a 5-to-1
+turns ratio, and a 25-to-1 impedance ratio. .
+
+
+
+
+Ver 2.0                                                                                           7-9
+
+=== page 46 ===
+                      AM 5-266 System Fundamentals – Circuit Test Methods
+
+
+
+
+                                   Turns Ratio = V1/V2 or V2/V1
+                               Impedance Ratio = (V1/V2)2 or (V2/V1)2
+
+                                         Figure 6-7
+                      Measuring Transformer Turns and impedance Ratios
+
+7.1.5.5 Checking Transformer Winding Balance
+There is always some imbalance in center-tapped transformers (such as used in DC-DC converters).
+That is, the turns ratio and impedance are not exactly the same on both sides of the center tap. A
+large imbalance can impair operation of any circuit, but especially a circuit such as used in DC-DC
+converters.
+
+It is possible to find a large imbalance by measuring DC resistance on either side of the center tap.
+However, a small imbalance might not show up.
+
+It is usually better to measure voltage on both sides of a center tap, as shown in Figure 6-8. If
+voltages are equal, the transformer winding is balanced. If a large imbalance is indicated by a large
+voltage difference, the winding in question should then be checked with an ohmmeter for shorted
+turns, poor design, etc.
+
+
+
+
+                                            Figure 6-8
+                                   Testing Transformer Balance
+
+
+
+
+Ver. 2.0                                                                                         7-10
+

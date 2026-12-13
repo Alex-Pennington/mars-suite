@@ -1,0 +1,715 @@
+=== page 1 ===
+                                                               AM 5-299
+
+
+
+
+                       DATA CHARTS
+                                    AND
+                              TABLES
+
+
+                            January 2011
+                                Version 1.0 July 2013
+
+
+
+
+DISTRIBUTION RESTRICTION: Approved for public release. Distribution is unlimited.
+
+
+
+
+              DEPARTMENT OF THE ARMY
+          MILITARY AUXILIARY RADIO SYSTEM
+         FORT HUACHUCA ARIZONA 85613-7070
+
+=== page 2 ===
+This Page Intentionally Left Blank
+
+=== page 3 ===
+                                            CHANGE PAGE
+                                              INSERT LATEST CHANGED PAGES. DISTROY SUPERSEDED PAGES
+LIST OF EFFECTIVE PAGES                       NOTE     The portion of this text affected by the changes is indicated by a vertical
+                                                       line in the outer margins of the page. Changes to illustrations are
+                                                       indicated by shaded or screened areas or by miniature pointing hands.
+
+
+
+     Changes of issue for original and changed pages
+     are:
+     ORIGINAL………..0………………….
+     CHANGE…………1
+
+
+
+
+Page                 Change                Page                             Change       Page                              Change
+ NO.                  No.                  NO.                               No.         No.                                No.
+Title – …………………………………….0
+1 - 25- ………………………..……….0
+
+
+
+
+                                       *Zero in this column indicates an original page
+A              Change 0                                                                                                   US Army
+
+     1.       RETAIN THIS NOTICE AND INSERT BEFORE TABLE OF CONTENTS.
+     2.       Holders of this document will verify that page changes and additions indicated above have been entered.
+              This notice page will be retained as a check sheet. This issuance, together with appended pages, is a
+              separate publication. Each notice is to be retained by the stocking points until the standard is completely
+              revised of canceled.
+
+=== page 4 ===
+IMPROVEMENTS
+(Suggested corrections, or changes to this document, should be submitted through your State
+Director to the Regional Director. Any Changes will be made by the National documentation team.
+
+DISTRIBUTION
+Distribution is unlimited.
+
+VERSIONS
+The Versions are designated in the footer of each page if no version number is designated the version is
+considered to be 1.0 or the original issue. Documents may have pages with different versions designated; if so
+verify the versions on the “Change Page” at the beginning of each document.
+
+REFERENCES
+The following references apply to this manual:
+
+Allied Communications Publications (ACP):
+ACP - 167 - Glossary of Communications Electronics Terms
+
+US Army Manuals
+MIL-STD-4051
+
+Commercial References
+   1. Basic Electronics, Components, Devices and Circuits; ISBN 0-02-81860-X, By William P. Hand and
+      Gerald Williams Glencoe/McGraw Hill Publishing Co.
+   2. Standard Handbook for Electrical Engineers - McGraw Hill Publishing Co
+   3. Handbook for Chemistry and Physics, Math Tables - McGraw Hill Publishing Co
+
+CONTRIBUTORS
+This document has been produced by the Army MARS Technical Writing Team under the authority of Army
+MARS HQ, Ft Huachuca, AZ. The following individuals are subject matter experts who made significant
+contributions to this document.
+
+        William P Hand
+
+=== page 5 ===
+                                                 CONTENTS
+1 ELECTRICAL ...................................................................................................................... 3
+    1.1       WIRE SIZE ........................................................................................................................... 3
+    1.2       POWER CABLING: ................................................................................................................. 4
+    1.3       COAX CABLE ........................................................................................................................ 5
+2 MECHANICAL .................................................................................................................... 6
+    2.1       SCREW SIZE ........................................................................................................................ 6
+3 WEATHER ........................................................................................................................ 10
+    3.1       TEMPERATURE CONVERSION TABLE:.................................................................................... 10
+    3.2       WIND-CHILL MEASUREMENT TABLE: ..................................................................................... 11
+4 TIME CONVERSION ........................................................................................................ 12
+    4.1       ZULU/LOCAL TIME CONVERSION .......................................................................................... 12
+5 COLOR CODES ............................................................................................................... 13
+    5.1       RESISTOR .......................................................................................................................... 13
+
+6 EQUATIONS FOR ELECTRONICS .................................................................................. 14
+7 MATH ................................................................................................................................ 17
+    7.1       POWERS OF 10 FOR FREQUENCY ....................................................................................... 17
+    7.2       FRACTION T0 DECIMAL TO METRIC: ..................................................................................... 18
+    7.3       FOURIER SERIES: ............................................................................................................... 20
+
+=== page 6 ===
+                                                       AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+                                                PREFACE
+Improvements
+(U) Suggested corrections, or changes to this document, should be submitted through your State Director to the
+Regional Director. Any Changes will be made by the National documentation team.
+
+
+Distribution
+(U) Distribution is limited to the Department of Defense, U.S. Government agencies and authorized Army MARS
+members. Publication on the Internet or other public access electronic bulletin boards is strictly prohibited.
+
+(U) This document contains operational information. Requests from outside the U.S. Government for release of
+this publication under the Freedom of Information Act or the Foreign Military Sales Program must be made to:
+
+                COMMANDER, NETCOM/9th SC (A)
+                ATTN: NETC-PE
+                2133 Cushing St.
+                Fort Huachuca, AZ
+                85613-7070.
+
+
+Protection and Destruction
+(U) This document contains information identified as “For Official Use Only” (FOUO). Material identified as FOUO
+should not be left where unauthorized personnel have access to its contents.
+
+When not being used, it should be protected and stored in a locked file cabinet or drawer. When no longer
+required for use or when superseded, it should be destroyed by tearing, shredding or burning.
+
+Specific content that is FOUO is identified at the beginning of a paragraph with the abbreviation “FOUO” inside
+parentheses (e.g. (FOUO)) or by a marking at the bottom of the page, figure or a table.
+
+(U) This document or any segment marked FOUO shall not be transmitted on any unsecured network, internet
+site or bulletin board system.
+
+
+Versions
+(U) The Versions are designated in the footer of each page if no version number is designated the version is
+considered to be 1.0 or the original issue. Documents may have pages with different versions designated; if so
+verify the versions on the “Change Page” at the beginning of each document.
+References:
+
+
+
+
+Ver. 1.0                                                                                                          1
+
+=== page 7 ===
+                                        AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+Acronyms and Abbreviations:
+       Abbreviations   Definition
+
+       AM              Amplitude Modulated
+       ANCS            Alternate Net Control Station
+       APC             Allied Communications Publication
+       AR              Army Regulation
+       BT              Break
+       C               Celsius
+       CCTV            Closed Circuit Television
+       CK              Check the count of words
+       CW              Continuous Wave (Morse Code)
+       DoD             Department of Defense
+       DoT             U.S. Department of Transportation
+       DTG             Date Time Group
+       ECOM            Emergency Communications
+       EPA             Environmental Protection Agency
+       F               Fahrenheit
+       FOUO            Official Use Only
+       FM                   1. Frequency modulated
+                            2. From
+                            3. Field Manual
+
+       GHz             Gigahertz 1,000,000 Hertz
+       HVAC            High Voltage AC
+       HM              Hazardous Materials ()
+       Hz              Hertz, one cycle per second
+       KHz             Kilohertz, 1,000 Hertz
+       L               Length
+       LAN             Local Area Network
+       MF              Field Manual
+       MHz             Megahertz, 1,000,000 Hertz
+       MIL             Military
+       MSDS            Material Safety Data Sheets
+
+
+
+
+                                                                                           2
+
+=== page 8 ===
+                       AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+
+
+1          ELECTRICAL
+1.1        WIRE SIZE
+
+
+
+
+Ver. 1.0                                                                       3
+
+=== page 9 ===
+                        AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+1.2 POWER CABLING:
+Regardless of the type of power supply used, you should design cabling from the power supply to
+the radio to minimize the voltage loss. This loss occurs because wire is not a perfect conductor of
+electricity. The longer the distance between a power supply and a radio, the greater the voltage
+drop will be. The power supply should not be more than 25 feet from a radio.
+
+There are two reasons for this: First, the voltage drop that is experienced over 25 feet, even when
+large conductor cabling is used, is not acceptable because the performance (such as a lowered
+transmitter output power) can decline. Second, the longer the power cabling, the more chance that
+it will fail because of any number of unforeseen circumstances.
+
+
+
+
+                                           Figure 3-2
+                             Minimum Wire Gauge Recommendations
+                                      for DC Installations
+
+Electricity in wires behave somewhat like water in a garden hose. The pressure of the water is
+analogous to voltage (electrical "pressure"), the internal friction in the hose is analogous to wiring
+resistance and size of the hose is analogous to size of wire. (the water faucet is equivalent to a
+switch, too.) When electricity flows from power supply to radio at low current levels, internal
+resistance of the wire has little effect. However, as current increases, voltage drop becomes more
+pronounced. Remember the garden hose? When you shut off the nozzle, hose pressure is high.
+Voltage in the wire is also high. But turn on the nozzle, and pressure along the hose drops; and you
+can get only so much water through the hose. Now apply this effect to your power wiring: Turn on
+the radio a little bit, such as the receive mode where little power is drawn, and things will likely be
+just fine with #16 or #14 wire at 25 feet. But turn on the transmitting portion of the transceiver and
+nothing will work correctly because voltage will drop dramatically. This is a good demonstration of
+Ohm’s Law, which we discuss in another section of this document.
+
+
+
+Ver. 2.0                                                                                              4
+
+=== page 10 ===
+                        AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+Having power cables which are too small is like trying to fill a storm drain with a garden hose--it
+can't be done properly without doing something to keep the storm drain from working and doing its
+job.
+
+Let's consider wire sizes between power source and radio. At 25 feet, #6 wire is recommended. At
+12 feet, #6 wire is even better. It is also recommend at 2 feet, you could use #8 wire but #6 would
+be better. The larger the wire the less resistance (Loss) you have. Reference Table 3-1.
+
+Obviously there is a physical and cost constraint to wire size. It would be great if the power from
+the battery in your vehicle could be feed to your transceiver with 800,000 circular mills cable
+because of the loss in the cable but it would be totally impracticable to even attempt to use such a
+large cable. It would be almost physically impossible to run a wire the size of your arm in a vehicle
+like that. However a #6 wire would be easily installed and the current carrying capability would be
+well within the range of what was needed.
+
+
+1.3 COAX CABLE
+Common 50 Ohm Coax Attenuation (dB per 100 feet)
+
+ MHz                  30      50     100      146      150      440        450     1000       2400
+RG-174                5.5     6.6     8.8       13                25                 30         75
+LMR-100A              3.9     5.1              8.8      8.9     15.6      15.8
+RG-58A/U              2.5     4.1     5.3      6.1      6.1     10.4      10.6       24        38.9
+LMR-200               1.8     2.3              3.9      4.0      6.9       7.0                 16.5
+RG-8X                 2.0     2.1     3.0      4.5      4.7      8.1       8.6                 21.6
+LMR-240               1.3     1.7              3.0      3.0      5.2       5.3                 12.7
+LMR-240 Ultra         1.3     1.7              3.0      3.0      5.2       5.3                 12.7
+RG-213                1.2     1.6     1.9      2.8      2.8      5.1       5.1       8.0       13.7
+RG-214                1.2     1.6     1.9      2.8      2.8      5.1       5.1       8.0       13.7
+LMR-400               0.7     0.9              1.5      1.5      2.7       2.7                  6.6
+LMR-400 Ultra         0.7     0.9              1.5      1.5      2.7       2.7                  6.6
+9086                                  1.4                        2.8       2.8
+9913                  0.8                      1.5               2.8       2.8                  7.5
+
+
+
+
+Ver. 2.0                                                                                              5
+
+=== page 11 ===
+                        AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+
+
+2          MECHANICAL
+2.1        SCREW SIZE
+                                           Table 2-1
+                                       Number Cap Screws
+
+                                                                                  Clearance
+                                Screw Head        Counterbore      Countersink
+ Screw       Decimal   Hex                                                          Drills
+                                                                    Diam, 60°
+  Size        Equiv.   Key     Diam.    Height   Diam.    Depth                  Norm.   Close
+                                                                       (in)
+                                (in)     (in)     (in)     (in)                   Fit     Fit
+    No. 0     0.060    0.050   0.096    0.060      1/8    0.060        0.074      #49     #51
+    No. 1     0.073    1/16    0.118    0.073     5/32    0.073        0.087      #43     #46
+    No. 2     0.086    5/64    0.140    0.086     3/16    0.086        0.102      #36    3/32"
+    No. 3     0.099    5/64    0.161    0.099     7/32    0.099        0.115      #31     #36
+    No. 4     0.112    3/32    0.183    0.112     7/32    0.112        0.130      #29     1/8"
+    No. 5     0.125    3/32    0.205    0.125      1/4    0.125        0.145      #23    9/64"
+    No. 6     0.138    7/64    0.226    0.138     9/32    0.138        0.158      #18     #23
+    No. 8     0.164    9/64    0.270    0.164     5/16    0.164        0.188      #10     #15
+ No. 10       0.190    5/32    0.312    0.190      3/8    0.190        0.218      #2      #5
+ No. 12       0.216    5/32    0.345    0.216     13/32   0.216                  1/4"    15/64"
+
+
+
+
+Ver. 1.0                                                                                          6
+
+=== page 12 ===
+                       AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+                                           TABLE 2-2
+                                     Fractional Cap Screws
+
+                              Screw Head       Counterbore      Countersink     Clearance Drills
+ Screw      Decimal   Hex
+                             Diam. Height     Diam.     Depth    Diam, 60°      Norm.      Close
+  Size       Equiv.   Key
+                              (in)  (in)       (in)      (in)       (in)         Fit        Fit
+     1/4"     0.250   3/16   0.375   0.250      7/16    0.250           0.278      9/32"   17/64"
+   5/16"      0.313    1/4   0.469   0.313     17/32    0.313           0.346     11/32"   21/64"
+     3/8"     0.375   5/16   0.563   0.375        5/8   0.375           0.415    13/32"    25/64"
+   7/16"      0.438    3/8   0.656   0.438     23/32    0.438           0.483    15/32"    29/64"
+     1/2"     0.500    3/8   0.750   0.500     13/16    0.500           0.552    17/32"    33/64"
+   9/16"      0.563   7/16   0.844   0.563     29/32    0.563                    39/64"    37/64"
+     5/8"     0.625    1/2   0.938   0.625         1    0.625           0.689    21/32"    41/64"
+     3/4"     0.750    5/8   1.125   0.750    1-3/16    0.750           0.828    25/32"    49/64"
+     7/8"     0.875    3/4   1.313   0.875      1-3/8   0.875           0.963    29/32"    57/64"
+       1"     1.000    3/4   1.500   1.000      1-5/8   1.000           1.100    1-1/32"   1-1/64"
+  1-1/8"      1.125    7/8   1.688   1.125   1-13/16    1.125                   1-11/64"      #26
+  1-1/4"      1.250    7/8   1.875   1.250         2    1.250           1.370    1-5/16"   1-9/32"
+                                                                                               1-
+  1-1/2"      1.500     1    2.250   1.500      2-3/8   1.500           1.640    1-9/16"
+                                                                                           17/32"
+                                                                                               1-
+  1-3/4"      1.750 1-1/4    2.625   1.750      2-3/4   1.750           1.910   1-13/16"
+                                                                                           25/32"
+       2"     2.000 1-1/2    3.000   2.000      3-1/8   2.000           2.180    2-1/16"   2-1/32"
+
+
+
+
+Ver. 2.0                                                                                             7
+
+=== page 13 ===
+                       AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+                                              Table 2-3
+                                         Metric Cap Screws
+
+                            Screw Head        Counter bore        Countersink   Clearance Drills
+Screw      Decimal   Hex
+                            Dia.    Height    Dia.     Depth      Dia, 60°
+Size       Equiv.    Key                                                        Norm.   Close
+                            (mm)    (mm)      (mm)     (mm)       (mm)
+
+ M1.6       0.062     1.5    3.0      1.6       3.50      1.6          2.0       1.95      1.80
+ M2.0       0.078     1.5    3.8      2.0       4.40      2.0          2.6       2.40      2.20
+ M2.5       0.098      2     4.5      2.5       5.40      2.5          3.1       3.00      2.70
+ M2.6       0.102      2     5.0      2.6       6.00      2.6                    3.20      3.00
+ M3.0       0.118     2.5    5.5      3.0       6.50      3.0          3.6       3.70      3.40
+ M4.0       0.157      3     7.0      4.0       8.25      4.0          4.7       4.80      4.40
+ M5.0       0.196      4     8.5      5.0       9.75      5.0          5.7       5.80      5.40
+ M6         0.236      5     10.0     6.0      11.20      6.0          6.8       6.80      6.40
+ M8         0.315      6     13.0     8.0      14.50      8.0          9.2       8.80      8.40
+ M10        0.393      8     16.0     10.0     17.50      10.0         11.2     10.80     10.50
+ M12        0.472     10     18.0     12.0     19.50      12.0        14.2      13.00     12.50
+ M14        0.551     12     21.0     14.0     22.50      14.0        16.2      15.00     14.50
+ M16        0.629     14     24.0     16.0     25.50      16.0        18.2      17.00     16.50
+ M18        0.708     14     27.0     18.0     28.50      18.0                  19.00     18.50
+ M20        0.787     17     30.0     20.0     31.50      20.0        22.4      21.00     20.50
+ M24        0.944     19     36.0     24.0     37.50      24.0        26.4      25.00     24.50
+ M30        1.181     22     45.0     30.0     47.50      30.0        33.4      31.50     31.00
+ M36        1.417     27     54.0     36.0     56.50      36.0        39.4      37.50     37.00
+ M42        1.653            63.0     42.0     66.00      42.0        45.6      44.00     43.00
+ M48        1.889            72.0     48.0     75.00      48.0        52.6      50.00     49.00
+
+
+
+
+Ver. 2.0                                                                                           8
+
+=== page 14 ===
+           AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+
+
+                               NOTES
+
+
+
+
+Ver. 2.0                                                           9
+
+=== page 15 ===
+                       AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+
+
+3          WEATHER
+3.1        TEMPERATURE CONVERSION TABLE:
+                                           Table 3-1
+                                   TEMPERATURE CONVERSION
+
+Fahrenheit Celsius       Fahrenheit Celsius       Fahrenheit Celsius           Fahrenheit Celsius
+    -47.2       -44          -7.6         -22          32           0             71.6      22
+    -45.4       -43          -5.8         -21         33.8          1             73.4      23
+    -43.6       -42           -4          -20         35.6          2             75.2      24
+    -41.8       -41          -2.2         -19         37.4          3             77        25
+      -40       -40          -0.4         -18         39.2          4             78.8      26
+    -38.2       -39          1.4          -17          41           5             80.6      27
+    -36.4       -38          3.2          -16         42.8          6             82.4      28
+    -34.6       -37           5           -15         44.6          7             84.2      29
+    -32.8       -36          6.8          -14         46.4          8             86        30
+      -31       -35          8.6          -13         48.2          9             87.8      31
+    -29.2       -34          10.4         -12          50           10            89.6      32
+    -27.4       -33          12.2         -11         51.8          11            91.4      33
+    -25.6       -32           14          -10         53.6          12            93.2      34
+    -23.8       -31          15.8         -9          55.4          13            95        35
+      -22       -30          17.6         -8          57.2          14            96.8      36
+    -20.2       -29          19.4         -7           59           15            98.6      37
+    -18.4       -29          21.2         -6          60.8          16           100.4      38
+    -16.6       -27           23          -5          62.6          17           102.2      39
+    -14.8       -26          24.8         -4          64.4          18            104       40
+      -13       -25          26.6         -3          66.2          19           105.8      41
+    -11.2       -24          28.4         -2           68           20           107.6      42
+      -9.4      -23          30.2         -1          69.8          21           109.4      43
+
+Formulas: C° = (F° - 32) * 5 / 9, or F° = (C° * 9 / 5) + 32
+
+
+
+
+Ver. 1.0                                                                                         10
+
+=== page 16 ===
+                          AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+
+3.2 WIND-CHILL MEASUREMENT TABLE:
+
+                                                Table 3-2
+                                           Equivalent Wind Chill
+
+Locate temperature on top row and wind data on the left. Cross reference to find the Wind Chill Factor
+
+ Wind
+ Speed                           EQUIVALENT TEMPERATURE (FAHRENHEIT)
+  mph
+             35     30     25      20     15     10       5      0     -5    -10     -15    -20   -25     -30
+      5      32     27     22      16     11      6       0     -5    -10    -15     -21    -26   -31     -36
+     10      22     10     10       3     -3      -9    -15    -22    -27    -34     -40    -46   -52     -58
+     15      16      9       2     -5    -11    -18     -25    -31    -38    -45     -51    -58   -65     -72
+     20      12      4      -3    -10    -17    -24     -31    -39    -41    -53     -60    -67   -74     -81
+     25       8      1      -7    -15    -22    -29     -36    -44    -51    -59     -66    -74   -83     -88
+     30       6      -2   -10     -18    -25    -33     -41    -49    -54    -64     -71    -79   -85     -93
+     35       4      -4   -12     -20    -27    -35     -43    -52    -56    -67     -74    -82   -89     -97
+     40       3      -5   -13     -21    -29    -37     -45    -53    -60    -69     -76    -84   -92    -100
+     45       2      -6   -14     -22    -30    -38     -46    -54    -62    -70     -79    -85   -93    -102
+
+
+
+
+Ver. 2.0                                                                                                   11
+
+=== page 17 ===
+                   AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+
+
+4          TIME CONVERSION
+4.1 ZULU/LOCAL TIME CONVERSION
+                                       Table 4-1
+                              Zulu/Local Time Conversion
+
+    GMT          EDT   EST/CDT CST/MDT MST/PDT       PST
+    0000        8 PM     7 PM     6 PM     5 PM     4 PM
+    0100        9 PM     8 PM     7 PM     6 PM     5 PM
+    0200        10PM     9 PM     8 PM     7 PM     6 PM
+    0300        11PM     10PM     9 PM     8 PM     7 PM
+    0400      MIDNIGHT   11PM     10PM     9 PM     8 PM
+    0500        1AM    MIDNIGHT   11PM     10PM     9 PM
+    0600        2AM      1AM    MIDNIGHT   11PM     10PM
+    0700        3AM      2AM      1AM    MIDNIGHT   11PM
+    0800        4AM      3AM      2AM      1AM    MIDNIGHT
+    0900        5AM      4AM      3AM      2AM       1AM
+    1000        6AM      5AM      4AM      3AM       2AM
+    1100        7AM      6AM      5AM      4AM       3AM
+    1200        8AM      7AM      6AM      5AM       4AM
+    1300        9AM      8AM      7AM      6AM       5AM
+    1400        10AM     9AM      8AM      7AM       6AM
+    1500        11AM     10AM     9AM      8AM       7AM
+    1600      MIDNIGHT   11AM     10AM     9AM       8AM
+    1700        1PM    MIDNIGHT   11AM     10AM      9AM
+    1800        2PM      1PM    MIDNIGHT   11AM     10AM
+    1900        3PM      2PM      1PM    MIDNIGHT   11AM
+    2000        4PM      3PM      2PM      1PM    MIDNIGHT
+    2100        5PM      4PM      3PM      2PM       1PM
+    2200        6PM      5PM      4PM      3PM       2PM
+    2300        7PM      6PM      5PM      4PM       3PM
+
+
+
+
+Ver. 1.0                                                                   12
+
+=== page 18 ===
+                 AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+
+5          COLOR CODES
+5.1 RESISTOR
+
+
+
+
+Ver. 2.0                                                                 13
+
+=== page 19 ===
+                  AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+
+6          EQUATIONS FOR ELECTRONICS
+
+
+
+
+Ver. 2.0                                                                  14
+
+=== page 20 ===
+           AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+
+
+Ver. 2.0                                                           15
+
+=== page 21 ===
+           AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+
+
+Ver. 2.0                                                           16
+
+=== page 22 ===
+                  AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+
+
+7          MATH
+7.1 POWERS OF 10 FOR FREQUENCY
+
+                                      Table 7-1
+                              Powers of 10 for Frequency
+
+
+
+
+Ver. 2.0                                                                  17
+
+=== page 23 ===
+                      AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+
+7.2 FRACTION T0 DECIMAL TO METRIC:
+                                         Table 7-2
+                                     Decimal to Metric
+Fraction   Decimal     mm      Fraction Decimal       mm      Fraction        Decimal    mm
+  1/64       0.0156     0.3969 1 1/64      1.0156    25.7969 2 1/64             2.0156   51.1969
+  1/32       0.0313     0.7938 1 1/32      1.0313    26.1938 2 1/32             2.0313   51.5938
+  3/64       0.0469     1.1906 1 3/64      1.0469    26.5906 2 3/64             2.0469   51.9906
+  1/16       0.0625     1.5875 1 1/16      1.0625    26.9875 2 1/16             2.0625   52.3875
+  5/64       0.0781     1.9844 1 5/64      1.0781    27.3844 2 5/64             2.0781   52.7844
+  3/32       0.0938     2.3813 1 3/32      1.0938    27.7813 2 3/32             2.0938   53.1813
+  7/64       0.1094     2.7781 1 7/64      1.1094    28.1781 2 7/64             2.1094   53.5781
+  1/8        0.1250     3.1750 1 1/8       1.1250    28.5750 2 1/8              2.1250   53.9750
+  9/64       0.1406     3.5719 1 9/64      1.1406    28.9719 2 9/64             2.1406   54.3719
+  5/32       0.1563     3.9688 1 5/32      1.1563    29.3688 2 5/32             2.1563   54.7688
+ 11/64       0.1719     4.3656 1 11/64     1.1719    29.7656 2 11/64            2.1719   55.1656
+  3/16       0.1875     4.7625 1 3/16      1.1875    30.1625 2 3/16             2.1875   55.5625
+ 13/64       0.2031     5.1594 1 13/64     1.2031    30.5594 2 13/64            2.2031   55.9594
+  7/32       0.2188     5.5563 1 7/32      1.2188    30.9563 2 7/32             2.2188   56.3563
+ 15/64       0.2344     5.9531 1 15/64     1.2344    31.3531 2 15/64            2.2344   56.7531
+  1/4        0.2500     6.3500 1 1/4       1.2500    31.7500 2 1/4              2.2500   57.1500
+ 17/64       0.2656     6.7469 1 17/64     1.2656    32.1469 2 17/64            2.2656   57.5469
+  9/32       0.2813     7.1438 1 9/32      1.2813    32.5438 2 9/32             2.2813   57.9438
+ 19/64       0.2969     7.5406 1 19/64     1.2969    32.9406 2 19/64            2.2969   58.3406
+  5/16       0.3125     7.9375 1 5/16      1.3125    33.3375 2 5/16             2.3125   58.7375
+ 21/64       0.3281     8.3344 1 21/64     1.3281    33.7344 2 21/64            2.3281   59.1344
+ 11/32       0.3438     8.7313 1 11/32     1.3438    34.1313 2 11/32            2.3438   59.5313
+ 23/64       0.3594     9.1281 1 23/64     1.3594    34.5281 2 23/64            2.3594   59.9281
+  3/8        0.3750     9.5250 1 3/8       1.3750    34.9250 2 3/8              2.3750   60.3250
+ 25/64       0.3906     9.9219 1 25/64     1.3906    35.3219 2 25/64            2.3906   60.7219
+ 13/32       0.4063    10.3188 1 13/32     1.4063    35.7188 2 13/32            2.4063   61.1188
+ 27/64       0.4219    10.7156 1 27/64     1.4219     36.1156 2 27/64           2.4219   61.5156
+  7/16       0.4375    11.1125 1 7/16      1.4375    36.5125 2 7/16             2.4375   61.9125
+ 29/64       0.4531    11.5094 1 29/64     1.4531    36.9094 2 29/64            2.4531   62.3094
+ 15/32       0.4688    11.9063 1 15/32     1.4688    37.3063 2 15/32            2.4688   62.7063
+ 31/64       0.4844    12.3031 1 31/64     1.4844    37.7031 2 31/64            2.4844   63.1031
+  1/2        0.5000    12.7000 1 1/2       1.5000    38.1000 2 1/2              2.5000   63.5000
+ 33/64       0.5156    13.0969 1 33/64     1.5156    38.4969 2 33/64            2.5156   63.8969
+ 17/32       0.5313    13.4938 1 17/32     1.5313    38.8938 2 17/32            2.5313   64.2938
+ 35/64       0.5469    13.8906 1 35/64     1.5469    39.2906 2 35/64            2.5469   64.6906
+  9/16       0.5625    14.2875 1 9/16      1.5625    39.6875 2 9/16             2.5625   65.0875
+ 37/64       0.5781    14.6844 1 37/64     1.5781    40.0844 2 37/64            2.5781   65.4844
+ 19/32       0.5938    15.0813 1 19/32     1.5938    40.4813 2 19/32            2.5938   65.8813
+ 39/64       0.6094    15.4781 1 39/64     1.6094    40.8781 2 39/64            2.6094   66.2781
+
+
+
+Ver. 2.0                                                                                     18
+
+=== page 24 ===
+                    AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+                                   Table 7-2 (Continued)
+                                     Decimal to Metric
+
+Fraction   Decimal     mm     Fraction Decimal     mm     Fraction Decimal     mm
+  5/8       0.6250   15.8750     1 5/8  1.6250   41.2750     2 5/8  2.6250   66.6750
+ 41/64        0.6406  16.2719 1 41/64     1.6406  41.6719 2 41/64     2.6406  67.0719
+ 21/32        0.6563  16.6688 1 21/32     1.6563  42.0688 2 21/32     2.6563  67.4688
+ 43/64        0.6719  17.0656 1 43/64     1.6719  42.4656 2 43/64     2.6719  67.8656
+ 11/16        0.6875  17.4625 1 11/16     1.6875  42.8625 2 11/16     2.6875  68.2625
+ 45/64        0.7031  17.8594 1 45/64     1.7031  43.2594 2 45/64     2.7031  68.6594
+ 23/32        0.7188  18.2563 1 23/32     1.7188  43.6563 2 23/32     2.7188  69.0563
+ 47/64        0.7344  18.6531 1 47/64     1.7344  44.0531 2 47/64     2.7344  69.4531
+  3/4         0.7500  19.0500 1 3/4       1.7500  44.4500 2 3/4       2.7500  69.8500
+ 49/64        0.7656  19.4469 1 49/64     1.7656  44.8469 2 49/64     2.7656  70.2469
+ 25/32        0.7813  19.8438 1 25/32     1.7813  45.2438 2 25/32     2.7813  70.6438
+ 51/64        0.7969  20.2406 1 51/64     1.7969  45.6406 2 51/64     2.7969  71.0406
+ 13/16        0.8125  20.6375 1 13/16     1.8125  46.0375 2 13/16     2.8125  71.4375
+ 53/64        0.8281  21.0344 1 53/64     1.8281  46.4344 2 53/64     2.8281  71.8344
+ 27/32        0.8438  21.4313 1 27/32     1.8438  46.8313 2 27/32     2.8438  72.2313
+ 55/64        0.8594  21.8281 1 55/64     1.8594  47.2281 2 55/64     2.8594  72.6281
+  7/8         0.8750  22.2250 1 7/8       1.8750  47.6250 2 7/8       2.8750  73.0250
+ 57/64        0.8906  22.6219 1 57/64     1.8906  48.0219 2 57/64     2.8906  73.4219
+ 29/32        0.9063  23.0188 1 29/32     1.9063  48.4188 2 29/32     2.9063  73.8188
+ 59/64        0.9219  23.4156 1 59/64     1.9219  48.8156 2 59/64     2.9219  74.2156
+ 15/16        0.9375  23.8125 1 15/16     1.9375  49.2125 2 15/16     2.9375  74.6125
+ 61/64        0.9531  24.2094 1 61/64     1.9531  49.6094 2 61/64     2.9531  75.0094
+ 31/32        0.9688  24.6063 1 31/32     1.9688  50.0063 2 31/32     2.9688  75.4063
+ 63/64        0.9844  25.0031 1 63/64     1.9844  50.4031 2 63/64     2.9844  75.8031
+   1          1.0000  25.4000      2      2.0000  50.8000      3      3.0000  76.2000
+
+
+
+
+Ver. 2.0                                                                          19
+
+=== page 25 ===
+              AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+7.3 FOURIER SERIES:
+
+
+
+
+Ver. 2.0                                                              20
+
+=== page 26 ===
+           AM 5 – 299 Basic Electronics – Charts and Data Tables
+
+
+
+
+Ver. 2.0                                                           21
+

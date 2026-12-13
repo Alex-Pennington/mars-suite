@@ -1,0 +1,816 @@
+=== page 1 ===
+                                                                AM 5-250
+
+
+
+
+         SYSTEM FUNDAMENTALS
+              SSB FUNDIMENTALS
+
+
+
+                     November 2012
+
+
+
+DISTRIBUTION RESTRICTION:   Approved for public release. Distribution is unlimited \
+
+
+
+
+             DEPARTMENT OF THE ARMY
+         MILITARY AUXILIARY RADIO SYSTEM
+        FORT HUACHUCA ARIZONA 85613-7070
+
+=== page 2 ===
+
+=== page 3 ===
+                              AM 5-250 System Fundamentals – SSB Fundamentals
+
+                                                 CHANGE PAGE
+                                                   INSERT LATEST CHANGED PAGES. DISTROY SUPERSEDED PAGES
+LIST OF EFFECTIVE PAGES                            NOTE        The portion of this text affected by the changes is indicated by a
+                                                               vertical line in the outer margins of the page. Changes to illustrations
+                                                               are indicated by shaded or screened areas or by miniature pointing
+                                                               hands.
+
+
+
+        Changes of issue for original and changed pages are:
+        ORIGIONAL………..0………………….
+
+
+
+
+ Page                              Change       Page                             Change      Page                               Change
+ NO.                                No.         NO.                               No.        No.                                 No.
+Title – ………………………………….0
+
+1-1 –-7-1 ………………………………0
+
+
+
+
+                                        *Zero in this column indicates an original page
+A                  Change 0                                                                                                     US Army
+
+
+        2.         RETAIN THIS NOTICE AND INSERT BEFORE TABLE OF CONTENTS.
+        3.         Holders of this document will verify that page changes and additions indicated above have been entered. This notice
+        page will be retained as a check sheet. This issuance, together with appended pages, is a separate publication. Each notice is to
+        be retained by the stocking points until the standard is completely revised of canceled
+
+
+
+
+Ver. 2.0                                                                                                                                    i
+
+=== page 4 ===
+
+=== page 5 ===
+                               AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+
+
+                                                CONTENTS
+1     INTRODUCTION ........................................................................................................... 1-1
+    1.1    NEED FOR SINGLE SIDEBAND (SSB): .....................................................................................1-1
+    1.2    WHAT SSB MEANS: ..............................................................................................................1-1
+    1.3    HISTORICAL DEVELOPMENT OF SINGLE SIDEBAND SYSTEMS:...................................................1-2
+    1.4    COMPARISON OF SSB WITH AM: ............................................................................................1-3
+      1.4.1      Power Comparison of SSB and AM: ............................................................................................ 1-3
+      1.4.2      Antenna Voltage Comparison of SSB and AM: ............................................................................ 1-5
+      1.4.3      Advantage of SSB with Selective Fading Conditions: .................................................................. 1-5
+      1.4.4      Comparison of SSB with AM, Under Limiting Propagating Conditions: ....................................... 1-7
+
+
+
+
+Ver. 2.0                                                                                                                                        i
+
+=== page 6 ===
+                        AM 5-250 System Fundamentals – SSB Fundamentals
+
+IMPROVEMENTS
+(Suggested corrections, or changes to this document, should be submitted through your State
+Director to the Regional Director. Any Changes will be made by the National documentation team.
+
+DISTRIBUTION
+Distribution is unlimited.
+
+Versions
+The Versions are designated in the footer of each page if no version number is designated the
+version is considered to be 1.0 or the original issue. Documents may have pages with different
+versions designated; if so verify the versions on the “Change Page” at the beginning of each
+document.
+
+References:
+Allied Communications Publications (ACP):
+       ACP - 121 - Communications Instruction, General
+       ACP - 124 - Radiotelegraph Procedures
+       ACP - 125 - Radiotelephone Procedures
+
+US Army Documents
+US Army Regulations
+           1.    AR 25-6 - Military Auxiliary Radio System (MARS) and Amateur Radio Program
+
+US Army FM/TM Manuals and Handbooks
+           1.   FM 6-02.52 – Tactical Radio Operations
+           2.   TM 5-811-3 - Electrical Design, Lightning and Static Electricity Protection
+           3.   TM 5-682 - Facilities Engineering Electrical Facilities Safety
+           4.   TM 11-661 Electrical Fundamentals, Direct Current
+           5.   TM-664 – Basic Theory and Use of Electronic Test Equipment
+
+US Army Handbooks
+           1. MIL-HDBK 1857 - Grounding, Bonding and Shielding Design Practices
+
+US Army MARS Documents
+           1. US Army MARS Net Plan
+
+Commercial References
+           1. Basic Electronics, Components, Devices and Circuits; ISBN 0-02-81860-X, By William P
+              Hand and Gerald Williams Glencoe/McGraw Hill Publishing Co.
+           2. Standard Handbook for Electrical Engineers - McGraw Hill Publishing Co.
+
+Contributors
+This document has been produced by the Army MARS Technical Writing Team under the authority of
+Army MARS HQ, Ft Huachuca, AZ. The following individuals are subject matter experts who made
+significant contributions to this document.
+
+          William P Hand AAR4DX
+
+
+
+
+Ver. 2.0                                                                                          ii
+
+=== page 7 ===
+                     AM 5-250 System Fundamentals – SSB Fundamentals
+
+ACRONYMS AND ABBREVIATIONS:
+           Abbreviations              Definition
+
+
+
+           AFC                        Automatic Frequency Control
+           AGC                        Automatic Gain Control
+           ALC                        Automatic Load Control
+           AM                         Amplitude Modulation
+           AR                         Army Regulation
+           AVG                        Automatic Volume Control
+           BT                         Break
+           C                          Celsius
+           CCTV                       Closed Circuit Television
+           CK                         Check the count of words
+           CW                         Continuous Wave (Morse Code)
+           db                         decibel
+           DSB                        Double Sideband
+           ECOM                       Emergency Communications
+           F                          Fahrenheit
+           FM                         Frequency modulated
+                                      From
+                                      Field Manual
+           GHz                        Gigahertz 1,000,000 Hertz
+           HM                         Hazardous Materials ()
+           HVAC                       High Voltage AC
+           Hz                         Hertz, one cycle per second
+           IF                         Intermediate Frequency
+           KHz                        Kilohertz, 1,000 Hertz
+           L                          Length
+           LSB                        Lower Sidebabd
+           LAN                        Local Area Network
+           LSB                        Lower Sideband
+           MF                         Field Manual
+           MHz                        Megahertz, 1,000,000 Hertz
+           MIL                        Military
+           PEP                        Peak Envelope Power
+           PEV                        Peak Envelope Voltage
+           RF                         Radio Frequency
+           SSB                        Single Side Band
+           TCXO                       Temperature Compensated Crystal Oscillator
+           USB                        Upper Sideband
+           HF                         High Frequency
+           LC
+
+
+
+
+Ver. 1.0                                                                           1-1
+
+=== page 8 ===
+
+=== page 9 ===
+                        AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+
+1      INTRODUCTION
+1.1    NEED FOR SINGLE SIDEBAND (SSB):
+The need for SSB communication systems has arisen because present day radio communications
+require faster, more reliable, spectrum conservative systems. The quantity of commercial and
+military traffic is presently so great in the high-frequency (2 to 30 mc) spectrum that it has become
+necessary to restrict the use of this spectrum to those services which cannot be accommodated by
+other means. Satellite links, Land lines, microwave links, and UHF scatter propagation are
+employed to relieve the load from the high frequency spectrum. In many instances, like Satellite
+links these provide a better and more reliable service. However some of these other methods of
+communications can, and almost certainly will, be compromised or destroyed if war occurs
+
+There are, however, many communication services which need the propagation characteristics
+obtainable only in the high-frequency (HF) range. Among these are air-to-ground (A/G)
+communications, and the many military and naval systems which require independence, mobility,
+and a flexibility that is difficult to destroy or totally block. Since HF spectrum space is limited, it is
+essential that the best possible use be made of the space available. This means communication
+systems must use a minimum bandwidth with guard bands between channels to allow for frequency
+drift and poor selectivity be minimized. Also spurious radiation is kept to a very low value to avoid
+interferences between services. In addition to this, a more reliable signal is desirable if not
+essential. SSB communication systems in their present state of development provide most of these
+assets.
+1.2    WHAT SSB MEANS:
+A SSB signal is an audio signal converted to a RF, with or without inversion. For instance, an
+intelligible voice signal contains audio frequencies over the range of 300 to 3000 Hz. If this audio
+signal is converted to a RF by mixing it with a, say a 12 MHz RF, the resultant sum frequencies cover
+the range of 12,000,300 to 12,003,000 Hz. Such a signal is an SSB signal without inversion and is
+referred to as an upper sideband (USB), 'because it occupies the spectrum space above the RF
+conversion frequency. The 12 MHz carrier is not included in the range of the SSB signal. The above
+example does not indicate the presence of a difference frequency. However, when the voice signal
+is mixed with the RF frequency, a difference frequency does develop which covers the range from
+11,999,700 to 11,997,000 Hz. This signal is also an SSB signal but is an SSB signal with inversion.
+This SSB signal is referred to as a lower sideband (LSB) signal because it occupies the spectrum
+space below the RF conversion frequency. Figure 1-1 illustrates the position of the SSB signal in the
+RF spectrum,
+
+From the above description of SSB signal, it is apparent that only one sideband signal need be
+transmitted to convey intelligence. Since two sideband signals are obtained from mixing process, it
+is also necessary to remove one sideband before transmission. To receive SSB, it is necessary to
+convert the SSB signal back to the original audio signal. This requires identical transmitter and
+receiver conversion frequencies.
+
+Several methods of sideband communication are in use or under development. The "single-
+sideband" method more accurately termed "single-sideband, suppressed carrier." In this method,
+only one sideband is transmitted and the carrier is suppressed to nonexistence. To demodulate the
+SSB signal requires conversion of the signal with a locally generated signal close to the proper
+
+
+
+Ver. 2.0                                                                                               1-1
+
+=== page 10 ===
+                       AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+
+
+                                           Figure 1-1
+                             Location of SSB Signal in R-F Spectrum
+
+frequency but Introduction with no phase relationship required. In the "singlesideband, pilot
+carrier" system only one sideband is transmitted, but a low-level carrier of sufficient amplitude for
+reception is also transmitted. To demodulate this signal, the pilot carrier is separated from the
+sideband in "the receiver, then amplified and used as the conversion frequency to demodulate the
+sideband signal.
+1.3    HISTORICAL DEVELOPMENT OF SINGLE SIDEBAND SYSTEMS:
+Although SSB transmission has only received publicity in the last few years, the knowledge of the
+sideband and the development and use of SSB techniques have progressed over the last 60 years.
+The acoustical phenomenon of combining two waves to produce sum and difference waves carried
+over into electric-wave modulation. The presence of the upper and lower sidebands in addition to
+the carrier frequency were tacitly assumed to exist but were not concretely visualized in the
+earliest modulated transmissions. Recognition that one sideband contained all the signal elements
+necessary to reproduce the original signal came 1:1 1915. It was then, that at the Navy Radio
+Station at Arlington, Va., that an antenna was tuned to pass one sideband well, even though the
+other was attenuated.
+
+From 1915 until 1923, the physical reality of sidebands was vigorously argued with the opponents
+contending that sidebands were mathematical fiction. However, the first trans-Atlantic
+radiotelephone demonstration in1923 provided a concrete answer. This system employed an SSB
+signal with a pilot carrier. SSB was used in this system because of the limited power capacity of the
+equipment and the narrow resonance bands of efficient antennas at the low frequency (57 KHz)
+used. By 1927 trans-Atlantic SSB radio telephony was open for public service.
+
+The first overseas system was followed by shortwave systems, 3 to 30 MHz, which transmitted
+double sideband and carrier because SSB development was not far enough long. However, SSB
+techniques were employed in various telephony applications and multiplexing systems. It has not
+been until the 1950’s that equipment developments permitted SSB communication to be fully
+exploited.
+
+
+
+
+Ver. 2.0                                                                                           1-2
+
+=== page 11 ===
+                       AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+
+1.4    COMPARISON OF SSB WITH AM:
+1.4.1 Power Comparison of SSB and AM:
+There is no single manner which can be used to evaluate relative performance of AM systems and
+SSB systems. Perhaps the most straightforward manner to make such a comparison is to determine
+the transmitter power necessary to produce a given signal-to-noise (s/n) ratio at the receiver for
+the two systems, under ideal propagating conditions. Signal-to-noise ratio is considered a fair
+comparison, because it is the s/n ratio which determines the intelligibility of the received signal.
+Figure 1-2 shows such a comparison between an AM system, and an SSB system where 100 percent,
+single-tone modulation is assumed.
+
+
+
+
+                                       Figure 1-2
+                   AM and SSB Comparison with Equal Signal-to Noise Ratio
+
+Ver. 2.0                                                                                          1-3
+
+=== page 12 ===
+                        AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+Figure 1-2A shows the power spectrum for an AM transmitter rated at 1.0 unit of carrier power. With
+100 % sine-wave modulation, such a transmitter will actually be producing 1.5 units of RF-power.
+There is 0.25 unit of power in each of the two sidebands unit of peak-envelope-power (PEP). Peak-
+envelope power is defined as the rms power developed at the crest of the modulation envelope.
+The SSB transmitter rated at 0.5 unit of PEP will produce the same sin ratio in the output of the
+receiver as the AM transmitter rated at 1 unit of carrier power.
+
+The voltage vectors related to the AM and SSB power spectrums are shown in Figure 1-2B. The AM
+voltage vectors show the upper and lower sideband voltages of 0.5 units rotating in opposite
+directions around a carrier voltage of 1 unit. For AM modulation, the resultant of the two sideband
+voltage vectors must always be directly in phase or directly out of phase with the carrier so that
+the resultant directly adds to or subtracts from the carrier. The resultant shown when the upper
+and lower sideband voltage are instantaneously in phase produces a peak-envelope voltage (PEV)
+equal to twice the carrier voltage with 100 percent modulation. The 0.5 unit of voltage shown in
+each sideband vector produces the 0.25 unit of power shown in A, 0.25 unit of power being
+proportional to the square of 0.5 unit of voltage. The SSB voltage vector is a single vector of 0.7
+unit of voltage at the upper sideband frequency. The 0.7 unit of voltage produces the 0.5 unit of
+power shown in A.
+
+The RF envelopes developed by the voltage vectors are shown in Figure 1-2C. The RF envelope of
+the AM signal is shown to have a PEV of 2 units, the sum of the two sideband voltages plus the
+carrier voltage. This results in a PEP of 4 units of power. The PEV of the SSB signal is .7 unit of
+voltage with a resultant PEP of .5 unit of power.
+
+When the RF signal is demodulated in the AM receiver as shown in Figure 1-2D, an audio voltage
+develops which is equivalent to the sum of the upper and the lower sideband voltages, in this case
+1 unit of voltage. This voltage represents the output from the conventional, diode detector used in
+AM receivers. Such detection is known as coherent detection because the two sidebands voltages
+are added in the detector. When the RF signal is demodulated in an SSB receiver, the audio voltage
+of 0.7 units will develop equivalent to the transmitter upper sideband signal. This signal is
+demodulated by heterodyning the RF signal with the proper frequency to move the SSB signal down
+in the spectrum to its original audio position.
+
+If a broadband noise level is chosen as 0.1 unit of voltage per 6 KHz AM bandwidth, the same noise
+level is equal to 0.07 unit of voltage per 3 KHz SSB bandwidth. This is shown in Figure 1-2E. These
+values represent the noise power level per KHz of bandwidth; that is, .12/6 equals 0.072/3. With
+this chosen noise level, the sin ratio for AM is 20 log s/n in terms of voltage, or 20 db. The s/n ratio
+for the SSB system is also 20 db, the same as AM. The 0.5 power unit of rated PEP for the SSB
+transmitter, therefore, produces the same signal intelligibility as 1 power unit rated carrier power
+for the AM transmitter. This conclusion can be restated as follows:
+
+       Under ideal propagating conditions but in the presence of broadband noise, an SSB
+       and AM system perform equally (same s/n ratio) if the total sideband power of the two
+       transmitters is equal. This means that an SSB transmitter performs as well as an AM
+       transmitter of twice the carrier power rating under ideal propagating conditions.
+
+
+
+
+Ver. 2.0                                                                                             1-4
+
+=== page 13 ===
+                       AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+1.4.2 Antenna Voltage Comparison of SSB and AM:
+Of special importance in airborne and mobile installations where electrically small antennas are
+required, is the peak antenna voltage. In these installations, it is often the corona breakdown point
+of the antenna which is the limiting factor in equipment power. Figure 1-6C shows the RF envelopes
+of an SSB, transmitter and an AM transmitter of equal performance under ideal conditions. The
+peak envelope-voltage produced by these two transmitters is shown to be in the ratio 2 for the AM
+transmitter to 0.7 for the SSB transmitter. This indicates that equal performance under ideal
+conditions, the peak antenna voltage of the SSB system is approximately 1/3 that of the AM system.
+
+A comparison between the SSB power and the AM power which can be radiated from an antenna of
+given dimensions is even more significant. If an antenna is chosen which will radiate 400 watts of
+peak envelope power, the AM transmitter which may be used with this antenna must be rated at no
+more than 100 watts. This is true because the PEP of the AM signal is four times the carrier power.
+An SSB transmitter rated at 400 watts of PEP, all of which is sideband power, may be used with this
+same antenna. The 50 watts of sideband power is approximately that obtained from an AM
+transmitter with a 10O-watt carrier rating.
+1.4.3 Advantage of SSB with Selective Fading Conditions:
+The power comparison between SSB and AM given in the previous paragraph is based on ideal
+propagation conditions. However, with long distance transmission, AM is subject to selective fading
+which causes severe distortion and a weaker received signal. At times this can make a received
+signal unintelligible. An AM transmission is subject to deterioration under these poor propagation
+conditions, because all three components of the transmitted, signal, the upper sideband (USB),
+lower sideband (LSB), and carrier must be received exactly as transmitted to realize fidelity and
+the theoretical power from the signal. Figure 1-3 shows the deterioration of an AM signal with
+different types of selective fading.
+
+The loss of one of the two transmitted sidebands results only in a loss of signal voltage from the
+demodulator. Even though some distortion results, such a loss is not basically detrimental to the
+signal, because one sideband contains the same intelligence as the other. However, since the AM
+receiver operates on a broad bandwidth necessary to receive both sidebands, noise level remains
+constant even though only one sideband is received. This is equivalent to 6 db deterioration in s/n
+ratio out of the receiver. Although loss of one sideband may be an extreme case, a proportional
+deterioration in s/n ratio results from the reduction in level of one or both sidebands.
+
+The most serious result of selective fading, and the most common, occurs when a carrier level is
+attenuated more than the sidebands. When this occurs, the carrier voltage at the receiver is less
+than the sum of the two sideband voltages. When a carrier is attenuated more than sidebands, the
+RF envelope does not retain its original shape, and distortion is extremely severe upon
+demodulation. This distortion results upon demodulation because a carrier voltage at least as strong
+as the sum of the sideband voltages is required to properly demodulate the signal. Distortion
+resulting from a weak carrier can be overcome by use of what is called the exalted carrier
+technique where the carrier is amplified separately and then reinserted before demodulation. In
+using this technique, the carrier must be reinserted close to the original phase of the AM carrier.
+
+Selective fading can also result in a shift between the relative phase position of the carrier and the
+sidebands. An AM modulation is vectorally represented by two counter-rotating sideband vectors
+which rotate with respect to the carrier vector. The resultant of the sideband vectors is always
+directly in phase or directly out of phase with the carrier vector. In an extreme case, the carrier
+
+Ver. 2.0                                                                                           1-5
+
+=== page 14 ===
+           AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+
+
+                                                             Selective Fading Deterioration of AM Signal
+                                                                             Figure 1-3
+
+
+
+
+Ver. 2.0                                                                                                   1-6
+
+=== page 15 ===
+                        AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+may be shifted 90° from its original position. When this occurs, the resultant sideband vector is
+±90° out of phase with the carrier vector. This results in converting the original AM signal to a phase
+modulated signal. The envelope of the phase modulated signal bears no resemblance to the original
+AM envelope and the conventional AM detector will not produce an intelligible signal. Any shift in
+the carrier phase from its original phase relationship with respect to the sidebands will produce
+some phase modulation with a consequential loss of intelligibility in the audio signal. Such a carrier
+phase shift may be caused by poor propagating conditions. Such a carrier phase shift will also result
+from using the exalted carrier technique if the reinserted carrier is not close to its original phase,
+as previously mentioned.
+
+An SSB signal is not subject to deterioration due to selective fading which varies either the
+amplitude or the phase relationship between the carrier and the two sidebands in the AM
+transmission. Since only one sideband is transmitted in SSB, the received signal level does not
+depend upon resultant amplitude of two sideband signals as it does in AM. Since the receiver signal
+does not depend upon a carrier level in SSB, no distortion can result from loss of carrier power.
+Since the receiver signal does not depend upon the phase relationship between the sideband signal
+and the carrier, no distortion can result from phase shift. Selective fading within the one sideband
+of the SSB system only changes the amplitude and the frequency response of the signal very rarely-
+produces enough distortion to cause the received signal, or voice, to be unintelligible.
+1.4.4 Comparison of SSB with AM, Under Limiting Propagating Conditions:
+One of the main advantages of SSB transmission over AM transmission is obtained under limiting
+propagating conditions over along-range path where communications are limited by the
+combination of noise, severe selective fading, and narrow-band interference. Figure 1-4 illustrates
+the results of an intelligibility study performed by rating the intelligibility of information received
+
+
+
+
+                                             Figure 1-4
+                                Relative Advantage of SSB over AM
+                               With Limiting Propagating Conditions
+
+
+Ver. 2.0                                                                                             1-7
+
+=== page 16 ===
+                       AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+when operating the two systems under varying conditions of propagation. Two AM and SSB
+transmitters are compared with the same total sideband power. A 100 watt AM transmitter puts 1/4
+of its rated carrier power in each of two sidebands, while a 50 watt SSB transmitter puts its full
+rated output in one sideband. This study shows that as propagation conditions worsen, and
+interference and fading become prevalent, the received SSB signal provides up to a 9 db advantage
+over the AM signal. This indicates that an SSB system will give from 0 to 9 db improvement under
+various conditions of propagation when total sideband power in SSB is equal to AM. It has been
+found that 3 of the possible 9 db advantage are realized on the average contact. In normal use, an
+SSB transmitter rated at 100 watts (PEP) gives equal performance with an AM transmitter rated at
+400 watts carrier power. It should be pointed out that in this comparison the received bandwidth is
+just enough to accept the transmitted intelligence in each case and no speech processing is
+considered for SSB transmission.
+
+
+
+
+Ver. 2.0                                                                                        1-8
+
+=== page 17 ===
+                        AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+
+2      NATURE OF SSB SIGNALS
+2.1    INTRODUCTION:
+As defined earlier, a SSB signal is an audio signal converted to RF, with or without inversion. To
+facilitate illustrating the manner and the results of this conversion, it is necessary to use pure sine-
+wave tones, rather than the very complex waveforms of the human voice. For this reason single
+tones or combinations of two or three tones are generally used in the following discussion.
+2.2    THE SSB GENERATOR:
+The most familiar SSB generator consists of a balanced modulator followed by an extremely
+selective mechanical filter (described in AM 5-252) (reference Figure 2-1). The balanced modulator
+produces basically two output frequencies:
+
+
+
+
+                                               Figure 2-1
+                                      Filter Type SSB Generator
+
+    1. An upper sideband frequency (USB) equal to the injected IF frequency plus the input audio
+       frequency.
+    2. A lower sideband frequency equal to the injected IF frequency minus the input audio
+       frequency. Theoretically, the injected IF frequency is balanced out in the modulator so it
+       does not appear in the output.
+
+The generation of undesirable products occurs in any mixing operation as well as the generation of
+the desired products. The equipment is designed to minimize generation of undesirable products
+and to attenuate those undesirable products which are generated. This is accomplished by
+designing good linear operating characteristics into the equipment to minimize generation of
+undesirable frequencies and by choosing injection frequencies which facilitate suppression of
+undesirable frequencies. The IF carrier injected into the balanced modulator is only theoretically
+canceled from the output. Practical design considerations determine the extent to which the
+
+
+Ver. 1.0                                                                                             2-9
+
+=== page 18 ===
+                       AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+carrier can be balanced out. Present balanced modulators, using controlled carrier leak to balance
+out uncontrolled carrier leak, result in carrier suppression of from 30 to 40 db below PEP of the
+sidebands. Further suppression of the carrier by the SSB filter results in an additional 20 db of
+carrier suppression. Total carrier suppression of from 50 to 60 db can, therefore, reasonably be
+expected from the transmitter system.
+2.3    GENERATING THE SINGLE-TONE SSB WAVEFORM:
+The most fundamental SSB waveform is generated from a single audio tone. This tone is processed
+through the SSB generator to produce a single IF frequency. As previously, the SSB signal is actually
+generated at an IF frequency and is subsequently converted up in frequency to the transmitted RF
+frequency. It is the generation of the SSB signal at the IF frequency with which we are concerned.
+
+Figures 2-2 and 2-3 show the waveforms obtained in a filter-type SSB generator. The audio tone
+applied to the balanced modulator is 1 Hz and the IF frequency applied is 300 Hz. The output from
+the balanced modulator contains the 299 Hz lower side band and 301 Hz USB frequencies. These
+two sideband frequencies, being of equal amplitude, produce the characteristic half sine-wave
+envelope shown in Figure 2-2. The repetition rate of this envelope with a 1-Hz tone is 2 Hz, the
+difference between the two frequencies represented by the envelope. This IF signal, which contains
+both the USB and LSB signal, is called a double sideband signal (DSB).
+
+
+
+
+                 Figure 2-2                                             Figure 2-3
+       Single Tone Modulator Output                               Single Tone Modulator
+                                                                   Output after Filtering
+
+
+By passing the DSB signal through a highly selective filter with a 300 Hz to 303 Hz passband, the USB
+signal is passed while the LSB signal is attenuated. The 301 Hz signal which remains is the USB and
+appears as shown in figure 2-3. The SSB signal remaining is a pure sine wave when a single-tone
+audio signal is used for modulation. This SSB signal is displaced up in the spectrum from its original
+audio frequency by an amount equal to the carrier frequency, in this case 300 Hz. This SSB signal
+can be demodulated at the receiver only by converting it back down the frequency spectrum. This
+is done by mixing it with an independent 300 Hz IF signal at the receiver.
+
+
+
+
+Ver. 2.0                                                                                          2-10
+
+=== page 19 ===
+                        AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+
+2.4     GENERATING THE SSB WAVEFORM OF A SINGLE TONE WITH
+        CARRIER:
+From the single-tone SSB signal without carrier, it is a simple step to generate the single-tone SSB
+signal with carrier. This is done by reinserting the carrier after the filtering operation, as shown in
+Figure 2-1. When the carrier reinserted is of the same amplitude as the SSB signal, the waveform
+shown in Figure 2-4 results. Note that this waveform is similar to the double-sideband signal
+obtained directly out of the balanced modulator as shown in figure 1-2. However, the frequency
+components of the two waveforms are not the same. The frequency components of the SSB signal
+with carrier are 301 Hz and 300 Hz when a l-Hz audio signal is used. The SSB signal with full carrier
+can be demodulated with a conventional diode detector used in AM receivers without serious
+distortion or loss of intelligibility.
+
+
+
+
+                   Figure 2-4                                            Figure 2-5
+      Single Tone SSB Signal with Carrier                   Single Tone SSB Signal with Carrier
+       Carrier equal in Amplitude to Tone                        Carrier 10 DB below Tone
+
+
+If the reinserted carrier is such that the carrier level is less than the level of the single-tone SSB
+signal, the waveform shown in Figure 2-5 results. To successfully demodulate this signal, the carrier
+must be separated, amplified, exalted, and reinserted in the receiver, or locally supplied. The
+separate carrier amplification should be sufficient to raise the reinserted carrier to a level greater
+than the level of the sideband signal. The waveform shown in figure 2-5 represents the waveform
+used in the SSB with pilot carrier systems. The exalted carrier technique is used to demodulate such
+a signal.
+2.4.1 Generating the Two-Tone SSB Waveform:
+The two-tone SSB waveform is generated by combining two audio tones and then injecting this two-
+tone signal into the balanced modulator. One sideband is then suppressed by the filter, leaving the
+SSB waveform shown in Figure 2-6. This two-tone SSB signal is seen to be similar to the single-tone
+DSB signal s well as the SSB signal with full carrier. However, the two-tone SSB signal contains a
+different two frequencies than either of the other two. In the two-tone SSB signal shown in Figure
+2-6, 1 Hz and 2 Hz audio signals of equal amplitude are injected into the balanced modulator. After
+filtering, this results in a two-tone 8SB signal containing frequencies of 301 Hz and 302 Hz. If a pilot
+carrier is reinserted with the two-tone test signal, the pilot carrier is indicated by the appearance
+of a sine-wave ripple on the two-tone waveform. This waveform is shown in Figure 2-7.
+
+The generation of this two-tone envelope can be shown clearly with vectors representing the two
+audio frequencies, as shown in Figure 2-8. When the two vectors are exactly opposite in phase, the
+envelope value is zero. When the two vectors are exactly in phase, the envelope value is maximum.
+This generates the half sine-wave shape of the two-tone S8B envelope which has a repetition rate
+equal to the difference between the two audio tones.
+
+
+Ver. 1.0                                                                                           2-11
+
+=== page 20 ===
+                      AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+
+
+                Figure 2-6                                          Figure 2-7
+         Two Tone SSB Signal with                    Two-Tone SSB Signal with Small Reinserted
+       With Tones of Equal Amplitude                               Pilot Carrier
+
+
+
+
+                                       Figure 2-8
+                     Power Measurements from Two-Tone SSB Test Signal
+
+The two-tone SSB envelope is of special importance because it is from this envelope that power
+output from an SSB system is usually determined. An SSB transmitter is rated in peak-envelope-
+power output with the power measured with a two equal-tone test signal. With such a test signal,
+the actual watts dissipated in the load are one-half the PEP. This is shown in Figure 2-8. When the
+half sine-wave signal is fed into a load, a peak-reading, rms-calibrated VOM across the load
+indicates the rms value of the peak-envelope-voltage (PEV). This voltmeter reading is equal to the
+in-phase sum of e1 + e2, where e1 and e2 are the rms voltages of the two tones. Since in the two-
+tone test signal e1 equals e2 the PEP equals (2e1)2/R or (2e2)2/R. The average power dissipated in
+the load must equal the sum of the power represented by each tone, e12/R + e22/R, 4e12R or 4e22/R.
+
+
+Ver. 2.0                                                                                       2-12
+
+=== page 21 ===
+                         AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+Therefore, with a two equal-tone SSB test signal, the average power dissipated in the load is equal
+to 1/2 of the PEP, and the power in each tone is equal to 1/4-of the PEP. PEP can be determined
+from the relationship "PEP = V2 VOM/R;” the average power can be determined from the relationship
+
+       P average = 1/2 V2 vtvm/R.
+
+This is true only where the meter used is a peak-reading, rms-calibrated voltmeter. Similar
+measurements can be made using an AC ammeter in series with the load instead of the VOM across
+the load.
+
+The above analysis can be carried further to show that with a three equal-tone SSB test signal, the
+power in each tone is 1/9 of the PEP, and the average power dissipated in the load is 1/3 the PEP.
+
+                                               NOTE
+       This relationship is true only if there is no distortion of the SSB envelope, but since
+       distortion is usually small, its effects are usually neglected.
+
+2.4.2 Generating a Square Waveform:
+Transmitting an audio square wave at a radio frequency imposes severe requirements on any
+transmitting system. A square wave is composed of an infinite number of odd-order harmonics of
+the square wave fundamental frequency. Therefore, to transmit such a signal without distortion
+requires an infinite bandwidth, an infinite spectrum. This, of course, is impossible because tuned
+circuits do not pass an infinite bandwidth. An idealized SSB square wave, with all frequency
+components present, is shown in Figure 2-9. This figure indicates that the SSB signal requires
+infinite amplitude as well as infinite bandwidth. This occurs because harmonically related SSB
+components add vectorally to infinity when the modulating signal switches from maximum positive
+to maximum negative and vice versa. This infinite amplitude is not present in an AM envelope,
+because the AM, envelope contains both sidebands with the frequency components in one sideband
+counter-rotating vectorally from frequency components in the other sideband. The result is, then,
+when the resultant amplitude of one sideband is plus infinity; the resultant amplitude of the other
+sideband is minus infinity, which produces a net amplitude of zero.
+
+
+
+
+                                              Figure 2-9
+                                             Square Wave
+
+
+Ver. 1.0                                                                                         2-13
+
+=== page 22 ===
+                       AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+The significance of the SSB square wave lies in its relationship with conventional clipping
+techniques used to limit the modulation level. Figure 2-10 shows the SSB envelope resulting from
+severely clipping a 300 Hz sine wave. The clipping level is such that the modulating signal is
+essentially a square wave.
+
+In generating the SSB envelope from the modulating signal, all harmonics above the ninth are
+removed by the highly selective SSB filter. Figure 1-19 shows that speech clipping, as used in AM., is
+of no practical value in an SSB transmitter because the SSB envelope is so different from the audio
+envelope. In a typical SSB transmitter’s automatic load control, rather than clipping is used to
+prevent overdriving the power amplifier by holding down the modulation level. It is possible to use
+a significant amount of clipping in an SSB transmitter if the clipping is performed on the IF SSB
+signal rather than on the audio signal. If clipping were performed at this time, additional filtering
+would be required to remove the harmonic products caused by the clipping. However, clipping at
+this stage is satisfactory, because the harmonic products produced are not in the passband of the
+filter and only small intermodulation products are generated in the passband.
+2.4.3 Generating the Voice Waveform:
+The human voice is a complex waveform that can be represented by numerous frequency
+components of various amplitudes and various instantaneous phase relationships. No human voice is
+exactly like another voice, but statistical averages concerning frequencies and amplitudes in the
+human voice can be determined. The average power level of speech is relatively low when
+compared to the PPL. An AF waveform of an ã sound is shown in Figure 2-11. This same ã sound,
+raised in frequency, is shown in Figure 2-12 as it appears as an SSB signal. From the "Christmas tree"
+shape of these waveforms, it is evident that the peak power, which is related to the peak voltage,
+of a waveform' is considerably higher than the average power.
+
+Over-all transmission efficiency depends upon the average power transmitted, while transmitter
+power is limited to the peak power capability of the transmitter. Therefore, for voice transmission,
+the transmitter needs speech processing circuits to increase the average power in the voice signal
+without increasing the peak power. This can be done in three different ways:
+
+       (1)    Clipping the power peaks
+       (2)    Emphasizing the low-power, high-frequency components of the speech signal and
+              attenuating the high-power, low frequency components of the speech signal
+       (3)    Using AGC circuits to keep the signal level near the maximum capability of the
+              transmitter
+
+Figure 2-13 shows a power vs frequency distribution curve for the average human voice, after
+filtering below 200 Hz and above 3000 HZ. This curve demonstrates the high-power components of
+speech are concentrated in low frequencies. Fortunately, low-frequency components of speech
+contribute little to intelligibility since these frequencies are concentrated in the vowel sounds. The
+low frequencies therefore may be attenuated without undue loss of intelligibility of the speech.
+The low-power, high frequency components present in a voice signal can be pre-emphasized to
+increase the average power of the signal. Since it is the high-frequency components j which are
+predominate in consonant sounds, some emphasis of the high frequencies improve intelligibility.
+However, to emphasize high frequencies sufficiently to raise the average power level significantly
+would require compatible de-emphasis at the receiver to prevent loss of fidelity.
+
+
+
+
+Ver. 2.0                                                                                          2-14
+
+=== page 23 ===
+                       AM 5-250 System Fundamentals – SSB Fundamentals
+
+
+
+
+                                        Figure 1-23.
+       Power Distribution in Speech Frequencies--Low and High Frequencies Removed
+
+Clipping power peaks results in flattening the waveform at the clipping level, and with severe
+clipping the voice signal becomes a series of square waves. Since an SSB square wave envelope
+requires infinite amplitude as well as infinite bandwidth, clipping the audio signal must be done
+with discretion. In the SSB transmitter, automatic load control (ALC) is used to control the average
+power level input rather than clipping, to prevent overdriving the power amplifier. Clipping then is
+used only to remove the occasional power peaks.
+
+Speech-processing methods are being reinvestigated in relationship to SSB transmission to
+determine the most suitable method or combination of methods. Several circuits are sometimes
+used in SSB transmitters which accomplish some speech processing, although the primary purpose
+of most of these circuits is to process the input signal to prevent overdriving the power amplifier.
+
+These circuits include the following:
+
+       (1)    ALC to maintain signal peaks at the maximum rating of the power amplifier
+       (2)    Speech compression, along with some clipping, to maintain a constant signal level to
+              the SSB generator
+       (3)    Highly-selective filters used in filter type SSB exciters attenuate some of the high-
+              power, low-frequency components of the voice signal
+
+There are also several speech processing circuits can be used to improve the efficiency of voice
+transmission. These circuits include:
+
+       (1)    Increased audio clipping with additional filtering to remove the harmonics generated
+       (2)    Reduction of the power level of frequencies below 1000 HZ by shaping the audio
+              amplifier characteristics for low-frequency roll-off
+       (3)    Utilize all parts of speech clipping at an IF level where the generated harmonics can
+              be more easily filtered
+
+
+
+
+Ver. 1.0                                                                                           2-15
+

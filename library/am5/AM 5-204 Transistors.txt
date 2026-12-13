@@ -1,0 +1,898 @@
+=== page 1 ===
+                                                               AM 5-204
+
+
+
+
+                BASIC ELECTRONICS
+
+               TRANSISTOR THEORY
+
+
+
+
+                      December 2011
+
+
+
+
+DISTRIBUTION RESTRICTION:   Approved for Public Release. Distribution is unlimited.
+
+
+
+
+             DEPARTMENT OF THE ARMY
+         MILITARY AUXILIARY RADIO SYSTEM
+        FORT HUACHUCA ARIZONA 85613-7070
+
+=== page 2 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+
+                              This Page Intentionally Left Blank
+
+
+
+
+ii                                                                 Ver 1.0
+
+=== page 3 ===
+AM 5 – 204 Basic Electronics – Transistors Theory
+
+
+
+
+                                               CHANGE PAGE
+                                                 INSERT LATEST CHANGED PAGES. DISTROY SUPERSEDED PAGES
+ LIST OF EFFECTIVE PAGES                         NOTE         The portion of this text effected by the changes is indicated by a
+                                                              vertical line in the outer margins of the page. Changes to illustrations
+                                                              are indicated by shaded or screened areas or by miniature pointing
+                                                              hands.
+
+
+
+       Changes of issue for original and changed pages are:
+       ORIGIONAL………..0………………….
+
+
+
+
+ Page                       Change            Page                              Change     Page                                Change
+  NO.                        No.              NO.                                No.       No.                                  No.
+ Title – ……………………………………….0
+ 301-1 – 301- …………………………….0
+
+
+
+
+                                         *Zero in this column indicates an original page
+ A                Change 0                                                                                                    US Army
+
+       2.        RETAIN THIS NOTICE AND INSERT BEFORE TABLE OF CONTENTS.
+       3.        Holders of this document will verify that page changes and additions indicated above have been entered.
+       This notice page will be retained as a check sheet. This issuance, together with appended pages, is a separate
+       publication. Each notice is to be retained by the stocking points until the standard is completely revised of canceled.
+
+
+
+
+iii                                                                                                                           Ver 1.0
+
+=== page 4 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+
+                              This Page Intentionally Left Blank
+
+
+
+
+iv                                                                 Ver 1.0
+
+=== page 5 ===
+AM 5 – 204 Basic Electronics – Transistors Theory
+
+
+
+
+                                         CONTENTS
+1  TRANSISTOR THEORY ...................................................................................... 1-1
+ 1.1    Introduction .......................................................................................... 1-1
+2 SILICON CRYSTALS.......................................................................................... 2-1
+ 2.1    Conduction In Silicon................................................................................ 2-2
+   2.1.1 N-Type Silicon ..................................................................................... 2-2
+   2.1.2 P-Type Silicon ..................................................................................... 2-3
+3 THE P-N JUNCTION DIODE................................................................................. 3-1
+ 3.1    The Depletion Zone ................................................................................. 3-1
+4 THE REVERSE-BIAS DIODE' ................................................................................. 4-1
+ 4.1    Junction Capacitance ............................................................................... 4-1
+5 THE FORWARD-BIAS DIODE................................................................................ 5-1
+ 5.1    Reverse Bias Leakage Current ..................................................................... 5-1
+6 THE DIODE CONDUCTION CURVE ......................................................................... 6-1
+ 6.1    The Zener / Avalanche Part of the Curve ........................................................ 6-2
+7 JUNCTION SWITCHING TIMES ............................................................................. 7-1
+ 7.1    Forward Bias Junction Resistance ................................................................. 7-2
+ 7.2    Reverse Junction Resistance ....................................................................... 7-2
+8 TRANSISTOR AMPLIFICATION.............................................................................. 8-1
+ 8.1    Transistor Parameters .............................................................................. 8-2
+   8.1.1 Currents ............................................................................................ 8-2
+   8.1.2 Current Gains...................................................................................... 8-2
+ 8.2    Junction Resistances ................................................................................ 8-3
+   8.2.1 Leakage Current .................................................................................. 8-3
+
+
+
+
+v                                                                                                         Ver 1.0
+
+=== page 6 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+IMPROVEMENTS
+(Suggested corrections, or changes to this document, should be submitted through your State
+Director to the Regional Director. Any Changes will be made by the National documentation team.
+
+
+DISTRIBUTION
+Distribution is unlimited.
+
+
+VERSIONS
+The Versions are designated in the footer of each page if no version number is designated the
+version is considered to be 1.0 or the original issue. Documents may have pages with different
+versions designated; if so verify the versions on the “Change Page” at the beginning of each
+document.
+
+
+REFERENCES
+The following references apply to this manual:
+
+Allied Communications Publications (ACP):
+               ACP - 167 - Glossary of Communications Electronics Terms
+
+US Army FM/TM Manuals
+               1. TM 5-811-3 - Electrical Design, Lightning and Static Electricity Protection
+               2. TM 5-682 - Facilities Engineering Electrical Facilities Safety
+               3. TM 5-690 - Grounding and Bonding in Command, Control, Communications,
+                  Computer, Intelligence, Surveillance, and Reconnaissance (C4ISR) Facilities
+               4. TM 11-661 Electrical Fundamentals, Direct Current
+               5. TM-664 – Basic Theory and Use of Electronic Test Equipment
+
+US Army Handbooks
+               1. MIL-HDBK 1857 - Grounding, Bonding and Shielding Design Practices
+
+Commercial References
+               2. Basic Electronics, Components, Devices and Circuits; ISBN 0-02-81860-X, By
+                  William P Hand and Gerald Williams Glencoe/McGraw Hill Publishing Co.
+               3. Standard Handbook for Electrical Engineers - McGraw Hill Publishing Co.
+
+
+CONTRIBUTORS
+This document has been produced by the Army MARS Technical Writing Team under the authority of
+Army MARS HQ, Ft Huachuca, AZ. The following individuals are subject matter experts who made
+significant contributions to this document.
+
+•    William P Hand
+
+
+
+
+vi                                                                                          Ver 1.0
+
+=== page 7 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+1          TRANSISTOR THEORY
+1.1        INTRODUCTION
+At absolute zero (-273° C), semiconductors would be near-perfect insulators. Above absolute zero,
+the higher the temperature goes, the better conductors’ semiconductor materials become.
+
+Within the range of normal earth temperatures, semiconductors range from poor to good
+conductors. This change in conductivity with temperature is not a simple relationship. For example,
+in germanium, increases in temperature of only 100° C will double its conductivity; in silicon, a
+100° C increase triples its conductivity.
+
+If a block of silicon is hooked up and heated as shown in Figure 2-1, the current in the circuit will
+gradually increase as the temperature of the block increases. The current also increases if the
+voltage is increased. But increasing the voltage increases the current only proportionally, according
+to Ohm's law, while increasing the temperature increases the current at an exponential rate.
+
+The temperature (over which we have no control) exerts a greater effect on the current than does
+the voltage, which we do control, in electronics.
+
+There are two ways to cope with this temperature problem and make the current more voltage-
+dependent than temperature dependent. One method is to add certain impurities to the
+semiconductor material. Free electrons are then made available in large quantities. These
+impurity-produce electrons are not temperature-dependent; but voltage-dependent. The second
+method of restricting temperature-controlled current involves proper circuit design.
+
+
+
+
+                                            Figure 2-1
+                               Temperature and Conduction in Silicon
+
+
+
+
+Ver 1.0                                                                                          1-1
+
+=== page 8 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+                                         NOTES
+
+
+
+
+1-2                                                Ver 1.0
+
+=== page 9 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+2          SILICON CRYSTALS
+Two elements, silicon and germanium, are the two most important semiconductors in modern
+technology. Silicon has largely replaced germanium as processing method for silicon has matured.
+Recently, however, there have been some new high-power germanium devices that may rival estab-
+lished silicon devices. Compounds, such as gallium arsenide, are used in special applications such as
+light emitting diodes (LEDs).
+
+Germanium and silicon each have four free electrons in their outer orbits. When there are many
+atoms available in their crystalline form, electron-sharing occurs. The result of this sharing
+behavior is as though the formerly free valence electrons had become tightly bound in their
+particular places in the crystal. Figure 8-2 is a diagram of this covalent bond. An electron
+associated with an individual silicon atom would require only a 0.05 electron volt (eV) to free it
+from the atom. When a large number of atoms form covalent bonds, they bind the electron to a
+pair of atoms so tightly that it takes about 0.7eV to break the electron free.
+
+
+
+
+                                             Figure 2-2
+                                           Covalent Bond
+
+These covalent bonds in semiconductors are still weak enough so that many of them are broken at
+any temperature above absolute zero. The higher the temperature, the more covalent bonds are
+broken. Whenever a covalent bond is broken by heat energy, an electron becomes free to be moved
+by an electric field. When the electron leaves its spot in the crystal, it leaves behind a dangling
+bond. This dangling bond has an attraction for any electron passing by, and will capture it if it
+comes near. The dangling bond is called a hole. Because of its attraction for electrons, it is
+generally thought of as a positively charged body. The hole is also thought of as able to move
+through the crystal in the same way as an electron, although hole mobility is really just a
+convenient fiction. While we may find it difficult to visualize holes moving under the influence of
+an electric field, we can easily visualize changing concentrations of holes.
+
+Figure 2-3 shows a crystal in which B is an electron whose covalent bond has been broken. The
+dangling bond A is the hole.
+
+
+
+
+Ver 1.0                                                                                              2-1
+
+=== page 10 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+
+                                            Figure 2-3
+                                    Bond Broken by Heat Energy
+
+2.1        CONDUCTION IN SILICON
+When there is no electric field, free electrons are evenly distributed throughout the block of
+silicon. Electrons are also being captured by holes, and each capture results in the destruction of
+an electron-hole pair. When an electron is captured by a hole, the hole no longer exists and the
+electron is no longer a free electron. Electron-hole pairs are constantly created and destroyed in
+about the same numbers.
+
+When an electric potential is applied across the block, electrons are attracted to the positive end
+of the block. Electron-hole pairs are being formed throughout the block, but because of the electric
+field, there is a heavy concentration of electrons at the positive end and fewer electrons at the
+negative end. Those holes at the negative end of the block are not capturing electrons, because
+there are almost none available to capture. They have moved to the positive end. At the negative
+end of the block, then, there is an excess of holes. At the positive end of the block there is an
+abundance of electrons and the holes are filled as soon as heat energy breaks them loose.
+
+We now have a block of semiconductor material with a high concentration of electrons at one end
+and a high concentration of holes at the other. We can say that electrons have moved to the
+positive end of the block, while holes have moved to the negative end.
+In the pure semiconductor, all available carriers, holes and electrons, are the results of heat-
+broken bonds. Conduction can be controlled by providing controlled amount of electrons (or holes)
+that do not depend on heat for their freedom.
+
+2.1.1      N-Type Silicon
+If a small quantity of some impurity with five valence electrons is introduced into the silicon
+crystal, there is a gain of one free electron. Figure 2-4 is a sketch that shows this condition. The
+atom in the center is called a donor atom because it donates one free electron. In addition to
+having five valence electrons, the donor atoms must fit into the crystal structure easily. This
+restricts available donors to three elements-arsenic, phosphorus, and antimony. One impurity atom
+is added to each one hundred thousand to one million atoms of silicon.
+
+With one donor atom per million silicon atoms, a cubic centimeter block would have 1016 free
+electrons contributed by the donors. In addition to the donated electrons, there are about 1010
+electrons that have been freed owing to heat-ruptured bonds. The majorities of the electrons
+available come from the donors and are free at all temperatures above absolute zero. At room
+temperature there are 1016 donor electrons and about one-millionth of that number that are the re-
+sult of broken bonds. Donor electrons are in the majority, and their number is essentially constant
+
+
+2-2                                                                                           Ver 1.0
+
+=== page 11 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+at all usual temperatures (0.05 eV is required to free them). Adding donor atoms, called doping,
+creates a less temperature-sensitive semiconductor. Because there are more electrons than holes,
+and because the electrons carry a negative charge, a semiconductor doped with donor-type atoms
+is called N-type (N for negative). The N-type semiconductor contains only free electrons at absolute
+zero, but at normal temperatures heat-ruptured bonds yield electron-hole pairs. The thermally
+produced electrons simply join the donor electrons. The holes move in a direction opposite to the
+direction taken by the electrons.
+
+
+
+
+                                             Figure 2-4
+                              N-type Silicon Crystal and Donor Atoms
+
+2.1.2     P-Type Silicon
+In order to make practical semiconductor devices, we need another type of semiconductor. This
+complementary type is called the P-type; it has only free holes (at absolute zero) and no free
+electrons. P-type semiconductors are also made by doping the pure silicon. However, the doping
+atoms have only three valence electrons. These doping atoms are called acceptors, because each
+one contributes a dangling bond (or hole). These holes can accept electrons supplied from outside
+the block. Figure 2-5 shows the P-type silicon crystal and acceptor atoms.
+
+
+
+
+                                             Figure 2-5
+                         P-Type Silicon crystal and Acceptor Created Hole
+
+The P-type dangling bonds (holes) created by the impurity atoms can accept electrons, which must
+be supplied by an external battery (or power supply) if current is to flow through the P-type
+crystal. This is true because P-type silicon has no free electrons.
+
+
+
+
+Ver 1.0                                                                                         2-3
+
+=== page 12 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+
+                                         NOTES
+
+
+
+
+2-4                                                Ver 1.0
+
+=== page 13 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+3          THE P-N JUNCTION DIODE
+The junction diode is made by joining a block of P-type semiconductor with a block of N-type
+semiconductor in a continuous, crystalline structure.
+
+The manufacturing process starts by diffusing donor and acceptor impurities into a block of pure
+silicon (or germanium). The diffusion is accomplished at temperatures near 10000 C. P-type
+(acceptor) impurities are introduced into one end while N-type (donor) impurities are introduced
+into the other end of the block. Within the block there is an abrupt transition from P-type to N-type
+material. This transition is called a junction. Figure 2-6 shows the junction diode. The junction
+diode is essentially a one-way electrical valve, also called a rectifier.
+
+Any distinction between diode characteristics and junction characteristics is found only in power,
+current, and voltage ratings.
+
+
+
+
+                                             Figure 2-6
+                                         The Junction Diode
+
+3.1        THE DEPLETION ZONE
+When the crystal is formed, electrons begin to diffuse into holes, forming a transition or depletion
+zone that contains neither free electrons nor holes. The process is self arresting and ceases on
+completion of a very narrow transition zone.
+
+In the sketch in Figure 2-7, as the transmission zone grows wider, electrons must cross a widening
+gap where electrons and holes are few and far between. The amount of recombination decreases
+exponentially as the distance away from the junction increases. The exponential gradient is shown
+by the curve in Figure 2-7.
+
+
+
+
+Ver 1.0                                                                                           3-1
+
+=== page 14 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+
+                                             Figure 2-7
+                                         The Depletion Zone
+
+The N and P regions are electrically neutral in the beginning, but as the crystal is formed, electrons
+diffuse across the junction and fall into holes on the other side. The N side loses some of its free
+electrons to holes on the P side, leaving the N side slightly positive. This makes the zone next to
+the junction on the P side slightly negative because of the electrons that have come from the N
+side. In silicon a potential barrier equal to approximately 0.6 V is formed. Further movement across
+the junction is prevented until an external voltage greater than the 0.6 V barrier potential is
+applied across the diode. The barrier voltage is always 0.6 volts for silicon and 0.25 volts for
+germanium.
+
+The important thing to remember about the depletion zone is that it sets a minimum threshold
+potential. Current cannot flow through a silicon junction diode until a potential of approximately
+0.6 V is applied across the silicon junction. This critical voltage is sometimes called the hook
+voltage or potential hill voltage.
+
+Figure 2-8 shows the diode schematic symbol and outline drawings of several common silicon diode
+types.
+
+
+
+
+                                            Figure 2-8
+                                 Diode Symbol and Outline Drawings
+
+
+
+
+3-2                                                                                           Ver 1.0
+
+=== page 15 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+4          THE REVERSE-BIAS DIODE'
+The reverse-bias condition is the "off' or 'non-conduction condition. Figure 2-9 shows the reverse-
+bias battery polarity and the hole and electron distributions in a reverse-bias junction diode.
+
+As the diagram shows, electrons are attracted to the positive pole of the battery at the right end of
+the drawing. The holes in the P end of the block are attracted to the negative pole of the battery,
+shown at the left end of the drawing. The holes and electrons withdraw from the junction, leaving
+an area that is almost completely depleted of carriers. This area is known as the depletion zone.
+The higher the reverse-bias voltage, the wider the depletion zone becomes. The depletion zone is
+essentially an insulator; it has no available carriers. No current flows through the junction area in
+the reverse-bias condition.
+
+
+
+
+                                             Figure 2-9
+                                      The Reverse-Biased Diode
+
+4.1        JUNCTION CAPACITANCE
+A capacitor consists of two conductive plates separated by an insulating material (dielectric). A
+reverse-bias diode meets these requirements. It has two areas that are rich in carriers
+(conductors), separated by, the depletion zone, which has no available carriers and is therefore an
+insulator. The dielectric constant of a silicon depletion zone is approximately 12. The amount of
+capacitance in a junction diode is small enough so that it becomes important only at high
+frequencies. Special junction diodes are manufactured in such a way as to provide fairly high
+capacitances.
+
+These diodes are used as voltage variable capacitors in oscillator tank circuits and other
+applications. The capacitance of a reverse-bias junction is varied by varying the bias voltage.
+Increasing the voltage increases the width of the depletion zone and decreases the capacitance.
+
+
+
+
+Ver 1.0                                                                                           4-1
+
+=== page 16 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+
+                                         NOTES
+
+
+
+
+4-2                                                Ver 1.0
+
+=== page 17 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+5          THE FORWARD-BIAS DIODE
+The forward-bias condition is the conducting condition. Figure 2-10 shows the battery polarity and
+the distribution of electrons and holes in the forward-bias connection.
+
+The negative field at the N end of the device repels the free electrons toward the junction. The
+positive field at the P end of the block repels the holes toward the junction. The arrows within the
+block (Fig. 2-10) show the direction of carrier movements within the block. The arrows outside the
+block show the direction of electron movement. If the battery voltage is higher than the (graphical)
+hook voltage (0.6 V for silicon), electrons are forced through the transition zone across the junction
+and into the P region. An electron crossing the junction into the P region is captured by a hole. The
+electron has left the N region, leaving it one electron short. The N crystal, which was electrically
+neutral, now becomes one unit positive because the crystal now has one more proton than it has
+electrons. This positive charge draws an electron from the negative terminal of the battery. One
+electron has left the battery. At the P side of the block, the electron has dropped into a hole. Once
+the hole is filled, it is no longer a hole. One hole has been lost while an electron has been gained by
+the P crystal. The P side of the crystal now has an excess electron and consequently a unit negative
+charge. The positive terminal of the battery draws an electron out of the right-hand end of the
+block to restore the charge balance in the P end of the crystal. One electron has left the negative
+battery terminal, and one electron has returned to the positive battery terminal. If we can visualize
+some 1014 to 1019 electrons crossing the junction, we have a rough picture of forward-bias diode
+action. Forward bias is the conducting condition for a junction diode.
+
+
+
+
+                                             Figure 2-10
+                                      The Forward-Biased Diode
+
+5.1        REVERSE BIAS LEAKAGE CURRENT
+An electron that has been freed by heat energy leaves a hole. Heat energy always generates an
+electron-hole pair. This is true in both P and N ends of the crystal. Figure 2-11 shows a reverse-bias
+diode with electron-hole pairs being thermally generated within the depletion zone.
+
+The arrows in Figure 2-11 show the direction of carrier movement under the influence of the field
+produced by the battery. If you examine electron-hole pair A, you will see that the electron moves
+away from the junction to join the rest of the electrons on the N side. The hole is repelled toward
+the junction. In electron-hole pair B, the hole is attracted away from the junction to join the rest
+of the holes on P side. The electron is repelled toward the junction, where it combines with the
+hole from pair A. This upsets the balance in each side of the crystal, and the negative pole of the
+
+
+Ver 1.0                                                                                            5-1
+
+=== page 18 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+battery delivers an electron to the P end of the crystal and the positive pole draws one electron
+from the N side of the crystal. One-half of the electron hole pair A is forward-biased. These carriers
+(the electron on the right and the hole on the left in Figure 2-12) constitute a current flow called
+leakage current. The other half of each pair is reverse-biased and does not cause any current flow.
+
+
+
+
+                                             Figure 2-11
+                                    Reverse Bias Leakage Current
+
+This leakage current is the sole current in the reverse-bias direction. It is normally from 1/10,000
+to 1/10,000,000 as much as the forward-bias current.
+
+
+
+                                              NOTE
+             The amount of leakage current increases exponentially with temperature.
+
+
+In a junction diode leakage currents are generally of little importance, but the transistor has the
+ability to amplify, and leakage currents amplified by a factor of 100 or more can be a problem.
+
+
+
+
+5-2                                                                                            Ver 1.0
+
+=== page 19 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+6          THE DIODE CONDUCTION CURVE
+In order to understand the practical ratings of diodes, it is essential to understand both forward and
+reverse bias voltage/ current relationships.
+
+The best way to describe these relationships is to draw a graph, as in Figure 2-12. In the upper right
+hand quadrant, you will notice that almost no current flows until the hook voltage is reached. The
+small current that does flow is due to heat-generated electron-hole pairs within the depletion zone.
+When hook voltage is reached, a small increase in forward-bias voltage results in a large increase in
+current. Notice that the curve is not linear, and that means that the resistance of the junction
+changes as the voltage across the junction changes.
+
+
+
+
+                                             Figure 2-12
+                                     The Diode Conduction Curve
+
+If the graph had numerical values and we were to calculate junction resistance (R = Ej I) at several
+points along the graph, we would find that the junction resistance decreases as the voltage
+increases. This change in junction resistance is of little concern in a junction diode, but when it is
+the forward-biased junction in a transistor, the small change is magnified many times by the
+amplification of the transistor.
+
+Notice also that the forward-conduction curve rises steeply and shows no sign of leveling off,
+indicating theoretically that there is no limit to the current. The practical limit to diode current is
+
+
+
+Ver 1.0                                                                                              6-1
+
+=== page 20 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+internal temperature unijunction temperature). The junction literally melts when a sufficiently
+high current flows through the junction resistance. When the junction melts locally, the diode
+becomes shorted. Diodes rarely open and any diode failure will likely be a short.
+
+To avoid excessive junction temperature, the manufacturer's instructions concerning maximum
+voltage, current, and. mounting arrangements are extremely important. It is a good idea to operate
+only up to 80 percent of the manufacturer's maximum ratings. The important points along the
+forward-bias curve are the hook voltage' and the variation in junction resistance (the nonlinearity
+and slope of the curve.)
+
+6.1        THE ZENER / AVALANCHE PART OF THE CURVE
+Now let us examine the reverse-bias part of the curve in the lower left quadrant of Figure 2-12.
+Notice that increasing the reverse-bias voltage increases the reverse current only slightly until a
+critical voltage called the zener point is reached. At the zener knee of the curve the current
+suddenly rises from microamperes to milliamperes or amperes.
+
+There are two principal mechanisms involved in production of this current: field emission (Zeners
+theory) and ionization by collision. As the voltage is increased in the reverse-bias direction, the
+depletion zone becomes wider. At some critical point the field is large enough and the path a
+carrier can travel without colliding with an atom is long enough so that an electron can gain
+sufficient momentum to strip electrons from atoms with which it collides. The dislodged electrons
+pick up speed until they collide with other atoms, liberating still more electrons. Figure 2-13 is a
+sketch of this process. The mechanism is called avalanche because it builds up like an avalanche.
+
+
+
+
+                                             Figure 2-13
+                                        Avalanche Mechanism
+
+
+The carriers that initiate the avalanche process are heat-generated minority carriers in the
+depletion zone.
+
+
+
+
+6-2                                                                                            Ver 1.0
+
+=== page 21 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+Special devices such as zener diodes and silicon controlled rectifiers (SCRs) are designed to operate
+in the zener/avalanche part of the curve. For other diodes (and transistors), operation in the zener
+/avalanche part of the curve destroys the junction.
+
+Zener diodes can be made with the zener knee at almost any desired voltage, although zeners for
+over 50 volts are likely to be rare and very expensive. Zener diodes make excellent voltage
+regulators because, unlike a resistor, the voltage drop across a zener diode is constant over a wide
+range of currents. Figure 2-15 shows a typical zener diode regulator circuit.
+
+
+
+
+Ver 1.0                                                                                           6-3
+
+=== page 22 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+
+                                         NOTES
+
+
+
+
+6-4                                                Ver 1.0
+
+=== page 23 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+7          JUNCTION SWITCHING TIMES
+One of the specifications sometimes given for certain diodes and transistors is recovery time. It
+takes time to switch a junction from a forward to a reverse-bias condition; that is, from a
+conducting to a nonconducting state. (The reverse is true also.) This specification is important to
+computer devices and others whose operations involve rapid turn on or turn-off.
+
+When a junction is forward-biased, the depletion zone is filled with carriers because of the large
+number of recombinations (holes and electrons) taking place at the junction. If bias is suddenly
+removed, conduction does not cease instantly, because the nonconducting state cannot be obtained
+until carriers have been cleared out of the depletion zone.
+
+0Region of heavy electron concentration in the lattice Electrons (under acceleration)
+
+
+
+
+                                            Figure 2-15
+                                   Zener Diode Voltage Regulator
+
+This short period of current flow after the bias has dropped to zero is called storage time.
+
+There is also time involved in switching from a reverse-bias to a forward-bias state. This delay is
+due to the fact that the junction capacitance absorbs the initial forward-bias current in the process
+of taking on a charge. After the charging is "complete," current becomes available for normal
+conduction.
+
+
+
+
+Ver 1.0                                                                                           7-1
+
+=== page 24 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+
+7.1        FORWARD BIAS JUNCTION RESISTANCE
+The junction resistance of a forward-bias diode is the effective resistance of the depletion zone. It
+is dependent not only upon temperature, but also upon the operating current. An empirical
+equation derived by Shockley gives the junction resistance as
+
+
+
+
+ The Shockley relationship is only approximate, but it is the only practical evaluation of junction
+resistance available.
+
+7.2        REVERSE JUNCTION RESISTANCE
+The reverse-bias diode is very nearly an open circuit. The resistance varies from many megohms
+for diodes to about one megohms for reversed-bias transistor junctions.
+
+
+
+
+7-2                                                                                            Ver 1.0
+
+=== page 25 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+8              TRANSISTOR AMPLIFICATION
+For the following discussion, please refer to Figure 2-17 and keep the following facts in mind:
+
+          1.    The base region is very thin and has few available holes (in the example, the base
+                region is the P type).
+          2.    The base is lightly doped, reducing the number of available holes still further.
+
+Assume that the base-emitter bias is less than the hook voltage of the base-emitter junction. The
+base-emitter junction is therefore reverse-biased, and there is no base emitter current.
+
+The collector-base junction is reverse biased by, let's say, 10 V. Thus, there is no collector-base
+current flowing. There is also no emitter-to-collector current flowing because both junctions are'
+reverse-biased.
+
+So far the transistor has been in the off condition. Now let us bring the emitter-base bias voltage up
+above the hook voltage, forward-biasing the junction and starting base emitter current flow. A
+great many electrons are drawn through the emitter block toward the junction: These electrons
+arrive at the junction to find that holes are sparse in the base region. Those electrons that find
+holes in the base region combine with them and result in base current like any forward biased
+junction. For each 100 electrons drawn into the base region, there are only enough holes in the
+base to capture a fraction (one percent or less) of them. The rest of them cannot go back to the
+emitter, because the field is pushing them away. These uncombined electrons gather near the col-
+lector-base junction, where they are attracted by the positive field of the collector battery. They
+are drawn into the collector, causing an emitter-to-collector current to flow. Electrons leaving the
+emitter block take two paths. About 1 percent combines with holes in the base to form base-
+emitter current; while most of them move through the collector block to form an emitter collector
+current:
+
+
+
+
+                                             Figure 2-16
+                                       Transistor Amplification
+
+
+Ver 1.0                                                                                              8-1
+
+=== page 26 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+The large emitter-collector current is dependent upon the flow of the much smaller emitter-base
+current. If the base-emitter voltage is increased slightly, more electrons are drawn into the base
+region; far more than the base can use. The result is a small increase in base current and a much
+larger increase in collector current. This current gain is called' beta β
+
+8.1        TRANSISTOR PARAMETERS
+In addition to β, the transistor's current gain, there are several other important parameters and
+definitions to examine.
+
+8.1.1      Currents
+           Ig   The collector current
+                The collector and emitter currents are approximately equal.
+
+           IB The base current
+
+           Ie The emitter current
+
+                The emitter current
+
+                       IE = IC = IB
+           Ie (max)    The manufacturer's absolute maximum steady-state collector current. Normal
+                       operation is at less than 40 percent of this figure.
+
+           Ee (max) The manufacturer's absolute maximum rating for the reverse bias voltage
+                    across the collector base junction. Even an instantaneous excess can destroy
+                    the transistor.
+
+8.1.2      Current Gains
+           a. For common collector and common emitter circuits (reference Figure 2-17):
+
+                β(beta):      The current gain of the transistor in the common-emitter and com-
+                              mon-collector configurations. Range: 10 to 200.
+
+
+
+
+                Ig:    The current gain of the complete circuit Ig is always less than β.
+
+           b.   For the common base circuit (Reference Figure 8-18):
+
+                α (alpha):    The intrinsic current gain in the common-base configuration. Range:
+                              from 0.9 to a limit of 1.
+
+                                                   Note:
+                             The common base circuit is not often used.
+
+
+
+
+8-2                                                                                          Ver 1.0
+
+=== page 27 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+8.2       JUNCTION RESISTANCES
+          a. Base-Emitter Junction:
+             Re':  The forward-biased base-emitter junction resistance.(the Shockley
+                   relationship). Re' is in ohms. Range: 100 ohms to 5,000 ohms
+
+          b. Collector-Base Junction:
+             The collector-base junction is always reverse-biased and always has a resistance of
+             from one to two megohms.
+
+8.2.1     Leakage Current
+          ICO: The reverse-bias leakage current of the collector-base junction. Because the
+               leakage 'current results from thermally produced carriers, the temperature is
+               normally stated as part of the parameter. The emitter is not connected. The symbol
+               ICBO is sometimes used instead of ICO.
+
+
+
+
+Ver 1.0                                                                                        8-3
+
+=== page 28 ===
+AM 5 – 204 Basic Electronics - Transistor Theory
+
+
+                                         NOTES
+
+
+
+
+8-4                                                Ver 1.0
+

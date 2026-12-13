@@ -21,3 +21,4 @@ notes.txt
 *.swp
 *.swo
 .DS_Store
+.t/
