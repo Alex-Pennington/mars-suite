@@ -7,6 +7,19 @@ mars-suite.
 
 Documents that may be public, curated by Alex. Nothing is added without him.
 
+## Source
+
+The documents come from Alex's PUBLIC_LIBRARY share on uror, copied 2026-12-13. The PDFs are as
+received, byte for byte; only a few file names have a typo fixed. [`INDEX.md`](INDEX.md) lists every
+document with its sha256 and original path, and records what was dropped and renamed.
+
+## Layout and citing
+
+Files sit at `library/<category>/<file>.pdf`, with a text copy `<file>.txt` beside each PDF. The
+text copy marks every page start with a line `=== page N ===`. Cite a passage as
+`mars-suite/library/<path>`, page N. The page number is the PDF page, which is the number in the
+`=== page N ===` line.
+
 ## How it is used
 
 The help agent searches `kb/` first and then this library.

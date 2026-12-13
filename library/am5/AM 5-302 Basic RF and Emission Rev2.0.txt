@@ -1,0 +1,1145 @@
+=== page 1 ===
+                                                                AM 5-302
+
+
+
+
+                            BASIC RF
+                               AND
+
+            EMISSION DESIGNATIONS
+
+
+                            May 2012
+                              Version 2.0
+
+
+
+
+DISTRIBUTION RESTRICTION:    Approved for Public Release. Distribution is unlimited.
+
+
+
+
+             DEPARTMENT OF THE ARMY
+         MILITARY AUXILIARY RADIO SYSTEM
+        FORT HUACHUCA ARIZONA 85613-7070
+
+=== page 2 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+                                           CHANGE PAGE
+                                                 INSERT LATEST CHANGED PAGES. DISTROY SUPERSEDED PAGES
+ LIST OF EFFECTIVE PAGES                         NOTE         The portion of this text effected by the changes is indicated by a
+                                                              vertical line in the outer margins of the page. Changes to illustrations
+                                                              are indicated by shaded or screened areas or by miniature pointing
+                                                              hands.
+
+
+
+       Changes of issue for original and changed pages are:
+       ORIGIONAL………..0………………….
+       Version ………..    2
+
+
+
+
+ Page                      Change             Page                              Change     Page                                Change
+  NO.                        No.              NO.                                No.       No.                                  No.
+ Title – ………………………………………………0
+ 1-1 – 2-4- …………………………………….0
+ Added
+ 3-1 – 3-18-…………………………………………2
+
+
+
+
+                                         *Zero in this column indicates an original page
+ A                Change 0                                                                                                    US Army
+
+       2.        RETAIN THIS NOTICE AND INSERT BEFORE TABLE OF CONTENTS.
+       3.        Holders of this document will verify that page changes and additions indicated above have been entered.
+       This notice page will be retained as a check sheet. This issuance, together with appended pages, is a separate
+       publication. Each notice is to be retained by the stocking points until the standard is completely revised of canceled.
+
+
+
+Ver. 2.0                                                                                                                                 ii
+
+=== page 3 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+                                             CONTENTS
+ Improvements ................................................................................................... iv
+ Distribution ....................................................................................................... iv
+ Versions .......................................................................................................... iv
+ References ...................................................................................................... iv
+   Allied Communications Publications (ACP): .............................................................. iv
+   US Army FM/TM Manuals .................................................................................... iv
+   US Army Handbooks ........................................................................................ iv
+   Commercial References..................................................................................... iv
+ Contributors ..................................................................................................... iv
+1 WHAT IS RF.................................................................................................. 1-1
+ 1.1    Introduction ........................................................................................... 1-1
+ 1.2    Frequency Applications and U.S Allocations: ..................................................... 1-2
+   1.2.1     RF Measurement Methodology ................................................................. 1-3
+   1.2.2     Why Operate at Higher Frequencies? ......................................................... 1-3
+   1.2.3     Frequency Shifting Through Frequency Mixing .............................................. 1-4
+   1.2.4     The Army RF Spectrum Common Allocation ................................................. 1-5
+2 EMISSION DESIGNATION FEATURES ....................................................................... 2-1
+ 2.1    Necessary Bandwidth - The First Four Symbols................................................... 2-1
+ 2.2    Classification - The Next Three Symbols .......................................................... 2-1
+   2.2.1     First Symbol ...................................................................................... 2-2
+   2.2.2     Second Symbol – ................................................................................. 2-3
+   2.2.3     Third symbol ..................................................................................... 2-3
+   2.2.4     Additional Characteristics - the Last Two Symbols ......................................... 2-3
+   2.2.5     Fourth Symbol - Details of Signal(s) .......................................................... 2-4
+ 2.3    EXAMPLES .............................................................................................. 2-4
+3 MODULATION METHODS ................................................................................... 3-1
+ 3.1    Introduction ........................................................................................... 3-1
+ 3.2    Modulation Types ..................................................................................... 3-1
+   3.2.1     AM (Amplitude Modulation) .................................................................... 3-1
+   3.2.2     SSB (Single Side Band) .......................................................................... 3-3
+   3.2.3     ISB (Independent Side Band): .................................................................. 3-5
+   3.2.4     AME (Reduced Carrier SSB) .................................................................... 3-9
+   3.2.5     NBFM (Narrow Band Frequency Modulation) ...............................................3-10
+   3.2.6     ICW (Interrupted Continuous Wave): ........................................................3-11
+   3.2.7     FSK (Frequency Shift Keying): ................................................................3-11
+   3.2.8     PSK (Phase Shift keying): ......................................................................3-14
+   3.2.9     Frequency Hopping:............................................................................3-16
+
+
+
+
+Ver 2.0                                                                                                              iii
+
+=== page 4 ===
+AM 5-302 Basic RF and Emission Designators
+
+IMPROVEMENTS
+(Suggested corrections, or changes to this document, should be submitted through your State
+Director to the Regional Director. Any Changes will be made by the National documentation team.
+
+
+DISTRIBUTION
+Distribution is unlimited.
+
+
+VERSIONS
+The Versions are designated in the footer of each page if no version number is designated the
+version is considered to be 1.0 or the original issue. Documents may have pages with different
+versions designated; if so verify the versions on the “Change Page” at the beginning of each
+document.
+
+
+REFERENCES
+The following references apply to this manual:
+
+Allied Communications Publications (ACP):
+               ACP - 167 - Glossary of Communications Electronics Terms
+
+US Army FM/TM Manuals
+               1. TM 5-811-3 - Electrical Design, Lightning and Static Electricity Protection
+               2. TM 5-682 - Facilities Engineering Electrical Facilities Safety
+               3. TM 5-690 - Grounding and Bonding in Command, Control, Communications, Computer,
+                  Intelligence, Surveillance, and Reconnaissance (C4ISR) Facilities
+               4. TM 11-661 Electrical Fundamentals, Direct Current
+               5. TM-664 – Basic Theory and Use of Electronic Test Equipment
+
+US Army Handbooks
+               1. MIL-HDBK 1857 - Grounding, Bonding and Shielding Design Practices
+
+Commercial References
+               1. Basic Electronics, Components, Devices and Circuits; ISBN 0-02-81860-X, By William P
+                  Hand and Gerald Williams Glencoe/McGraw Hill Publishing Co.
+               2. Standard Handbook for Electrical Engineers - McGraw Hill Publishing Co.
+
+CONTRIBUTORS
+This document has been produced by the Army MARS Technical Writing Team under the authority of Army
+MARS HQ, Ft Huachuca, AZ. The following individuals are subject matter experts who made significant
+contributions to this document.
+
+   William P Hand
+
+
+
+
+Ver. 2.0                                                                                                 iv
+
+=== page 5 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+1         WHAT IS RF
+1.1 INTRODUCTION
+RF itself has become synonymous with wireless and high-frequency signals, describing anything from
+AM radio between 535 KHz and 1605 KHz to computer local area networks (LANs) at 2.4 GHz.
+However, RF has traditionally defined frequencies from a few KHz to roughly 1 GHz. If one
+considers microwave frequencies as RF, this range extends to 300 GHz. The following two tables
+outline various nomenclatures for the frequency bands. The third table outlines some applications
+at each of the various frequency bands.
+
+                               Table 1-1: Frequency Band Designations
+
+
+
+
+Table 1-1 demonstrates the relationship between frequency (f) and wavelength (λ). A wave or
+sinusoid can be completely described by either its frequency, or its wavelength. They are inversely
+proportional to each other and related to the speed of light through a particular medium. The
+relationship in a vacuum is shown in the following equation:
+
+
+
+where c is the speed of light. As frequency increases, wavelength decreases. For reference, a 1 GHz
+wave has a wavelength of roughly 1 foot, and a 100 MHz wave has a wavelength of roughly 10 feet.
+
+                            Table 1-2: Microwave Letter Band Designations
+
+
+
+
+Ver 2.0                                                                                         1-1
+
+=== page 6 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+1.2 FREQUENCY APPLICATIONS AND U.S ALLOCATIONS:
+
+                                            Table 1-3:
+                         Frequency Applications and Allocations in the U.S.
+
+
+
+
+Ver. 2.0                                                                      1-2
+
+=== page 7 ===
+AM 5-302 Basic RF and Emission Designators
+                                                  Table 1-3:
+                         Frequency Applications and Allocations in the U.S. (Continued)
+
+
+
+
+1.2.1 RF Measurement Methodology
+RF measurement methodology can generally be divided into three major categories:
+
+          (a) Spectrum Analyzers, provide basic measurement capabilities, are the most popular type of RF
+              instrument in many general-purpose applications. Specifically, using a spectrum analyzer you can
+              view power-vs-frequency information, and can sometimes demodulate analog formats, such as
+              amplitude modulation (AM), frequency modulation (FM), and phase modulation (PM).
+          (b) Vector Instruments include vector or real-time signal analyzers and generators. These
+              instruments analyze and generate broadband waveforms, and capture time, frequency, phase,
+              and power information from signals of interest. These instruments are much more powerful than
+              spectrum analyzers and offer excellent modulation control and signal analysis.
+          (c) Network Analyzers, on the other hand, are typically used for making S-parameter measurements
+              and other characterization measurements on RF or high-frequency components. Network
+              analyzers are instruments that correlate both the generation and analysis on multiple channels
+              but at a much higher price than spectrum analyzers and vector signal generators/analyzers.
+
+1.2.2 Why Operate at Higher Frequencies?
+In Table 301-3, notice that the frequency spectrum is quite fragmented and dense. This
+encompasses one reason for constantly pushing into higher and higher frequencies. However, some
+other reasons accounting for this move include efficiency in propagation, immunity to some forms
+of noise and impairments as well as the size of the antenna required. The antenna size is typically
+related to wavelength of the signal and in practice is usually ¼ wavelength.
+
+Typically, data is structured and easily represented at low frequencies; how can we represent it or
+physically translate it to these higher RF frequencies? For example, the human audible range is
+from 20 Hz to 20 KHz. According to the Nyquist theorem, we can completely represent the human
+audible range by sampling at 40 KHz or, more precisely, at 44.1 KHz (this is where stereo audio is
+sampled). Cell phones, however, operate at around 850 MHz.
+
+
+
+
+Ver 2.0                                                                                                   1-3
+
+=== page 8 ===
+AM 5-302 Basic RF and Emission Designators
+
+1.2.3 Frequency Shifting Through Frequency Mixing
+There is a duality between the time-domain functions and those same functions represented in the
+frequency-domain. Figure 1-1 depicts frequency shifting the human audible range to transmit
+through cellular frequencies. The most common way to frequency shift, is called mixing. It is
+equivalent to multiplying your signal by a sinusoidal signal. The following mathematical
+trigonometric identity demonstrates this fact.
+
+
+
+
+Therefore, by beating two sine waves against each other, you get both sum and difference
+frequencies. You can shift an entire signal to a new frequency range (either up or down in
+spectrum) by selecting the appropriate value of 2. In addition, any signal can be represented as
+the sum of sinusoidal signals of different frequencies. Thus, shifting a signal simply applies the
+“multiplication” to all its sinusoidal components.
+
+
+
+
+                                         Figure 1-1:
+               Frequency Shifting the Human Audible Range to the Cellular Range
+
+
+                                            NOTE:
+              The process of taking audible sound and transmitting includes more
+              than simply mixing. To make the signal more resistant to noise and
+              other impairments, the process includes encoding and modulating data
+              as well as perhaps using multiple stages of mixing instead of a single
+              stage.
+
+
+
+
+Ver. 2.0                                                                                         1-4
+
+=== page 9 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+1.2.4 The Army RF Spectrum Common Allocation
+In Figure 1-2 we see the common frequency RF Spectrum Chart for the US Army. This is a
+generalization only and is subject to modification at any time.
+
+
+
+
+                                          Figure 1-2
+                                    Army RF Spectrum Chart
+
+
+
+
+Ver 2.0                                                                                  1-5
+
+=== page 10 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+                                        NOTES
+
+
+
+
+Ver. 2.0                                        1-6
+
+=== page 11 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+
+2      EMISSION DESIGNATION FEATURES
+Full designation of emissions will comprise a total of nine alphanumeric symbols, the first seven
+being mandatory. The symbols provide details of the following characteristics:
+
+           (1) Necessary Bandwidth. The first four symbols provide details of the necessary
+               bandwidth which can range from 0.001 Hz to 999 GHZ.
+
+           (2) Classification. The next three symbols provide details of the basic characteristics of
+               the emission.
+
+           (3) Additional Characteristics. The last two symbols, which are optional, describe any
+               additional characteristics which may be useful in providing a more complete
+               description of the emission. Where the fourth or fifth symbol is not used, this should
+               be indicated by a dash where each symbol would otherwise appear.
+
+
+
+2.1 NECESSARY BANDWIDTH - THE FIRST FOUR SYMBOLS
+The necessary bandwidth shall be expressed by three numerals and one letter. The letter occupies
+the position of the decimal point; it represents the unit of bandwidth and may be H for hertz, K for
+kilohertz, M for megahertz or G for gigahertz. In order to avoid a given bandwidth being expressed
+in more than one way, depending upon the choice of the unit, it is specified that the first character
+shall not be zero K, M nor G. It is further specified that the necessary bandwidth: Between 0.001
+and 999Hz shall be expressed in Hz (letter H)
+
+           (1) Between 1.00 and 999KHz shall be expressed in KHz (letter K)
+
+           (2) Between 1.00 and 999MHz shall be expressed in MHz (letter M)
+
+           (3) Between 1.00 and 999GHz shall be expressed in GHz (letter G)
+
+           Examples:
+           (1) Necessary Bandwidth Method of Designation
+                     23.3 Hz 25H3
+                     850 Hz 850H
+                     5.45 KHz 5K45
+
+           (2) Necessary Bandwidth Method of Designation
+                      25.45 KHz 25K5
+                      16 KHz 16K0
+                      1.25MHz 1M25
+                      2 MHz 2M00
+                      5.65 GHz 5G65
+
+
+
+
+2.2 CLASSIFICATION - THE NEXT THREE SYMBOLS
+The next three symbols describe the basic characteristics of the radio emission. It is not possible to
+give the minimum required information on the emission without the use of all three symbols.
+
+
+Ver. 2.0                                                                                            2-1
+
+=== page 12 ===
+AM 5-302 Basic RF and Emission Designators
+
+2.2.1 First Symbol
+           Type of modulation of the main carrier.
+
+           This refers to how signal is modulated electronically in the transmitter. The same
+           waveform can be generated using different methods and would therefore have different
+           emission designators. For instance, it is common practice to generate RTTY tones
+           through two methods: The traditional method is Frequency Shift Keying (FSK)
+           modulation by shifting the frequency inside the transmitter. This usually requires a
+           transmitter specifically designed for this type of transmission. The more common
+           method in use today is Audio Frequency Shift Keying (AFSK), where modem tones from a
+           device are applied to the audio input of a Single Side Band (SSB) transmitter. Each
+           method generates a nearly identical waveform. The FSK example would be represented
+           by letter F while letter J would represent the AFSK example.
+
+           When modem generated audio is transmitted through a SSB suppressed carrier
+           transmitter, the type of modulation is J.
+
+           (1) N - Emission of an unmodulated carrier
+           (2) Emission in which the main carrier is amplitude – modulated (including cases where
+               sub-carrier are angle-modulated).
+                   (a)    A - Double-sideband
+                   (b)    H - Single-sideband, full carrier
+                   (c)    R - Single-sideband, reduced or variable level carrier
+                   (d)    J - Single-sideband, suppressed carrier
+                   (e)    B -Independent sideband
+                   (f)    C -Vestigial sideband
+           (3) Emission in which the main carrier is angle-modulated
+                   (a)    F - Frequency modulation
+                   (b)    G - Phase modulation
+           (4) D - Emission in which the main carrier is amplitude and angle-modulated either
+               simultaneously or in a pre-established sequence.
+           (5) 1 - Emission of pulses
+
+                                            NOTE:
+              Emissions where the main carrier is directly modulated by a signal
+              which has been coded into quantized form (e.g. pulse code modulation
+              should be designated under Paragraphs above).
+
+           (6) P - Sequence of unmodulated pulse
+                   (a) A - sequence of pulses
+                   (b) K - modulated in amplitude
+                   (c) L - modulated in width/duration
+                   (d) M - modulated in position/phase
+                   (e) Q - in which the carrier is angle-modulated during the period of the pulse
+                   (f) V - which is a combination of the foregoing or is produced by other means
+
+           (7) W - Cases not covered above, in which an emission consists of the main carrier
+               modulated, either simultaneously or in a pre-established sequence, in a combination
+               of two or more of the following modes: amplitude, angle, pulse
+           (8) X - Cases not otherwise covered
+
+
+Ver. 2.0                                                                                            2-2
+
+=== page 13 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+2.2.2 Second Symbol –
+Nature of signal(s) modulating the main carrier
+           (1)    0 - No modulating signal
+           (2)    1 - A single channel containing quantized or digital information without the use of
+                  a modulating sub-carrier
+           (3)    2 - A single channel containing quantized or digital information with the use of a
+                  modulating sub-carrier
+
+                                              NOTE
+                               This excludes time-division multiplex.
+
+           (4)    3 - A single channel containing analogue information
+           (5)    7 - Two or more channels containing quantized or digital information
+           (6)    8 - Two or more channels containing analogue information
+           (7)    9 - Composite system with one or more channels containing quantized or digital
+                  information, together with one or more channels containing analogue
+                  information.
+           (8)    X - Cases not otherwise covered
+
+2.2.3 Third symbol
+Type of information to be transmitted
+
+This refers to the useful nature of the information. For instance, if the waveform were decoded by
+a device and direct printed for reading by human operators, as would be the case with RTTY,
+SITOR, PACTOR, the letter B is used. If the waveform was decoded by ear as would be the case
+with CW, the letter A is used.
+
+If waveforms is used in such a way information is intended for use by a machine or computer, for
+instance, between two stations using PACTOR in a server/client system such as radio email, is
+represented by the letter D.
+
+           (1)    N - No information transmitted
+           (2)    A - Telegraphy - for aural reception
+           (3)    B - Telegraphy - for automatic reception
+           (4)    C - Facsimile
+           (5)    D - Data transmission, telemetry, tele-command
+           (6)    E - Telephony (including sound broadcasting)
+           (7)    F - Television (video)
+           (8)    W - Combination of the above
+           (9)    X - Cases not otherwise covered
+
+2.2.4 Additional Characteristics - the Last Two Symbols
+These symbols describe any additional characteristics useful in providing a more complete
+description of the emission. The use of these symbols is optional; however, they would not normally
+be used except where their use could assist in resolving cases of harmful interference to military
+radio system.
+
+           (1) The fourth symbol defines details of signal(s);
+
+Ver. 2.0                                                                                         2-3
+
+=== page 14 ===
+AM 5-302 Basic RF and Emission Designators
+
+           (2) The fifth symbol defines nature of multiplexing.
+
+2.2.5 Fourth Symbol - Details of Signal(s)
+Where the fourth symbol is used it shall be as indicated below.
+
+           (1) A - Two-condition code with elements of differing numbers and/or durations
+           (2) B - Two-condition code with elements of the same number and duration without
+               error-correction
+           (3) C - Two-condition code with elements of the same number and duration with error-
+               correction C
+
+
+
+                                            NOTE:
+              In this context ‘information’ does not include information of a
+              constant, unvarying nature such as is provided by standard frequency
+              emissions, continuous wave and pulse radars, etc
+
+
+2.3 EXAMPLES
+                           USE                       EMISSION DESIGNATOR
+
+           Pure carrier                           N0N
+           Morse telegraphy (by ear)              A1A
+           Modulated CW Morse                     A2A
+
+           AM voice                               A3E       (typically 6K0A3E)
+           SSB, suppressed carrier                J3E       (typically 2K8J3E)
+           SSB, reduced carrier                   R3E
+           SSB, full carrier                      H3E
+           Television                             C3F
+
+           RTTY (F.S.K.)                          F1B
+           RTTY (A.F.S.K)                         J2B
+           MS 188-110A (serial tone)              3K0J2B
+           SITOR/AMTOR (direct printing)          J2B
+           Pactor (direct printing)               J2B
+           Pactor (data)                          J2D
+
+           FM voice (Narrowband)                  11K2F3E
+           FM voice (Wideband)                    20K0F3E
+           P25 Digital Voice (phase1)             8K10F1E
+
+
+
+
+Ver. 2.0                                                                                     2-4
+
+=== page 15 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+
+3      MODULATION METHODS
+3.1 INTRODUCTION
+Modulation is the process by which some characteristic of an electromagnetic wave, often called a
+carrier, is varied in accordance with the instantaneous value or samples of data. Demodulation is
+the recovery of the data from the modulated carrier.
+
+In HF radio systems, continuously variable, data signals, such as voice, are transmitted using a form
+of amplitude modulation or AM. (In engineering terminology, continuously variable, electrical
+signals are called analog signals because they are electrically analogous to the physical process,
+such as speech sound waves, that they represent) Single sideband (SSB) is the most frequently used
+form of AM, due to its efficient use of transmitter power output. A variant of SSB called AM
+equivalent (AME) is also used.
+
+Several voice signals can be transmitted simultaneously over a single HF radio channel by a
+derivation of SSB known as independent sideband (ISB). A form of frequency modulation (FM),
+known as narrowband FM (NBFM), can be used to transmit continuously variable signals.
+
+In contrast to continuously variable signals, digital signals are discontinuous. They carry digital data
+represented by a code consisting of a sequence of discrete elements. Digital data is produced by
+teletypewriters, digital facsimile equipment, and computer terminals, among other sources. Digital
+signals are generally transmitted by tones, frequency-shift keying (FSK) or phase-shift keying (PSK).
+In special cases, the earliest form of digital signaling was interrupted continuous wave (ICW) often
+shortened to just CW.
+
+3.2 MODULATION TYPES
+3.2.1 AM (Amplitude Modulation)
+AM is produced when a modulating, information signal is mixed or heterodyned with a carrier
+signal. The modulating signal is the electrical representation of the information to be transmitted.
+The carrier signal is a single frequency much higher than the range of frequencies in the modulating
+signal.
+
+If the modulating signa1 is a single frequency - a sine wave - the output of the mixing is two new
+frequencies in addition to the injected frequencies (carrier and modulating sine wave). One is the
+carrier frequency plus modulating signal frequency; the other, carrier frequency minus modulating
+signal frequency. For example, if modulating signal is 1 KHz and carrier signal is 500 KHz, mixing
+produces the two new signals, 501 KHz and 499 KHz.
+
+If modulating signal is a band of frequencies, as in a voice channel, frequency components form
+bands of sum and difference frequencies. The band of sum frequencies is above the carrier
+frequency arid is called the upper sideband (USB). The band of difference frequencies is below the
+carrier frequency and is called the lower sideband (LSB). To illustrate, assume a nominal 3-KHz
+voice channel (300 to 3000 Hz). If it is mixed with a 500-KHz carrier signal, the UCB will extend
+from 500.3 KHz to 503.0 KHz. The LSB will extend from 497.0 KHz to 499.7 KHz. Note that the
+frequency relationships in the LSB are the inverse of those in the USB. That is, the lowest frequency
+in the modulating signal, 300 Hz, is the highest frequency in the ISB, 4.99.7 KHz, while the highest
+modulating frequency, 3000 112, is the lowest LSB frequency, 497.0 KHz. Thus, the JSR is referred
+to as inverted, while the TJSB is termed normal or erect, the transmitted AM signal spectrum is
+
+Ver. 2.0                                                                                            3-1
+
+=== page 16 ===
+AM 5-302 Basic RF and Emission Designators
+
+illustrated in Figure 3-1. It should be noted with regard to the mixed output spectrum that the
+original modulating signal, although present at the output, is attenuated to the point of
+insignificance by the coupling circuitry.
+
+
+
+
+                                           Figure 3-1
+                                       AM Signal Spectrum
+
+
+The simplest method for demodulating the AM signal upon reception involves rectification of the
+received carrier followed by detection of the envelope of the carrier (low-pass filtering of the
+rectified signal in a resistance-capacitance (RC) network). Figure 3-2 illustrates waveforms involved
+in AM modulation arid envelope detection.
+
+
+
+
+Ver. 2.0                                                                                          3-2
+
+=== page 17 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+
+
+                                          Figure 3-2
+                          AM Modulation and Demodulation Waveforms
+
+3.2.2 SSB (Single Side Band)
+The upper and lower sidebands produced in AM convey identical information. The carrier itself
+conveys no information, other than its presence, although it is needed for envelope detection
+process. SSB transmission concentrates available signal power in one sideband. The other sideband
+and the carrier are removed before transmission. The unwanted sideband is removed by filtering.
+The carrier is suppressed both through the use of a balanced modulator and sideband filters.
+
+Demodulation of an SSB signal requires carrier reinsertion at the demodulator. The reinserted
+carrier is locally generated. Mixing incoming SSB signal with reinserted carrier again produces sum
+and difference frequencies. With a voice channel, the band of difference frequencies is the original
+channel band. The band of sum frequencies lies above a frequency that is twice the carrier
+frequency. To illustrate, use a 1-KHz modulating tone and a 500-KHz carrier, one side frequency
+resulting from the modulation is 501 KHz. Mixing this signal with a 500-KHz carrier upon reception
+produces a 1-KHz difference frequency and a 1001-KHz sum frequency. The sum frequency or
+frequency band from demodulation is readily filtered out, leaving the difference frequency or
+frequency band. This type of demodulation, employing mixing and filtering, is referred to as
+product detection. SSB modulation and demodulation are illustrated in Figure 3-3.
+
+
+
+Ver. 2.0                                                                                        3-3
+
+=== page 18 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+
+
+                                             SSB Modulation and Demodulation
+                                                       Figure 3-3
+
+
+
+
+Ver. 2.0                                       3-4
+
+=== page 19 ===
+AM 5-302 Basic RF and Emission Designators
+
+3.2.3 ISB (Independent Side Band):
+An ISB signal contains both upper and lower sidebands. In contrast to AM, sidebands are formed
+independently of each other, using SSB modulation, to carry different information signals, Tri
+military ISR systems; each sideband is nominally 6 KHz wide and carries multiple 3-KHz .channels.
+By convention, the upper 6-KHz sideband is referred to as the A side and the lower sideband, the B
+side. The 3-KHz channels closest to carrier are called inboard channels; others, outboard channels.
+Thus, Channels Al and B1 are inboard channels, while A2 and ß2 are outboard channels. Figure 3-4
+illustrates the ISB signal spectrum. The 3-KHz channels may carry voice signals or digital data
+signals. Generally, one of the 3-KHz channels is assigned to carry up to 36 teletypewriter signals in
+a voice frequency carrier telegraph (VFCT) scheme. An ISB signal contains both upper and lower
+sidebands. In contrast to AM, the sidebands are formed independently.
+
+
+
+
+                                            Figure 3-4
+                                ISB Multi Channel Signal Spectrum
+
+One method of forming a 4-channel ISR signal, a 2-channel frequency division multiplexer, similar
+to a 2-channel ISB modulator, combines two 3 KHz channels, Al and A2, to form a single, composite,
+6 KHz channel, as shown in Figure 3-5. The multiplexer passes the iriboard channel, Al, without
+alteration. It mixes the outboard channel, A2, with a subcarricr (U290 Hz) and by filtering passes
+the LCB. Thus, the composite signal consists of Charnels Al in its original form and Channel A2 as an
+inverted LSB of the modulated subcarrier. A separate 2-channel multiplexer similarly combines
+Channels B1 and B2 in a composite 6 KHz channel. Each of the composite channel signals modulates
+the main carrier in separate SSB modulators. The A-channel modulator produces a USB signal
+spectrum; the H-channel modulator, an ISB signal spectrum. The two spectra are brought together
+in a combiner to form the 1% output channel. As in single channel SSB modulation, the use of
+balanced modulators effectively suppresses the carrier and subcarriers.
+
+Ver. 2.0                                                                                          3-5
+
+=== page 20 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+
+
+                                           Figure 3-5
+                            ISB Model for Two Channel Multiplexing
+
+Another method of forming a 4-channel ISB signal multiplexes the four signals in one stage. Mixing
+Channel Al with the main carrier in a balanced modulator, and appropriate filtering, forms a 3 KHz
+USB of the main carrier. Similarly, Channel B1 forms a 3 KHz LSB using the same carrier. Channel A2
+modulates a subcarrier, at the main carrier frequency plus 6290 Hz, and the inverted PSB is
+retained. Channel B2 modulates another subcarrier, at the main carrier frequency minus 6290 Hz,
+and the normal USB is retained. The four sidebands are then combined into a composite 12 KHz
+signal. Since both methods form identical ISB formats, they are compatible.
+
+By using a multiplexer like the FGC-61 up to 36 channels of TTY/Data and 2 voice channels can be
+placed on each sideband but when this is done the transmitter needs to be of high power. In 1963,
+the SSB link from Station 89 in the Seychelles Islands (Call sign Townsend 89) back to the US to
+Raven Rock or China Lake had multiple FGC-61 Multiplexers on each transmitter using
+Frequency/space diversity which allowed up to 72 channels of TTY/Data and three voice channels
+with one voice channel reserved for an order wire channel for link maintenance. The Transmitters
+were either 10 or 50 KW Collins driving a log-periodic antenna. The link went from Mahé,
+Seychelles Islands (54°E and 5°S) to Ascension Island (Station 12) in the South Atlantic which was
+almost down the earth’s equator (East to West), From Ascension Island the link went North to
+Patrick AFB in Fla. then to Raven Rock or China Lake. The link from the Seychelles to Ascension
+was difficult to maintain at times and often had to drop TTY data Channels from the sidebands in
+order to maintain communications. There were several times when the link was reduced to a single
+CW channel but this was only three or 4 times in a years time.
+
+
+
+
+Ver. 2.0                                                                                       3-6
+
+=== page 21 ===
+AM 5-302 Basic RF and Emission Designators
+
+3.2.3.1 Multichannel Load Factor:
+In multichannel systems, the combination of instantaneous channel signal powers may overload
+transmitter circuits. To prevent overload, individual channel levels must be adjusted to lower
+values than those of a single channel. These values are determined statistically and are different
+for voice and digital data channels. The term applied to adjustment is multichannel load factor is :
+Fm.
+
+   1. F m for voice channels. In ISB systems, where multiple voice channels are multiplexed into
+      one signal, Fm represents the statistical ratio of the PEP of the composite signal to the PEP
+      of a single-channel signal. Table 3-1 gives F, for up to four voice channels.
+
+   2. F, for digital data channels. Multichannel load factor applies only to frequency-division
+      multiplexed (FDM) digital data channels. Time-division multiplexed (TDM) channels use only
+      one tone and are treated as single-channel systems from the point of view of Fm.
+
+
+                                           Table 3-1
+                          Multichannel Load Factor for Voice Channels
+
+                                  Number of
+                                                       Fm, (dB)
+                                   Channels
+                                       1                   0
+                                       2                   2
+                                       3                   2
+                                       4                   3
+
+In FDM systems, such as VFCT, average power of composite signal is N times as high as average
+power of a single channel signal, where N is number of channels. PEP for multichannel signals is
+higher than average power by a statistically derived factor known as crest factor, F,. For five or
+fewer channels, the PEP can be taken as N2 times the average power, and the crest factor as N2/N,
+or 10 log Nin dB. For larger numbers of channels, composite signal resembles Gaussian noise and the
+crest factor takes on a Gaussian statistical value. For a PEP of a Gaussian signal that is not
+exceeded more than 1 percent of the time, crest factor is 6.6 dB. It has been found experimentally
+that a Gaussian signal can be peak-clipped at that level without harmful distortion or increased bit
+errors. With 6 dB of peak-clipping, the crest factor can be taken as 7 dB for as many as 20 channels
+(where peak-clipping tests were run):
+
+              F, = 10 log 20 - 6 = 7 dB
+In practice, Fe is taken as 7 dB for N 2 6. Table 3-2 gives Fm, rounded off to whole dBs, for
+commonly encountered numbers of FDM data channels. Figure 3-6 provides the same information
+graphically.
+
+
+
+
+Ver. 2.0                                                                                         3-7
+
+=== page 22 ===
+AM 5-302 Basic RF and Emission Designators
+
+                                         Table 3-2
+
+                       Number of     10 log N
+                                                     Fc (dB)   Fm (dB)
+                        Channels       (dB)
+                           2             3             3          6
+                           3             5             5         10
+                           4             6             6         12
+                           5             7             7         14
+                           6             8             7         15
+                          10            10             7         17
+                          12            11             7         18
+                          15            12             7         19
+                          16            12             7         19
+                          20            13             7         20
+
+
+
+
+                                          Figure 3-6
+                 Bit Error Ratio as a Function of SNR for Non-coherent FSK
+
+
+
+
+Ver. 2.0                                                                     3-8
+
+=== page 23 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+
+
+                                           Figure 3-7
+                          Multichannel Load Factor for Digital Channels
+
+3.2.4 AME (Reduced Carrier SSB)
+AME is SSB with a reduced carrier transmitted. While AME is less efficient in the use of transmitter
+power output than SSB, it permits demodulation by an envelope detector, It is not necessary to
+synthesize and reinsert a carrier. This is not a common method today.
+
+
+
+
+Ver. 2.0                                                                                          3-9
+
+=== page 24 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+3.2.5 NBFM (Narrow Band Frequency Modulation)
+In basic frequency modulation (FM), the frequency of the RF carrier, rather than the amplitude, is
+varied in accordance with the amplitude of the modulating signal. FM demodulation utilizes
+circuitry known as a limiter-discriminator. The limiter function removes amplitude variations in tile
+received signal that have been introduced during propagation or caused by electrical interference.
+Limiting is required because discriminators respond to both amplitude and frequency variations.
+The discriminator converts the frequency variations back into the amplitude variations of the
+information signal. Limiter-discriminator demodulation of FM provides an improvement over AM
+with regard to performance in signal-fading conditions and electrically noisy environments. It
+provides this improvement, however, the cost of increased transmission bandwidth. FM modulation
+and demodulation waveforms are shown in Figure 3-8.
+
+
+
+
+                                             Figure 3-8
+                                                NFM
+
+Conventional FM requires many times the bandwidth of AM for transmission. An AM signal, as
+(reference paragraph 3.2.1) has two distinct sidebands. The bandwidth required for its
+transmission, then, is twice the highest modulating frequency. In the case of a nominal voice
+channel, with a 3-KHz top frequency, the required bandwidth is 6 KHz. FM, on the other hand,
+produces an infinite number of sidebands. The transmitted energy, however, is not uniformly
+distributed among the sidebands, so that not all of them are necessary, or even significant. The
+fact remains, though, that the more sidebands received, the greater the FM improvement.
+
+The transmission bandwidth that is supported by HF radio propagation via the ionosphere is severely
+limited by multipath propagation (reference in AM 5-303, Para. 4.0). NBFM is a compromise
+
+Ver. 2.0                                                                                        3-10
+
+=== page 25 ===
+AM 5-302 Basic RF and Emission Designators
+
+between the wick bandwidth requirement of conventional FM and the limitations of the propagation
+medium. It provides a modest FM improvement using a 15- or 16-KHz bandwidth. (NBFM as defined
+by the Federal Communications Commission (FCC) has a bandwidth that does not exceed that of
+double-sideband (DSB) AM and, consequently, provides no inherent SNR improvement over AM.)
+
+3.2.6 ICW (Interrupted Continuous Wave):
+In the early days of radio, a telegraph key was used to switch the RF carrier on and off in
+accordance with a telegraph code. Since the RF was a continuous wave when it was on, this form of
+transmission was called interrupted continuous wave, or ICW. Also, it was commonly referred to
+simply as continuous wave (CW).
+
+Since the RF could not be heard, early radiotelegraph receivers used a beat frequency oscillator
+(BFO) to produce an audible tone. The BFO produced a frequency that was offset from the radio
+frequency by the frequency of an audio tone; say 1 KHz. Mixing the BFO frequency with the
+incoming RF then produced a 1 KHz, audible difference frequency. A major problem with the simple
+BFO circuitry was that the audible signal would be severely distorted if the received signal were at
+a higher level than the BFO signal.
+
+SSB product detector incorporated in modern receivers eliminates distortion problems encountered
+with the BFO. By providing a telegraph keying option, most tactical equipment has a backup CW
+communications capability. CW is also used in a form of transmission known as burst
+communications, in which telegraph code is recorded in advance and transmitted in short, high-
+speed bursts, the purpose being to evade enemy interception of transmissions. It is apparent that
+CW is highly susceptible to electrical interference and amplitude variations such as those produced
+by signal-fading. In automated CW systems, throughput is highly dependent on level of operator
+training and experience.
+
+A variant of CW, known as modulated continuous wave (MCW), eliminates the need for a receiver
+BFO. In MCIV, the RF carrier is modulated with an audio tone. Thus, on reception and demodulation
+by an envelope detector, the audio tone is recovered. On transmission, the tone is keyed on and off
+by a digital information signal. The recovered audio tone, then, is present, or absent, in
+accordance with keying.
+
+3.2.7 FSK (Frequency Shift Keying):
+Modulation is generally referred to as “keying” in digital data (or teletypewriter code) transmission.
+This is because some property of the carrier is caused to vary, or shift, in response to keying by
+discrete-state digital input signals. In FSK, it is the frequency of the carrier that is shifted;
+assuming binary digital input signal, (marks and spaces of teletypewriter code or Ø’s and 1’s of
+digital data) the output frequency is shifted between two discrete values.
+
+There are two ways to reference magnitude of frequency shift. In one, the shift in f is considered to
+be between a hypothetical carrier or center frequency and shifted frequency on either side. For
+example, ±42.5 Hz, ±85 Hz, and ±425 Hz are references to commonly used frequency shifts.
+Alternatively, shift is considered to be the total frequency span between two shifted frequencies.
+Thus, frequency shifts in the example above become 85 Hz, 170 Hz, and 850 Hz, respectively.
+Figure 3-9 gives both a waveform (time domain) and a spectral (frequency domain) representation
+of FSK.
+
+
+
+
+Ver. 2.0                                                                                         3-11
+
+=== page 26 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+
+
+                                             Figure 3-9
+                                             Basic FSK
+
+In older equipment, a real carrier was shifted in frequency to produce FSK. New equipment,
+employing SSB modulation, uses a compatible system called audio frequency shift keying (AFSK). In
+this system, two audio tones which differ from each other by the required frequency shift are
+applied in accordance with keying pattern to the SSB transmitter audio input.
+
+A common method of demodulating FSK signals uses two bandpass filters. This FSK demodulation
+takes place at audio frequencies, after conventional frequency translation and amplification. The
+center frequency of one filter is tuned to one frequency of FSK pair; the center frequency of the
+other filter, to the other frequency. Each filter is followed by a separate envelope detector. When
+a signal of one frequency of the FSK pair is detected, a positive voltage is sent through a combiner
+to a decision device, such as a polar relay. If the other frequency is detected, a negative voltage is
+sent. The decision device responds to polarity of the input voltage to produce an output voltage
+representing a binary state. If input voltage is positive, device outputs one binary state; if
+negative, the other. This method is called twin-filter method. (Reference Figure 3-10)
+
+
+
+Ver. 2.0                                                                                          3-12
+
+=== page 27 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+
+
+                                           Figure 3-10
+                                          FSK Twin Filter
+
+Another FSK demod method uses a limiter-discriminator in conjunction with level-sensing circuit.
+Nominally the discriminator is fed by an intermediate frequency (IF) or audio frequency (AF) signal.
+A limiter maintains the input amplitude at a constant level. The output voltage of the discriminator
+assumes one of two levels, depending upon the frequency (one of the FSK pair) at its input. When
+the output voltage exceeds a preset threshold level, the circuit output is a voltage representing one
+binary state and when the output is below threshold, the circuit voltage representing the other
+binary state. This limiter-discriminator method of FSK demodulation is illustrated in Figure 3-11. A
+ratio detector, (insensitive to amplitude variations in the received signal), is sometimes used
+instead of the limiter-discriminator combination.
+
+
+
+
+                                           Figure 3-11
+                                         FSK Demodulator
+
+Ver. 2.0                                                                                        3-13
+
+=== page 28 ===
+AM 5-302 Basic RF and Emission Designators
+
+3.2.8 PSK (Phase Shift keying):
+In PSK, the carrier phase is shifted in response to digital keying. Absence of a phase shift represents
+one binary state and presence of a phase shift, usually 180°, the other, as shown in Figure 3-12.
+This is known as diphase PSK to distinguish it from a variant called quadriphase PSK (QPSK). Limiter-
+discriminator demodulation converts phase shifts into voltage levels representing the binary states.
+QPSK uses phase shifts of O°, 90°, 180°, and 270°. Each phase represents a different pair of bits, as
+shown in Figure 3-13. The possible hit pairs, or digits, are (1,1) , (1,0), (0,1), and (0,O). Relative to
+biphase PSK, (QPSK) enables the transmission of a higher bit rate within the same bandwidth or
+transmission of the same bit rate in a reduced bandwidth. The advantage is gained at the expense
+of an increased signal-to-noise ratio requirement for a given data error rate.
+
+
+
+
+                                            Figure 3-12
+                                    Phase-Shift Keying Waveform
+
+Without a local carrier synchronized in phase with the transmitter carrier, the receiver has no
+"sense" of absolute phase. Therefore, most PSK systems in HF applications use differential encoding,
+where encoding and decoding are based on changes in phase. This system is called a differential
+PSK (DPSK) system. In biphase FSK, if the carrier phase remains unchanged in one interval to the
+next, the interval is interpreted as a binary 1. If the carrier phase is different from that of the
+preceding interval, it is interpreted as a binary Ø. To implement this, binary information is
+differentially encoded as shown in Figure 3-14. This figure shows a differential code where
+negative-going transition (binary 1 to binary Ø) input bit stream produces a transition in the output
+bit stream. A positive-going transition (binary Ø to binary 1) input does not produce a transition in
+the output. A binary Ø followed by a binary Ø input produces a transition in the output; a binary 1
+followed by a binary 1 does not.
+
+
+
+
+Ver. 2.0                                                                                            3-14
+
+=== page 29 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+
+
+                                                  Figure 3-13
+                                           Quadriphase PSK scheme
+
+
+           Input Signal                      1     Ø      1        1     Ø   Ø     Ø   1   1
+           Differentially
+                                     1a      1     Ø      Ø        Ø     1   Ø     1   1   1
+           encoded signal
+           Transmitted Phase         Ø       Ø     18Ø    18Ø      18Ø   Ø   18Ø   Ø   Ø   Ø
+           Output Signal                     1     Ø      1        1     Ø   Ø     Ø   1   1
+
+                          a      Reference bit to begin encoding
+                          1, Ø   Binary States
+                          Ø, 18Ø Carrier Phase
+
+                                                  Figure 3-14
+                                          Encoding/Decoding for DPSK
+
+
+
+
+Ver. 2.0                                                                                       3-15
+
+=== page 30 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+3.2.9 Frequency Hopping:
+Frequency hopping is one of several bandwidth-spreading techniques for producing signals known as
+spread spectrum signals. Such signals have high resistance to jamming and a low probability of
+interception. Of the available techniques, frequency hopping is the most commonly used in HF
+radio systems.
+
+In frequency hopping, the spread spectrum signal is formed by shifting the transmitted frequency in
+discrete increments in some predetermined sequence. This predetermined order is normally
+governed by a pseudorandom code sequence. Pseudorandom means only seemingly random. The
+sequence is actually repeatable and is in fact repeated upon reception to despread the signal. In
+spread spectrum usage, the signal corresponding to a pseudorandom code is called a pseudorandom
+signal.
+
+The digital data is embedded in the transmitted spread spectrum signal in one of two ways. The
+most common method is to add the digital data signal to the pseudorandom signal, using modulo 2
+addition. The resulting signal modulates the carrier. In this case, modulation means that the
+transmitted frequency is selected in accordance with the sequence of binary states in the bit
+stream of modulo 2-added signal. The first binary state causes a frequency, f1, to be transmitted; a
+change in state, f2; the next change in state, f3; and so on. This scheme is diagrammed in figure 3-
+15A.
+
+In the demodulator on the receiving end, a pseudorandom signal identical to that used on
+transmitting end keys an identical sequence of frequencies, with one difference. The frequencies
+are offset by a set amount so when each frequency is mixed with its transmitted counterpart, the
+difference frequency from the mixing process is another carrier frequency. This second carrier
+frequency is generally taken as an intermediate frequency (IF). Thus, f1 - (f1+fIF) = fIF, and f2 - (f2-
+fIF) = fIF, arid so on. If the pseudorandom signal, without the addition of the digital data signal, was
+transmitted, the result upon demodulation would be a constant frequency at IF. Addition of the
+digital data signal, however, causes the frequency shifts to occur at times other than those dictated
+by the pseudorandom signal. The shifts occur in accordance with the sequence of binary state
+changes in the modulo 2-added signal. At a given bit interval, the transmitted (and hence,
+received) frequency may not be identical to the demodulator pseudorandom signal. In this case, the
+difference frequency will not be the IF, but some other frequency outside the passband of the
+demodulator. For example, assume that f7 is transmitted at a time when the pseudorandom signal
+to the demodulator is f8. Then, f7 - ( f8 +fIF) ≠ fIF, and the demodulator will produce no output. In
+this way, the IF will be turned on and off in a sequence indicating the binary states of the original
+digital data signal. This is illustrated in Figure 3-15B. The recovery of the carrier signal from the
+spread spectrum signal is called either dcspreading or demapping.
+
+If digital data signal modulates the carrier before spreading by the pseudorandom signal, the
+carrier is first shifted in frequency (or phase) by the data signal. Shift may be biphase or m-ary.
+(M-ary means muItivalued.) The modulated carrier is then shifted in frequency in accordance with
+the binary pattern of the pseudorandom signal. Assuming binary FSK modulation by digital data
+signal for ease of understanding, one binary state is represented by no carrier shift; the other by a
+predetermined shift. Then, modulation by pseudorandom signal results in predetermined frequency
+shift for one binary state and predetermined shift plus the binary FSK shift for the other state. On
+mixing with the pseudorandom-determined frequencies in the demodulator, two IF signals are
+produced, one representing each binary state. This is illustrated in Figure 3-16.
+
+
+
+
+Ver. 2.0                                                                                           3-16
+
+=== page 31 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+
+
+                                      Figure 3-15
+                 Frequency Hopping Using Modulo 2 Addition of Data Signal
+                               and Pseudorandom Signal
+
+
+
+
+Ver. 2.0                                                                    3-17
+
+=== page 32 ===
+AM 5-302 Basic RF and Emission Designators
+
+
+
+
+                                      Figure 3-16
+               Frequency Hopping using Direct Modulation of Carrier by Data
+
+
+
+
+Ver. 2.0                                                                      3-18
+

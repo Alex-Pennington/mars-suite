@@ -1,0 +1,533 @@
+=== page 1 ===
+                                                                AM 5-203
+
+
+
+
+                BASIC ELECTRONICS
+
+               GROUNDING, BONDING
+                              AND
+                        LIGHTNING
+
+
+
+
+                     November 2011
+
+
+
+
+DISTRIBUTION RESTRICTION:   Approved for public release. Distribut ion is unlimited.
+
+
+
+
+             DEPARTMENT OF THE ARMY
+         MILITARY AUXILIARY RADIO SYSTEM
+        FORT HUACHUCA ARIZONA 85613-7070
+
+=== page 2 ===
+AM 5 – 203 Basic Electronics – Grounding, Bonding and Lightning
+
+
+
+
+                            This Page Intentionally Left Blank
+
+
+
+
+ii                                                                Ver. 1.0
+
+=== page 3 ===
+AM 5 – 203 Basic Electronics – Grounding, Bonding and Lightning
+
+
+                                               CHANGE PAGE
+                                                 INSERT LATEST CHANGED PAGES. DISTROY SUPERSEDED PAGES
+ LIST OF EFFECTIVE PAGES                         NOTE         The portion of this text effected by the changes is indicated by a
+                                                              vertical line in the outer margins of the page. Changes to illustrations
+                                                              are indicated by shaded or screened areas or by miniature pointing
+                                                              hands.
+
+
+
+       Changes of issue for original and changed pages are:
+       ORIGIONAL………..0………………….
+
+
+
+
+ Page                                 Change      Page                            Chang    Page                                Change
+  NO.                                  No.        NO.                             e No.    No.                                  No.
+ Title – ……………………………………….0
+ 301-1 – 301- …………………………….0
+
+
+
+
+                                         *Zero in this column indicates an original page
+ A                Change 0                                                                                                    US Army
+
+       2.        RETAIN THIS NOTICE AND INSERT BEFORE TABLE OF CONTENTS.
+       3.        Holders of AM 5-301 will verify that page changes and additions indicated above have been entered. This
+       notice page will be retained as a check sheet. This issuance, together with appended pages, is a separate
+       publication. Each notice is to be retained by the stocking points until the standard is completely revised of canceled.
+
+
+
+
+Ver. 1.0                                                                                                                                 iii
+
+=== page 4 ===
+AM 5 – 203 Basic Electronics – Grounding, Bonding and Lightning
+
+
+
+
+                            This Page Intentionally Left Blank
+
+
+
+
+iv                                                                Ver. 1.0
+
+=== page 5 ===
+AM 5 – 203 Basic Electronics – Grounding, Bonding and Lightning
+
+
+
+
+                                          CONTENTS
+1     GROUNDING, BONDING AND LIGHTNING:.......................................................1-1
+    1.1 GENERAL: ................................................................................................. 1-1
+    1.2 GROUNDING:.............................................................................................. 1-1
+    1.3 BONDING: ................................................................................................. 1-1
+      1.4 Role of Bonding: ..................................................................................... 1-1
+      1.5 Bonding Objectives: ................................................................................ 1-2
+      1.6 Effects of Poor Bonds ............................................................................... 1-2
+      1.7 Importance of Bonding ............................................................................. 1-2
+2     LIGHTNING .........................................................................................2-1
+    2.1    INTRODUCTION: ........................................................................................... 2-1
+    2.2    PHENOMENOLOGY OF LIGHTNING:.......................................................................... 2-1
+    2.3    NONCONVENTIONAL SYSTEMS .............................................................................. 2-2
+3     LIGHTNING RODS: .................................................................................3-1
+    3.1    DOWN-CONDUCTORS: ..................................................................................... 3-1
+4     TRANSIENTS AND SURGES:........................................................................4-1
+5     UFER GROUND INSTALLATION ....................................................................5-1
+    5.1    TYPICAL INSTALLATION .................................................................................... 5-1
+    5.2    APPROVED METHODS OF SUPPORT AND INSTALLATION ............................................ 5-1
+    5.3    UFER AND TOWER GROUNDING ............................................................................ 5-2
+
+
+
+
+Ver. 1.0                                                                                                              v
+
+=== page 6 ===
+AM 5 – 203 Basic Electronics – Grounding, Bonding and Lightning
+
+
+
+
+IMPROVEMENTS
+(Suggested corrections, or changes to this document, should be submitted through your State
+Director to the Regional Director. Any Changes will be made by the National documentation team.
+
+DISTRIBUTION
+Distribution is unlimited.
+
+VERSIONS
+The Versions are designated in the footer of each page if no version number is designated the
+version is considered to be 1.0 or the original issue. Documents may have pages with different
+versions designated; if so verify the versions on the “Change Page” at the beginning of each
+document.
+
+REFERENCES
+The following references apply to this manual:
+
+ALLIED COMMUNICATIONS PUBLICATIONS (ACP):
+               ACP - 167 - Glossary of Communications Electronics Terms
+
+US ARMY FM/TM MANUALS
+               1. TM 5-811-3 - Electrical Design, Lightning and Static Electricity Protection
+               2. TM 5-682 - Facilities Engineering Electrical Facilities Safety
+               3. TM 5-690 - Grounding and Bonding in Command, Control, Communications,
+                  Computer, Intelligence, Surveillance, and Reconnaissance (C4ISR) Facilities
+               4. TM 11-661 Electrical Fundamentals, Direct Current
+               5. TM-664 – Basic Theory and Use of Electronic Test Equipment
+
+US ARMY HANDBOOKS
+               1. MIL-HDBK 1857 - Grounding, Bonding and Shielding Design Practices
+
+COMMERCIAL REFERENCES
+               2. Basic Electronics, Components, Devices and Circuits; ISBN 0-02-81860-X, By
+                  William P Hand and Gerald Williams Glencoe/McGraw Hill Publishing Co.
+               3. Standard Handbook for Electrical Engineers - McGraw Hill Publishing Co.
+
+CONTRIBUTORS
+This document has been produced by the Army MARS Technical Writing Team under the authority of
+Army MARS HQ, Ft Huachuca, AZ. The following individuals are subject matter experts who made
+significant contributions to this document.
+
+•    William P Hand
+
+
+
+vi                                                                                          Ver. 1.0
+
+=== page 7 ===
+AM 5 – 203 Basic Electronics – Grounding, Bonding and Lightning
+
+
+
+1          GROUNDING, BONDING AND LIGHTNING:
+1.1 GENERAL:
+Grounds can solve problems, however if the grounds are not correctly done, they can cause serious
+problems. Unsafe lightning protection, added noise, ground loops etc.
+1.2 GROUNDING:
+A grounding system must address low earth impedance as well as low resistance. A spectral study of
+lightning's typical impulse reveals both a high and low frequency content. The high frequency is
+associated with an extremely fast rising "front" on the order of 10 microseconds to peak current.
+The lower frequency component resides in the long, high energy "tail" or follow-on current in the
+impulse. The grounding system appears to the lightning impulse as a transmission line where wave
+propagation theory applies. (Reference TM 5-811-3)
+
+A single point grounding system is achieved when all equipment within the structure(s) are
+connected to a master bus bar which in turn is bonded to the external grounding system at one
+point only. Earth loops and differential rise times must be avoided. The grounding system should be
+designed to reduce ac impedance and dc resistance. The shape and dimension of the earth
+termination system is more important a specific value of the earth electrode. The use of
+counterpoise or "crow's foot" radial techniques can lower impedance as they allow lightning energy
+to diverge as each buried conductor shares voltage gradients. Ground rings around structures are
+useful. They should be connected to the facility ground. Exothermic (welded) connectors are
+recommended in all circumstances.
+
+Cathodic reactance should be considered during the site analysis phase. Man-made earth additives
+and backfills are useful in difficult soils circumstances: they should be considered on a case-by-case
+basis where lowering grounding impedances are difficult and/or expensive by traditional means.
+Regular physical inspections and testing should be a part of an established preventive maintenance
+program.
+1.3 BONDING:
+1.4   ROLE OF BONDING:
+Bonding refers to the process by which a low impedance path for the flow of an electric current is
+established between two metallic objects. In any realistic electronic system, whether it is only one
+piece of equipment or an entire facility, numerous interconnections between metallic objects must
+be made in order to minimize electric shock hazards, provide lightning protection; establish
+references for electronic signals, etc. Ideally, each of these interconnections should be made so
+that the mechanical and electrical properties of the path are determined by the connected
+members and not by the interconnection junction.
+
+Further, the joint must maintain its properties over an extended period of time in order to prevent
+progressive degradation of the degree of performance initially established by the interconnection.
+
+Bonding is concerned with those techniques and procedures necessary to achieve a mechanically
+strong, low impedance interconnection between metal objects and to prevent the path thus
+established from subsequent deterioration through corrosion or mechanical looseness.
+
+
+
+
+Ver. 1.0                                                                                           1-1
+
+=== page 8 ===
+AM 5 – 203 Basic Electronics – Grounding, Bonding and Lightning
+
+
+1.5   BONDING OBJECTIVES:
+In terms of the results to be achieved, bonding is necessary for the:
+       1. Protection of equipment and personnel from the hazards of lightning discharges
+       2. Establishment of fault current return paths
+       3. Establishment of homogeneous and stable paths for signal currents
+       4. Minimization of RF potentials on enclosures and housings
+       5. Protection of personnel from shock hazards arising from accidental power ground
+       6. Prevention of static charge accumulation.
+
+1.6   EFFECTS OF POOR BONDS
+With proper design and implementation, bonds minimize differences in potential between points
+within the fault protection, signal reference, shielding, and lightning protection networks of an
+electronic system. Poor bonds, however, lead to a variety of hazardous and interference producing
+situations.
+
+For example, loose connections in ac power lines can produce unacceptable voltage drops at the
+load, and the heat generated by the load current through the increased resistance of the poor joint
+can be sufficient to damage the insulation of the wires which may produce a power line fault or
+develop a fire hazard or both. Loose or high impedance joints in signal lines are particularly
+annoying because of intermittent signal behavior such as decreases in signal amplitude, increases in
+noise level, or both. Poor joints in lightning protection networks can be particularly dangerous. The
+high current of a lightning discharge may generate several thousand volts across a poor joint.
+
+Degradation in system performance from high noise levels is frequently traceable to poorly bonded
+joints in circuit returns and signal referencing networks. As noted previously, the reference network
+provides low impedance paths for potentially incompatible signals. Poor connections between
+elements of the reference network increase the resistance of the current paths. The voltages
+developed by the currents flowing through these resistances prevent circuit and equipment signal
+references from being at the same reference potential.
+
+Poor bonds in the presence of high-level RF fields, such as those in the immediate vicinity of high
+powered transmitters, can produce a particularly troublesome type of interference. Poorly bonded
+joints have been shown to generate cross modulation and other mix products when irradiated by
+two or more high level signals. Some metal oxides are semiconductors and behave as nonlinear
+devices to provide the mixing action between the incident signals. Interference thus generated can
+couple into nearby susceptible equipment.
+1.7   IMPORTANCE OF BONDING
+Bonding is also important to the performance of other interference control measures. For example,
+adequate bonding of connector shells to equipment enclosures is essential to the maintenance of
+the integrity of cable shields and to the retention of the low loss transmission properties of the
+cables. The careful bonding of seams and joints in EM shields is essential to the achievement of a
+high degree of shielding effectiveness. Interference reduction components and devices also must be
+well bonded for optimum performance.
+
+
+
+
+1-2                                                                                          Ver. 1.0
+
+=== page 9 ===
+AM 5 – 203 Basic Electronics – Grounding, Bonding and Lightning
+
+
+
+2      LIGHTNING
+2.1 INTRODUCTION:
+Lightning is a capricious, random and unpredictable event. Its' physical characteristics include
+current levels sometimes in excess of 400 KA, temperatures to 50,000 F., and speeds approaching
+one third the speed of light. Globally, some 2000 on-going thunderstorms cause about 100 lightning
+strikes to earth each second. USA insurance company information shows one homeowner's damage
+claim for every 57 lightning strikes. Data about commercial, government, and industrial lightning-
+caused losses is not available. Annually in the USA lightning causes more than 26,000 fires with
+damage to property (NFPA estimates) in excess of $5-6 billion. (Reference TM 5-811-3)
+2.2 PHENOMENOLOGY OF LIGHTNING:
+The phenomenology of lightning strikes to earth, as presently understood, follows an approximate
+behavior:
+           1.     The downward Leaders from a thundercloud pulse towards earth seeking out
+                  active electrical ground targets.
+
+           2.     Ground-based objects (fences, trees, blades of grass, corners of buildings,
+                  people, lightning rods, etc., etc.) emit varying degrees of electric activity during
+                  this event. Upward Streamers are launched from some of these objects. A few
+                  tens of meters off the ground, a "collection zone" is established according to the
+                  intensified local electrical field.
+
+           3.     Some Leader(s) likely will connect with some Streamer(s). Then, the "switch" is
+                  closed and the current flows. We see lightning.
+
+                   Toggl
+                   eButt
+           4.             Lightning effects can be direct and/or indirect. Direct effects are from
+                  resistive (ohmic) heating, arcing and burning. Indirect effects are more probable.
+                  They include capacitive, inductive and magnetic behavior. Lightning "prevention"
+                  or "protection" (in an absolute sense) is impossible. A diminution of its
+                  consequences, together with incremental safety improvements, can be obtained
+                  by the use of a holistic or systematic hazard mitigation approach, described
+                  below in generic terms.
+
+Thunderstorms supply electrons back to earth by an opposite electron potential gradient of perhaps
+10 kilovolts per meter within a thundercloud. This feedback forms a potential difference of from 10
+to 100 megavolts in a single discharge between the center of a cloud and earth. These lightning
+discharges carry currents varying from 10 to 345 kiloamperes to earth at an average rate of 100
+times per second with duration of less than ½ second per flash. Each flash consists of up to 40
+separate strokes, Each stroke of lightning lasting for this brief instant releases about 250 kilowatt
+hours of energy-enough to operate a 100-watt light bulb continuously for more than three months
+at the rated voltage of the lamp. Stroke appears to move in opposite directions, but lightning is not
+an alternating current, since the transferred electrical recharge current moves back to earth.
+
+
+
+
+Ver. 1.0                                                                                           2-1
+
+=== page 10 ===
+AM 5 – 203 Basic Electronics – Grounding, Bonding and Lightning
+
+
+
+2.3 NONCONVENTIONAL SYSTEMS
+          Nonconventional and unacceptable systems include the so-called dissipation array, and
+          those using radioactive lightning rods, radioactive lightning rods have been proven less
+          effective than passive air terminals in storm situations. These systems have not been
+          recognized by NFPA or UL. Use of these systems will not be permitted unless specifically
+          approved by the appropriate using agency. Dissipation arrays consist of two types:
+
+
+
+
+2-2                                                                                        Ver. 1.0
+
+=== page 11 ===
+AM 5 – 203 Basic Electronics – Grounding, Bonding and Lightning
+
+
+
+3      LIGHTNING RODS:
+In Franklin's day, lightning rods conducted current away from buildings to earth. Lightning rods, now
+known as air terminals, are believed to send Streamers upward at varying distances and times
+according to shape, height and other factors. Different designs of air terminals may be employed
+according to different protection requirements. For example, the utility industry prefers overhead
+shielding wires for electrical substations. In some cases, no use whatsoever of air terminals is
+appropriate (example: munitions bunkers). Air terminals do not provide for safety to modern
+electronics within structures. (Reference TM 5-811-3)
+Air terminal design may alter Streamer behavior. In equivalent e-fields, a blunt pointed rod is seen
+to behave differently than a sharp pointed rod. Faraday Cage and overhead shield designs produce
+yet other effects. Air terminal design and performance is a controversial and unresolved issue.
+Commercial claims of the elimination of lightning deserve a skeptical reception. Further research
+and testing is on-going in order to understand more fully the behavior of various air terminals.
+3.1 DOWN-CONDUCTORS:
+Down-conductors should be installed in a safe manner through a known route, outside of the
+structure. They should not be painted, since this will increase impedance. Gradual bends (min.
+eight inch radius) should be adopted to avoid flashover problems. Building steel may be used in
+place of down-conductors where practical as a beneficial part of the earth electrode subsystem.
+(Reference TM 5-811-3)
+
+
+
+
+Ver. 1.0                                                                                          3-1
+
+=== page 12 ===
+AM 5 – 203 Basic Electronics – Grounding, Bonding and Lightning
+
+
+
+
+                                         NOTES
+
+
+
+
+Ver. 1.0                                                          3-2
+
+=== page 13 ===
+AM 5 – 203 Basic Electronics – Grounding, Bonding and Lightning
+
+
+
+4      TRANSIENTS AND SURGES:
+Ordinary fuses and circuit breakers are not capable of dealing with lightning-induced transients.
+Lightning protection equipment may shunt current, block energy from traveling down the wire,
+filter certain frequencies, clamp voltage levels, or perform a combination of these tasks. Voltage
+clamping devices capable of handling extremely high amperages of the surge, as well as reducing
+the extremely fast rising edge (dv/dt and di/dt) (the durative of voltage with respect to time and
+the durative of current with respect to time) of the transient are recommended. Adopting a fortress
+defense against surges is prudent: protect the main panel (AC power) entry first; then also protect
+all relevant secondary distribution panels. Individually protect all valuable plug-in devices such as
+process control instrumentation, computers, printers, fire alarms, data recording & SCADA
+equipment, etc.
+
+Further, protect incoming and outgoing data and signal lines. Protect electric devices which serve
+the primary asset such as well heads, remote security alarms, CCTV cameras, high mast lighting,
+etc. HVAC vents which penetrates one structure from another should not be ignored as possible
+troublesome electrical pathways. (Reference TM 5-811-3)
+
+
+
+
+4-1                                                                                          Ver. 1.0
+
+=== page 14 ===
+AM 5 – 203 Basic Electronics – Grounding, Bonding and Lightning
+
+
+
+
+                                         NOTES
+
+
+
+
+4-2                                                               Ver. 1.0
+
+=== page 15 ===
+AM 5 – 203 Basic Electronics – Grounding, Bonding and Lightning
+
+
+
+5        UFER GROUND INSTALLATION
+
+
+
+5.1 TYPICAL INSTALLATION
+When using #4 (½ inch) Re-bar, the following minimums shall be followed:
+
+      1. 17 feet of Re-bar horizontally in bottom of footing.
+
+      2. Installed at center of footing and 3” from bottom.
+
+      1. Minimum of 4 substantial supports – equally spaced with Re-bar not to extend at either end
+         more than 12”.
+      2.
+
+
+
+
+5.2 APPROVED METHODS OF SUPPORT AND INSTALLATION
+      1. UFER ground electrode shall be properly supported to insure proper placement while
+         concrete is being poured.
+
+      2. Re-bar Stakes may be used for support of UFER only when steel is sleeved /enclosed with a
+         piece of PVC conduit.
+
+      3. Re-bar shall be clean and free of foreign material to enable maximum conductivity. (System
+         good for Max. 200 amp service.
+
+      4. A maximum of 8” of Re-bar to extend above plate.
+
+      5. When using #4 AWG bare copper conductor, the conductor shall be supported every 30” or
+         less and be properly tensioned to prevent sag when pouring concrete. A minimum of 3” of
+         concrete encasement twenty (20)
+
+
+
+5-1                                                                                           Ver. 1.0
+
+=== page 16 ===
+AM 5 – 203 Basic Electronics – Grounding, Bonding and Lightning
+
+
+5.3 UFER AND TOWER GROUNDING
+Concrete is a fair conductor and can be used safely and effectively to augment your tower
+grounding system. The characteristic which makes this practical is the concrete’ s ability to quickly
+absorb moisture and release it slowly over a long period of time. The pH of the released moisture in
+turn enhances the conductivity of the surrounding soil.
+
+It is a common misconception to think that a lightning strike will blow up a concrete pad. However,
+consider first, a myth-perpetuating case of an improperly designed system where the tower leg "J"-
+bolts are imbedded directly into the concrete pad. In this case, due to the poor nature of the tower
+ground system, each of these J-bolts will actually share a significant amount of strike current which
+in turn will flow through the concrete. Since the surface area interface between the J-bolts and the
+concrete is small, the surge current density is very large.
+
+The corresponding heat generated by the energy transfer can turn the concrete moisture into steam
+and possibly crack the pad. We have only seen this happen once on a mountain top in the Nevada
+desert. However, a few poorly implemented occurrences can give a valuable technique a bad
+reputation.
+
+If during construction, all of the rebar in the concrete pad becomes an integral part of your ground
+system, the overall surge current density will be several orders of magnitude lower than the myth-
+perpetuating case above. With the surge current distributed over all of the rebar there will be little
+to no opportunity to develop the temperatures necessary to vaporize the imbedded moisture. The
+pad will not crack. To successfully implement a Ufer ground system it is necessary to bond each of
+the independent pieces of rebar together. This is best accomplished using an exothermic process.
+Failure to bond all elements of rebar could allow for a spark gap between the unconnected
+elements and thus an opportunity for localized heating of the imbedded moisture. The electrically
+unified rebar is connected to the tower leg with a pigtail as shown in the sketches.
+
+The subsurface radial lines, used with ground rods to further dissipate the strike energy, are also
+bonded to the rebar. The Ufer ground, enhanced by the local earth resistance, will be lower due to
+the leaching of the concrete pH into the earth which in turn lowers its impedance. The better the
+ground system, the more current flows through the tower leg into the Ufer ground. Also, since the
+strike charge is all of the same polarity, it naturally wants to spread out. With the large surface
+area of the rebar closer to the earth surface than the tower J-bolts, the current passes easily
+through the concrete to get to earth where it continues to spread out even further.
+
+As well as the Ufer ground works, it should not be used alone. We always recommend that radials or
+radials with ground rods be used as the main ground system and that the Ufer ground be used to
+further reduce the ground resistance of your system. Many tests have been done, dating back to
+1968, which prove that the Ufer is a safe and very effective way of augmenting a ground system.
+
+
+
+
+5-2                                                                                           Ver. 1.0
+

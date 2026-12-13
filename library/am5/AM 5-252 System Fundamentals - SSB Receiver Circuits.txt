@@ -1,0 +1,903 @@
+=== page 1 ===
+                                                                AM 5-252
+
+
+
+
+          SYSTEM FUNDIMENTALS
+          SSB RECEIVER CIRCUITS
+
+
+
+
+                        March 2013
+
+
+
+DISTRIBUTION RESTRICTION:   Approved for public release. Distribution is unlimited \
+
+
+
+
+             DEPARTMENT OF THE ARMY
+         MILITARY AUXILIARY RADIO SYSTEM
+        FORT HUACHUCA ARIZONA 85613-7070
+
+=== page 2 ===
+
+=== page 3 ===
+                         AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+                                                  CHANGE PAGE
+                                                    INSERT LATEST CHANGED PAGES. DISTROY SUPERSEDED PAGES
+LIST OF EFFECTIVE PAGES                             NOTE         The portion of this text affected by the changes is indicated by a
+                                                                 vertical line in the outer margins of the page. Changes to illustrations
+                                                                 are indicated by shaded or screened areas or by miniature pointing
+                                                                 hands.
+
+
+
+          Changes of issue for original and changed pages are:
+          ORIGIONAL………..0………………….
+
+
+
+
+ Page                               Change       Page                             Change      Page                                Change
+ NO.                                 No.         NO.                               No.        No.                                  No.
+Title – ………………………………….0
+
+1-1 –-3-1 ………………………………0
+
+
+
+
+                                         *Zero in this column indicates an original page
+A                    Change 0                                                                                                    US Army
+
+        2.         RETAIN THIS NOTICE AND INSERT BEFORE TABLE OF CONTENTS.
+        3.         Holders of this document will verify that page changes and additions indicated above have been entered. This notice
+        page will be retained as a check sheet. This issuance, together with appended pages, is a separate publication. Each notice is to
+        be retained by the stocking points until the standard is completely revised of canceled
+
+
+
+
+Ver 2.0                                                                                                                                     i
+
+=== page 4 ===
+
+=== page 5 ===
+                       AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+
+
+                                                CONTENTS
+1    INTRODUCTION ....................................................................................... 1-1
+    1.1   Need for Single Sideband: ...................................................................................... 1-1
+    1.2   What SSB Means: ................................................................................................... 1-1
+    1.3   Historical Development of Single Sideband Systems: ............................................. 1-2
+2    BASIC FUNCTIONAL UNITS OF A SSB RECEIVER:.............................. 2-1
+    2.1   General: .................................................................................................................. 2-1
+3    SSB RECEIVER CIRCUITS:..................................................................... 3-1
+    3.1   R-F Section: ............................................................................................................ 3-1
+     3.1.1      Noise Sources: ............................................................................................................3-1
+     3.1.2      RF Selectivity ...............................................................................................................3-2
+     3.1.3      Mixers: .........................................................................................................................3-2
+    3.2   IF Section: ............................................................................................................... 3-5
+     3.2.1      Selectivity: ...................................................................................................................3-5
+     3.2.2      IF Amplification: ...........................................................................................................3-6
+     3.2.3      Automatic Gain Control (AGC): ....................................................................................3-6
+    3.3   Audio Section: ......................................................................................................... 3-7
+    3.4   Diode Product Detector: .......................................................................................... 3-7
+    3.5   Product Demodulator: ............................................................................................. 3-8
+4    SSB FILTERS ........................................................................................... 4-1
+    4.1   Collins Mechanical SSB Filter: ................................................................................ 4-1
+    4.2   Crystal SSB Filter: ................................................................................................... 4-4
+
+
+
+
+Ver 2.0                                                                                                                                            i
+
+=== page 6 ===
+                   AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+IMPROVEMENTS
+(Suggested corrections, or changes to this document, should be submitted through your State
+Director to the Regional Director. Any Changes will be made by the National documentation team.
+
+DISTRIBUTION
+Distribution is unlimited.
+
+VERSIONS
+The Versions are designated in the footer of each page if no version number is designated the
+version is considered to be 1.0 or the original issue. Documents may have pages with different
+versions designated; if so verify the versions on the “Change Page” at the beginning of each
+document.
+
+REFERENCES:
+ALLIED COMMUNICATIONS PUBLICATIONS (ACP):
+        ACP - 121 - Communications Instruction, General
+
+US Army Documents
+US Army Regulations
+         1. AR 25-6 - Military Auxiliary Radio System (MARS) and Amateur Radio Program
+
+US Army FM/TM Manuals and Handbooks
+         1. TM 5-811-3 - Electrical Design, Lightning and Static Electricity Protection
+         2. TM 5-682 - Facilities Engineering Electrical Facilities Safety
+
+US Army MARS Documents
+        1. AM 5-201   Basic Electronics, DC Circuit Analysis
+        2. AM 5-202   Basic Electronics, AC Circuit Analysis
+        3. AM 5-203   Basic Electronics, Grounding and Bonding
+        4. AM 5-206   Basic Electronics, Power Supplies and Regulators
+        5. AM 5-213   Basic Electronics, Advanced AC Circuit Analysis
+        6. AM 5-250   System Fundamentals – SSB Fundamentals
+        7. AM 5-251   System Fundamentals – SSB Transmitter Circuits
+        8. AM 5-265   System Fundamentals – Test Equipment
+        9. AM 5-266   System Fundamentals – Circuit testing Methods
+       10. AM 5-299   Charts Equations and Data Tables
+
+Commercial References
+           1. Basic Electronics, Components, Devices and Circuits; ISBN 0-02-81860-X, By William P
+              Hand and Gerald Williams Glencoe/McGraw Hill Publishing Co.
+
+Contributors
+This document has been produced by the Army MARS Technical Writing Team under the authority of
+Army MARS HQ, Ft Huachuca, AZ. The following individuals are subject matter experts who made
+significant contributions to this document.
+
+          William P Hand
+
+
+
+
+Ver. 2.0                                                                                          ii
+
+=== page 7 ===
+                  AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+Acronyms and Abbreviations:
+
+           Abbreviations                Definition
+
+           AFC                          Automatic Frequency Control
+           AGC                          Automatic Gain Control
+           AM                           Amplitude Modulated
+           AR                           Army Regulation
+           AVG                          Automatic Volume Control
+           BT                           Break
+           C                            Celsius
+           CCTV                         Closed Circuit Television
+           CK                           Check the count of words
+           CW                           Continuous Wave (Morse Code)
+           DSB                          Double Sideband
+           ECOM                         Emergency Communications
+           F                            Fahrenheit
+           FM                           1. Frequency modulated
+                                        2. From
+                                        3. Field Manual
+           GHz                          Gigahertz 1,000,000 Hertz
+           HM                           Hazardous Materials ()
+           HVAC                         High Voltage AC
+           Hz                           Hertz, one cycle per second
+           IF                           Intermediate Frequency
+           KHz                          Kilohertz, 1,000 Hertz
+           L                            Length
+           LAN                          Local Area Network
+           MF                           Field Manual
+           MHz                          Megahertz, 1,000,000 Hertz
+           MIL                          Military
+           mV rms                       Millivolts RMS
+           SSB                          Single Side Band
+
+
+
+
+Ver. 1.0                                                                       1-1
+
+=== page 8 ===
+
+=== page 9 ===
+                  AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+
+1      INTRODUCTION
+1.1       NEED FOR SINGLE SIDEBAND:
+The need for single-sideband (SSB) communication systems has arisen because present day radio
+communications require faster, more reliable, spectrum conservative systems. The quantity of
+commercial and military traffic is presently so great in the high-frequency (HF) (2 to 30 mc)
+spectrum that it has become necessary to restrict the use of this spectrum to those services which
+cannot be accommodated by other means. Satellite links, Land lines, microwave links, and UHF
+scatter propagation are employed to relieve the load from the HF spectrum. In many instances, like
+Satellite links these provide a better and more reliable service. However some of these other
+methods of communications can, and almost certainly will, be compromised or destroyed if war
+occurs
+
+There are, however, many communication services which need the propagation characteristics
+obtainable only in the high-frequency range. Among these are air-to-ground communications, and
+the many military and naval systems which require independence, mobility, and a flexibility that is
+difficult to destroy or totally block. Since high-frequency spectrum space is limited, it is essential
+that the best possible use be made of the space available. This means communication systems must
+use a minimum bandwidth with guard bands between channels to allow for frequency drift and poor
+selectivity be minimized. Also spurious radiation must be kept to a very low value to avoid
+interferences between services. In addition to this, a more reliable signal is desirable if not
+essential. SSB communication systems provide most of these assets.
+1.2       WHAT SSB MEANS:
+An SSB signal is an audio signal converted to a radio frequency (RF), with or without inversion. For
+instance, an intelligible voice signal contains audio frequencies over the range of 300 to 3000 Hz. If
+this audio signal is converted to a RF by mixing it with a 12 MHz RF, the resultant sum frequencies
+cover the range of 12,000,300 to 12,003,000 Hz. Such a signal is an SSB signal without inversion and
+is referred to as an upper sideband (USB), 'because it occupies the spectrum space above the RF
+conversion frequency. Note that the 12 MHz carrier is not included in the range of the SSB signal.
+The above example does not indicate the presence of a difference frequency. However, when a
+voice signal is mixed with the RF frequency, a difference frequency does develop which covers the
+range from 11,999,700 to 11,997,000 Hz. This signal is also an SSB signal but is an SSB signal with
+inversion. This SSB signal is referred to as a lower sideband (LSB) signal because it occupies the
+'spectrum space below the RF conversion frequency. Figure 1-1 illustrates the position of the SSB
+signal in the RF spectrum.
+
+It is apparent that only one sideband signal need be transmitted to convey intelligence. To receive
+SSB, it is necessary to convert the SSB signal back to the original audio signal. This requires
+identical transmitter and receiver conversion frequencies.
+
+Several methods of sideband communication are in use or under development. The SSB method
+more accurately termed "single-sideband, suppressed carrier." In this method, only one sideband is
+transmitted and the carrier is suppressed to nonexistence. To demodulate the SSB signal requires
+conversion of the signal with a locally generated signal close to the proper frequency but
+Introduction with no phase relationship required. In the "singlesideband, pilot carrier" system only
+one sideband is transmitted, but a low-level carrier of sufficient amplitude for reception is also
+transmitted. To demodulate this signal, the pilot carrier is separated from the sideband in "the
+receiver, then amplified and used as the conversion frequency to demodulate the sideband signal.
+
+Ver 2.0                                                                                            1-1
+
+=== page 10 ===
+                  AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+
+
+                                           Figure 1-1
+                             Location of SSB Signal in R-F Spectrum
+
+
+1.3    HISTORICAL DEVELOPMENT OF SINGLE SIDEBAND SYSTEMS:
+The acoustical phenomenon of combining two waves to produce sum and difference waves carried
+over into electric-wave modulation. The presence of the upper and lower sidebands in addition to
+the carrier frequency were tacitly assumed to exist but were not concretely visualized in the
+earliest modulated transmissions. Recognition that one sideband contained all the signal elements
+necessary to reproduce the original signal came 1:1 1915. It was then, that at the Navy Radio
+Station at Arlington, Va., that an antenna was tuned to pass one sideband well, even though the
+other was attenuated.
+
+From 1915 until 1923, the physical reality of sidebands was vigorously argued with the opponents
+contending that sidebands were mathematical fiction. However, the first trans- Atlantic
+radiotelephone demonstration in1923 provided a concrete answer. This system employed an SSB
+signal with a pilot carrier. Single Sideband was used in this system because of the limited power
+capacity of the equipment and the narrow resonance bands of efficient antennas at the low
+frequency (57 KHz) used. By 1927 trans-Atlantic SSB radio telephony was open for public service.
+
+The first overseas system was followed by shortwave systems, 3 to 30 MHz, which transmitted
+double sideband and carrier because SSB development was not far enough long. However, SSB
+techniques were employed in various telephony applications and multiplexing systems. It has not
+been until the 1950’s that equipment developments permitted SSB communication to be fully
+exploited.
+
+
+
+
+Ver. 2.0                                                                                          1-2
+
+=== page 11 ===
+                  AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+
+2      BASIC FUNCTIONAL UNITS OF A SSB RECEIVER:
+2.1    GENERAL:
+An SSB receiver is, in a limited sense, the reverse of the process carried out in a SSB exciter. The
+received SSB RF signal is amplified, translated to a low IF frequency, and converted into a useful
+audio-frequency signal. The reception of a HF SSB signal is similar to receiving an HF AM signal.
+Receivers are generally superheterodyne design to provide high sensitivity and selectivity. The
+absence of a carrier in the received SSB signal accounts for the principal difference between SSB
+and AM Receivers. In order to recover intelligence from a SSB signal, it is necessary first to restore
+the carrier. This local carrier must have the same relationship with the sideband components as the
+initial carrier used in the exciter modulator. To achieve this, it is a stringent requirement of SSB
+receivers that the oscillator which produces the reinserted carrier have extremely good frequency
+accuracy and stability. The total frequency error of the system must be less than 100 Hz, or the
+intelligibility of the received signal will be degraded.
+
+Double conversion superheterodyne circuits are common in present day receivers. The principal
+advantages of such circuits are additional image rejection obtained and decided improvement in
+frequency stability. This can be achieved by using a Temperature compensated crystal oscillator
+(TCXO) in the HF conversion and injecting the tunable oscillator at a lower frequency conversion
+where its error has less effect.
+
+In a conventional receiver, the audio intelligence is recovered from the RF signal by means of an
+envelope detector. This detector may be a simple diode rectifier. This same diode detector,
+provided with a local carrier, can also be used to recover the audio signal from a SSB suppressed
+carrier signal; however, the amplitude of the local carrier must be quite high in order that the
+intermodulation distortion is kept low. Better performance, particularly with respect to distortion,
+may be obtained by using product demodulators to recover the audio signal.
+
+The characteristics of the automatic gain control (AGC) system of a SSB receiver must be somewhat
+different from those of a receiver designed for conventional AM signals. The conventional Automatic
+Volume Control (AVG) system provides the AGC by rectifying the carrier signal, since this carrier is
+relatively constant and does not vary in amplitude rapidly. This AVG system can have a relatively
+long time constant. In a receiver for SSB suppressed carrier signals, the AGC rectifier must be a
+quick acting design because signal amplitude changes rapidly and frequently disappears altogether.
+
+SSB receivers have three main sections:
+
+    1. RF section
+    2. IF section
+    3. audio-section
+
+These sections of a typical SSB receiver are shown in block diagram, Figure 2-1. The RF section
+selects the desired signal from the antenna and translate this signal to a lower RF frequency
+(intermediate frequency or IF) with a minimum of distortion and generation of spurious signals. The
+receiver IF section provides additional selectivity and amplification. The audio section recovers the
+audio-frequency intelligence and provides the necessary audio frequency amplification.
+
+
+
+
+Ver. 1.0                                                                                           2-1
+
+=== page 12 ===
+
+=== page 13 ===
+          AM 5-250 System Fundamentals – SSB Fundamentals
+                                               Typical SSB Receiver Functional Diagram
+                                                             Figure 2-1
+Ver 2.0                                                                                  2-2
+
+=== page 14 ===
+
+=== page 15 ===
+                       AM 5-252 System Fundamentals – SSB Receiver Circuits
+
+
+
+3        SSB RECEIVER CIRCUITS:
+3.1      R-F SECTION:
+The RF amplifier section amplifies RF and one or more mixers translating the signal to an
+intermediate frequency. The use of an RF amplifier as a first stage of a receiver provides increased
+sensitivity and reduction in spurious responses. Increased sensitivity results from lower inherent
+noise of amplifiers compared with mixers. Spurious signals are reduced because; increased RF
+filtering can be used without degrading the signal-to-noise ratio. The amplification provided by the
+RF amplifier offsets the losses inherent in the passive filter circuits.
+
+The sensitivity of a receiver is usually defined as the minimum signal with which a 10 db signal-plus
+noise-to-noise ratio may be obtained. This definition has a practical, basis because it recognizes the
+that the noise level is the limiting factor in readability, and a signal 10 db stronger than the noise
+level is acceptable for voice communication. Maximum receiver sensitivity is not determined by the
+gain of the receiver but by the magnitude of the receiver noise. The three sources of noise
+contributing to the noise level of a receiver are:
+
+    1. Receive antenna
+    2. Input resistance of receiver
+    3. Circuits used in receiver
+
+If the gain of the first amplifier is low, it is possible that noise of the second stage can also have
+some effect on receiver over-all noise level.
+3.1.1 Noise Sources:
+A noise voltage is present across any conductor due to random motion of electrons. This noise is
+known as thermal agitation noise and is proportional to resistance of the conductor and its absolute
+temperature. All noise currents and voltages are random fluctuations and occupy an infinite
+frequency band. The actual magnitude of noise voltage affecting a device is, proportional to the
+bandwidth of the device. Noise voltage can be calculated with the following equation:
+
+
+
+
+Where:
+
+         En = rms noise voltage
+         K = Boltzmann's Constant, 1.38 (10)-23
+         T = température
+         B = bandwidth in hertz
+         R = resistance in ohms
+
+If the receive antenna could be placed in a large shielded enclosure, there would be a noise voltage
+on the antenna terminals equal to the thermal agitation noise of a resistor equal to the radiation
+resistance of the antenna. Even if a receiver could be built with no internal sources of noise, noise
+would still be introduced by the antenna, and weak signals would have to compete with this noise.
+
+Additional noise signals originating in atmospheric disturbances, sun and other stellar sources, and
+in electrical machinery increase the noise threshold below which even a perfect receiver could not
+
+
+Ver. 1.0                                                                                                 3-1
+
+=== page 16 ===
+                  AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+detect signals. In the HF spectrum, from 2-30 MHz, this threshold is much higher than that set by
+receiver internal noise sources. However, the external noise threshold is subject to many variations,
+and it is possible that under certain favorable combinations of conditions, the receiver noise could
+be a factor at frequencies in the upper half of the band. For this reason, the noise generated in the
+receiver circuits is an important consideration.
+
+Internal noise generated in a receiver is conveniently described by a number called the Noise
+Figure. The noise figure is expressed as the ratio in decibels between the noise level of the receiver
+to the noise level of a so-called perfect receiver, where all noise is assumed to be generated in the
+antenna by thermal agitation. A perfect receiver were the input circuit is designed to match the
+antenna resistance has a noise figure of 3 db.
+
+The sources of noise in a receiver are:
+
+   1. Input circuit resistance
+   2. First stage amplifier circuit
+3.1.2 RF Selectivity
+For minimum spurious responses, it would be best to provide all selectivity ahead of any amplifiers
+in the receiver. This is impractical for several reasons. First, the HF band spans a range of
+frequencies in which filters having the required selectivity would be large and difficult to tune.
+Furthermore, they would have such high insertion loss that the noise figure would be seriously
+degraded. In some applications where the noise figure can be sacrificed and preselection is a
+necessity, RF filters are used. Usually a single-tuned circuit is used between the antenna and the RF
+amplifier. The selectivity required to suppress adequately the various spurious signals is provided by
+a tuned filter between the RF amplifier and the mixer. The tuned filter may consist of several
+parallel-tuned LC circuits interconnected by mutual inductance or capacitance. The number of
+tuned elements required depends on the Q factor, frequency, and attenuation required. A universal
+selectivity curve relating these factors is a convenient tool and is shown in Figure 3-2
+3.1.3 Mixers:
+The RF signal is translated in frequency from the operating frequency to the IF by means of
+modulation in circuits commonly called mixers. The problems encountered in using mixers in
+receivers are slightly different from those encountered in exciters. To translate a desired signal of
+1500 KHz to an IF of 500 KHz, a local oscillator having a frequency of 2000 KHz can be used. Going
+further into the example, it can be seen that there are several other signals that can enter the IF
+amplifier through the mixer. The response at 2500 KHz is called the image response and is usually
+the most troublesome. The higher order responses are attenuated in the mixer. Careful design is
+necessary to obtain the maximum possible suppression of these responses.
+
+Careful selection of frequencies used in the IF amplifier is necessary, to avoid spurious responses.
+These responses occur whenever the spurious response frequency coincides with the desired
+frequency. This type of response is referred to as a crossover, tweet or birdie. A signal of 1001 KHz
+when muted with an oscillator signal of 1500 KHz yields a desired signal of 499 KHz. Due to the
+nonlinearity of the mixer, another product is generated .which has frequency equal to the
+difference between the second harmonic of the signal and the oscillator- frequencies. Both these
+signals are passed by the IF filter because they are only 3 KHz apart. These signals will be
+demodulated by the audio section to yield an audio output {or tweet) of 3-KHz in addition to the
+usual desired output. Spurious responses are minimized if the intermediate frequency is kept as low
+as possible consistent with good Image rejection.
+
+
+
+Ver. 2.0                                                                                           3-2
+
+=== page 17 ===
+           AM 5-252 System Fundamentals – SSB Receiver Circuits
+                                                                  Generalized Selectivity Curve
+                                                                           Figure 3-2
+Ver. 2.0                                                                                          3-3
+
+=== page 18 ===
+                   AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+
+As the receiver range of the receiver is increased, it becomes increasingly difficult to find
+frequency schemes which are reasonably free of spurious responses. In order to keep these
+responses attenuated when covering the HF band (2-30 mc) it is necessary to resort to double
+conversion or the use of two intermediate-frequency sections. Single conversion is then used on the
+low frequencies, and the second conversion is brought into use at high frequencies.
+
+Use of double conversion is as an improvement in frequency stability through use of a TCXO. Tuning
+is accomplished by providing a variable first intermediate frequency ganged to the tunable low-
+frequency oscillator. The frequency stability of crystal oscillators is many times better than that
+obtainable from tunable oscillators. Furthermore, tuning rate remains the same on the HF bands as
+it is on the low-frequency bands. On the low-frequency band, the RF amplifier feeds directly into
+the tunable IF circuit, retaining the favorable ratio of signal to IF frequencies.
+
+For best sensitivity, it is desirable to have as much gain as possible ahead of the mixers. This insures
+the signal level is strong enough to override completely any noise from the mixer. From the
+standpoint of strong signals, it is desirable to have low amplification until the receiver selectivity is
+effective. This would keep the level of strong adjacent channel signals from becoming high enough
+to overload the initial stages of the receiver. This requirement for no amplification ahead of the
+selective filter for strong signal reception, and high gain in the RF amplifier for weak signal
+reception, conflict, and a compromise is necessary.
+
+When a receiver is tuned to a weak signal and a strong signal is present outside the passband of the
+IF selective filter, a type of interference known as cross modulation can exist. The selectivity of the
+RF section circuits is not as good as the IF selective filter, and there is a region near the operating
+frequency is which strong signals are accepted by the RF section. Due to the sharp selectivity of the
+IF circuits, these signals are not passed by the IF amplifier and, therefore, do not produce
+automatic gain control voltage. As a result, these large interfering adjacent channel signals are
+amplified along with the weak desired signal by the RF amplifier. When these interfering signal
+voltages are large enough to drive the amplifier and mixer into nonlinear operation, they cause
+modulation of the desired signal. To minimize generation of cross, modulation interference, it is
+necessary to very carefully select amplifiers used in the RF section. The application of automatic
+gain control is helpful since as the desired signal level increases the gain of the RF amplifier can be
+decreased, reducing amplification of the interfering signals as well as the desired signal. It is
+interesting to note that cross modulation is not as troublesome in SSB reception. As an example, if
+both the undesired adjacent channel signal and the desired signal are conventional AM signals with
+full carrier, the modulation of the undesired signal is readily transferred to the desired signal
+through cross modulation. Effectively the modulation on the undesired signal is modulated onto the
+carrier of the desired signal. This undesired modulation is passed through the receiver as readily as
+the desired modulation, and considerable interference results. In the case of SSB suppressed carrier
+reception, there is no carrier present to be modulated, and therefore, the modulation is applied to
+each of the sideband signal components. As the single-sideband signal consists of a number of
+relatively weak components, this undesired modulation is spread. Furthermore, when an SSB signal
+is demodulated, the interfering signal is merely recovered as noise and is not as troublesome.
+
+
+
+
+Ver. 2.0                                                                                             3-4
+
+=== page 19 ===
+                  AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+
+3.2    IF SECTION:
+The receiver IF section contains frequency selective filter elements and principal amplifier stages.
+3.2.1 Selectivity:
+Consideration must be given to receiver bandwidth as well as the transmitter if advantages offered
+by SSB communications are to be realized. Optimum receiver selectivity occurs when the noise
+bandwidth (6 db point) is wide enough to pass the required intelligence, and skirt band 60 db point)
+is narrow enough to reject an unwanted signal in adjacent communication channel. Extremely steep
+skirts on selectivity curves are required to obtain this optimum passband. Ideally, ratio of the 60 db
+to 6 db bandwidths should be 1. (Reference curve 3 in Figure 3-3) This figure shows selectivity
+obtainable from a Collins Mechanical Filter and from three pairs of double-tune, slightly over-
+coupled IF transformers (coil Q's of 150). These curves are superimposed for comparison and show
+how nearly mechanical filter selectivity curve approaches the ideal selectivity curve.
+
+
+
+
+                                             Figure 3-3
+                                      Selectivity Comparison
+
+Selectivity performance has generally been made by comparing the shape factor, which is the ratio
+of the 60 db to the 6 db bandwidths. This basis of evaluation has developed from the problem of
+avoiding adjacent channel interference. While it is customary to define receiver performance in
+terms of shape factor, it is not always adequate. It can be shown that better shape factors are
+easier to obtain in wide-band systems than in narrow-band systems. Shape factor is a good
+comparison if the selectivity curves compared have the same nose bandwidth. A better method of
+specifying performance of a selective system defines the selectivity in terms of the nose bandwidth
+and decibel attenuation per kilohertz on the slopes of the selective curve.
+
+
+
+Ver. 2.0                                                                                          3-5
+
+=== page 20 ===
+                  AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+A receiver having an IF selectivity as in curves 2 or 3 will have a 3 db advantage over a receiver
+having a selectivity curve as in 1 when receiving an SSB signal whose bandwidth is 3 KHz. This is due
+to both the receiver bandwidth and the input noise power being cut in half. In addition,
+interference or reduced because the receiver passband is narrow, thus permitting a large
+percentage of clear signals.
+
+It is desirable to place the selective filter circuit ahead of the amplifier stages so that strong
+adjacent channel signals are attenuated before they can drive the amplifiers into the overload
+region. These filters are very similar to the filters used in sideband generators for selecting the
+desired sideband while rejecting the undesired sideband. Electromechanical elements, piezo
+elements, and inductance capacitance elements can be used in these filters. In one respect, the
+requirements for these filters are different from those of sideband selecting filters used in the
+exciter. In order for the receiver to have good rejection to strong adjacent channel signals, it is
+necessary for the filter used in the receiver to have the ability to reject signals outside the
+passband to a much higher degree. Attenuation of 60 db or more is necessary for this purpose, and
+greater rejection is required under some conditions when receiving extremely weak signals. Since
+SSB transmission occupies one-half the bandwidth of a. conventional AM signal, the IF filter need be
+only one-half the bandwidth.
+3.2.2 IF Amplification:
+A well designed IF amplifier has the necessary amplifiers to amplify a signal to a level suitable for
+the demodulator. This amplifier consists of cascaded linear amplifier stages. Tuned circuits may be
+used to provide the load resistance for these stages. The selectivity of these tuned circuits is
+helpful in improving the over-all receiver selectivity, especially at frequencies which are down on
+the skirt of the selectivity curve. Some types of filters have spurious responses outside the
+passband which can be suppressed in this manner.
+3.2.3 Automatic Gain Control (AGC):
+AGC in SSB receiver design must be carefully considered. The function of AGC is to keep signal
+output of the amplifier constant and thus hold constant audio output for changing signal levels. This
+AGC is also applied to amplifiers in the RF section. However it is important to delay the application
+of AVC voltage to the RF amplifier until a suitable signal-to-noise ratio is reached. Conventional AM
+systems are generally not usable since they operate on the level of the carrier. This carrier is
+suppressed in SSB. AGC systems must be used that obtains their information directly from the
+modulation envelope. This can be done with conventional diode rectifiers and additional
+amplification. This may be a DC amplifier or an AC amplifier using the IF frequency. Care must be
+taken to isolate the AGC system from the reinserted carrier since it is a large signal of the same
+frequency as the IF signals. This problem can be avoided by developing the AGC voltage from the
+audio signal. In either case, the system time constant is very important. Careful control must
+prevent strong signals from coming through too loud at first and yet be slow enough not to follow
+the syllabic variation of normal speech. One solution is to use a fast change, slow discharge type of
+circuit. Circuits having a charge time of 50 milliseconds and discharge time of 5 seconds have
+proven successful. Consideration should also be given to dual time constant circuits having a ratio
+of 100 to 1. Such a circuit allows the rapid signal changes to develop a control voltage across one
+RC network and the slow signal variation to develop a control voltage across another RC circuit.
+These two voltages can then be applied in series or to different stages to give the desired control
+characteristics. Such a dual time constant circuit is similar to a rapid age system used in
+conjunction with a manual gain control.
+
+
+
+
+Ver. 2.0                                                                                           3-6
+
+=== page 21 ===
+                   AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+3.3    AUDIO SECTION:
+All information carried by an SSB signal is recovered and amplified to a level suitable for audio
+output circuits. Circuits used to recover this audio intelligence perform the same function as the
+modulator in the exciter, and therefore, the same circuits can be used. An SSB signal is first
+combined with a local carrier. This local carrier must have a proper frequency relationship with the
+sideband components for faithful reproduction of any original audio signal. In the demodulator the
+SSB signal is used to modulate the local carrier. This demodulator output consists of an audio signal
+and several RF outputs. These signals are easily filtered by passing this output through an audio
+low-pass filter. It is necessary to maintain correct frequency relationship between the sideband
+signal and local carrier. If the received signal is an USB, the carrier frequency is below this
+sideband; and if it is a LSB signal, the carrier frequency is above. If a receiver must be used to
+receive either sideband, it is necessary to provide a means of changing the relative position of the
+carrier with respect to the sideband. One way of accomplishing this is to use two sideband filters in
+the IF section and a single carrier at the demodulator. The desired sideband is then selected by
+switching in the proper filter. A single filter can be used for dual sideband reception by providing a
+means of shifting the local carrier from one side of the IF filter passband to the other and then
+retuning the oscillators in the RF section.
+3.4    DIODE PRODUCT DETECTOR:
+The circuit shown in Figure 3-4 comes from "A High-Performance Receiver for 160 Meters", Solid
+State Design for the Radio Amateur, by Wes Hayward and Doug DeMaw, p. 136.
+
+
+
+
+                                             Figure 3-4
+                                       Diode Product detector
+
+The diode product detector is easy to build and gave the lowest noise output. Standard 1N914
+diodes work perfect in this circuit.
+
+The output of the 455 kHz IF strip is high, so a high gain product detector does not work well. Also,
+receiver noise is considerably lower with a diode product detector over an active product detector.
+
+The toroid uses a ferrite core (FT50-43) with a trifilar winding of 10 turns with #22 wire. Wire size is
+not critical.
+
+The 455 kHz filter is a ceramic filter with a 6 kHz bandwidth. It helps lower the noise output of the
+IF strip. Any inexpensive 455 kHz filter will work here. The filter can be left out if one can't be
+found.
+
+
+Ver. 2.0                                                                                             3-7
+
+=== page 22 ===
+                  AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+3.5    PRODUCT DEMODULATOR:
+A very simple single sideband (SSB) suppressed carrier demodulator (product detector) circuit can
+be designed using the LM1596 balanced modulator-demodulators IC.
+
+The carrier signal is applied to the carrier input port with sufficient amplitude for switching
+operation. A carrier input level of 300 mVrms is optimum. The composite SSB signal is applied to the
+signal input port with a signal level of 5.0 to 500 mVrms.
+
+All output signal components except the desired demodulated audio are filtered out, so that an
+offset adjustment is not required. This circuit may also be used as an AM detector by applying
+composite and carrier signals in the same manner as described for product detector operation.
+
+As you can see in the circuit diagram in Figure 3-5, this SSB product detector is very simple and
+require few external electronic parts.
+
+This product detector circuit needs to be powered from 8 volts DC power supply.
+
+
+
+
+                                            Figure 3-5
+                                   Simple SSB Product Detector
+
+
+
+
+Ver. 2.0                                                                                            3-8
+
+=== page 23 ===
+                    AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+
+4        SSB FILTERS
+4.1      COLLINS MECHANICAL SSB FILTER:
+Both SSB transmitters and SSB receivers require very selective bandpass filters in the region of 1 00
+Hz to 500 Hz. In receivers, a high order of adjacent channel rejection is required if channels are to
+be closely spaced to conserve spectrum space. In SSB transmitters, the signal bandwidth must be
+limited sharply in order to pass the desired sideband and reject the other sideband. The filter used,
+therefore, must have very steep skirt characteristics and a flat bandpass characteristic. These filter
+requirements are met by LC filters, crystal filters, and mechanical filters. Until recently, crystal
+filters used in commercial SSB equipment were in the 100-Hz range. These filters have excellent
+selectivity and stability characteristics, but their large size makes them subject to shock or
+vibration deterioration and their cost is quite high. Newer crystal filters are being developed which
+have extended frequency range and are smaller. These newer crystal filters are more acceptable
+for use in SSB equipment. LC filters have been used at IF frequencies in the region of 20 Hz.
+However, generation of >1, SSB signal at this frequency requires an additional mixing stage to
+obtain a transmitting frequency in the high-frequency range. For this reason, LC filters are not
+widely used. The recent advancements in the development of the mechanical filter have led to
+their acceptance in SSB equipment. These filters have excellent rejection characteristics, are
+extremely rugged, and are small enough to be compatible with miniaturization of equipment.
+Another advantage of a mechanical filter is a Q in the order of 10,000 which is about 100 times the
+Q obtainable with electrical elements.
+
+The mechanical filter is a mechanically resonant device which receives electrical energy, converts
+it into mechanical vibration, then converts the mechanical energy back into electrical energy at the
+output. The mechanical filter consists of basically four elements:
+
+    1.   an input transducer which converts electrical input into mechanical oscillations
+    2.   metal disks which are mechanically resonant
+    3.   coupling rods which couple the metal disks
+    4.   an output transducer which converts mechanical oscillations back into electrical oscillations
+
+Figure 4-1 shows the elements of the mechanical filter, and Figure 4-2 shows the electrical analogy
+of the mechanical filter. In the electrical analogy the series resonant circuits L1 C1 represent the
+metal disks, the coupling capacitors C2 represents the coupling rods, and the input and output
+resistances F. represent the matching mechanical loads, the transducer, converting electrical
+energy into mechanical energy and vice versa, may be either a magnetostrictive device or an
+electrostrictive device. The magnetostrictive transducer is based on the principle that certain
+materials elongate or shorten when in the presence of a magnetic field. Therefore, if an electrical
+signal is sent through a coil which contains the magnetostrictive material as the core, the electrical
+oscillation is converted into mechanical oscillation. The mechanical oscillation can then be used to
+drive the mechanical elements of the filter. The electrostrictive transducer is based on the
+principle that certain materials, such as piezoelectric crystals, will compress when subjected to an
+electric current. In practice, the magnetostrictive transducer is more commonly used. The
+transducer not only converts electrical energy into mechanical energy and vice versa; it also
+provides proper termination for the mechanical network. Both of these functions must be
+considered in transducer design.
+
+
+
+
+Ver. 1.0                                                                                           4-1
+
+=== page 24 ===
+                   AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+
+
+                                               Figure 4-1
+                                    Structure of a Mechanical Filter
+
+
+
+
+                                               Figure 4-2
+                                          Electrical Equivalent
+
+Figure 4-2 shows the electrical equivalent circuit of a mechanical filter. The center frequency of
+the mechanical filter is determined by the metal disks which represent the series resonant circuit
+L1 C1. In practice, filters between 50 Hz and 600 Hz can be manufactured. This by no means
+indicates mechanical filter limitations, but is merely the area of design concentration in a relatively
+new field. Since each disk represents a series resonant circuit, it follows that increasing the number
+of disks will increase skirt selectivity of the filter. Skirt selectivity is specified as shape factor which
+is the ratio (bandpass 60 db below 'peak) (Bandpass 6 db below peak). Practical manufacturing
+presently limits the number of disks to eight or nine in a mechanical filter. A six-disk filter has a
+shape factor of approximately 2.2; a seven-disk filter has a shape factor of approximately 1.85, a
+nine-disk filter shape factor of approximately 1.5. The future development of mechanical filters
+promises even a faster rate of cutoff.
+
+In the equivalent circuit, the coupling capacitors C2 represent the rods which couple the disks. By
+varying the mechanical coupling between the disks, that is, making the coupling rods larger or
+smaller, the bandwidth of the filter is varied. Because the bandwidth varies approximately as the
+total area of tile coupling wires, the bandwidth can be increased by either using larger or more
+coupling rods. Mechanical filters with bandwidths as narrow as 0.5 Hz and as wide as 35 Hz are
+practical in the 100 Hz to 500 Hz range.
+
+
+
+Ver. 2.0                                                                                                4-2
+
+=== page 25 ===
+                  AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+Although an ideal filter would have a flat noise, or passband, practical limitations prevent the ideal
+from being obtained. The term "ripple amplitude" or "peak-to-valley ratio" is used to specify the
+noise characteristic of the filter. The peak-to-valley ratio is the ratio o:>f maximum to minimum
+output level across the useful frequency range of the filter (Figure 4-3). A peak-to-valley ratio of 3
+db can be obtained on a production basis by automatic control of materials and assembly.
+Mechanical filters with a peak-to valley ratio of 1 db can be produced with accurate adjustment of
+filter elements.
+
+
+
+
+                                            Figure 4-3
+                               Mechanical Filter Charactericts Curve
+
+Spurious responses occur in mechanical filters due to mechanical resonances other than the desired
+resonance. By proper design, spurious resonances can be kept far enough from the passband to
+permit other tuned circuits in the system to attenuate the spurious responses.
+
+Mechanical filter types other than the disk type are presently being used. These include the plate
+type which is a series of flat plates assembled in a ladder arrangement. Another type which has
+recently been developed is the neck-and-slug type. This filter consists of a long cylinder which is
+turned down to form the necks which couple the remaining slugs. AU mechanical filters are similar
+in that they-employ mechanical resonance. Mechanical filters differ that they employ various
+modes of mechanical oscillation to achieve their purposes. They may also use different types of
+transducers.
+
+
+
+
+Ver. 1.0                                                                                           4-3
+
+=== page 26 ===
+                   AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+
+4.2    CRYSTAL SSB FILTER:
+The history of crystal filter technology, from initial concepts of Cady to the current wide range of
+products, provides a fascinating chapter in the development of today's highly complex electronic
+products. The crystal filter has been a particularly critical element in development of narrow-band
+communications systems. The requirement for multiple voice messages on a single telephone line
+resulted in the introduction of carrier telephone systems in 1916. These early systems used LC
+filters in the 10 to 40 kHz frequency range. However, the bandwidth limitations caused by
+realizable coil Q's were quickly recognized. In 1929, W.P. Mason of Bell Laboratories developed
+methods for incorporating crystals into LC lattice filter networks. This work resulted in
+development of a 60 to 108 kHz basic group-band filter set used to frequency multiplex 12 voice
+channels. In the mid 1950's, narrowband radio communications systems were developed both for
+military and commercial use requiring high-frequency, stable, narrow-bandwidth filters. Crystal
+filters were generally the best answer for these applications and a new manufacturing industry was
+formed to supply these needs. Other applications quickly followed in navigation and radar
+equipment, in new fire-control systems, telemetry missile control systems. This resulted in new and
+better filter designs for high-frequency filter crystals.
+
+In the 1960's another major technology step occurred with development of monolithic crystal
+filters. Through the 1970's and '80's evolutionary improvements were made with multi-pole
+monolithic filters. Significant theoretical work was also accomplished in this period in device
+modeling. High frequency limits are still being pushed today with blank etching techniques and
+improved photo-lithography.
+
+The full-lattice filter was convenient for use with balanced lines as used in telephone equipment,
+but is not as attractive for other applications which normally have a common ground between the
+input and output. As a result, most filters utilize one of the hybrid-lattice equivalent circuits shown
+in Figure 4-1. These circuits provide the desired unbalanced terminations and in addition cut the
+number of resonators in half. These basic filter building blocks are used in nearly all discrete crystal
+filter realizations.
+
+The minimum bandwidth of a wideband filter is limited by inductor Q to about 2% of its center
+frequency. The maximum bandwidth is a factor of the shunt capacitance of the crystals which set
+the inductance limits in the LC resonator circuits. Filters in the 60 – 300 kHz range can be built with
+bandwidths up to 6% of their center frequency. In the 10 to 30 MHz range bandwidth is limited to
+about 4% of center frequency. The narrowband designs worked very well but were limited in
+bandwidth by the capacitance ratio of the crystal. In examining the equivalent circuit of a crystal,
+as shown in Figure 4-4, we find a series and a parallel resonance frequency where separation
+between these two frequencies is determined by the crystal's capacitance ratio (C0/C1). An
+examination of the narrowband filter illustration in Figure 4-4a indicates that the filter bandwidth
+is limited to approximately twice the separation between series and parallel resonance frequencies
+of the filter crystals. The maximum bandwidth achievable for a narrowband filter falls in the range
+of 0.2 to 0.4% of the center frequency for commonly used filter crystals.
+
+
+
+
+Ver. 2.0                                                                                            4-4
+
+=== page 27 ===
+           AM 5-252 Radio System Fundamentals – SSB Receiver Circuits
+
+
+
+
+                                    Figure 4-4
+                    Hybrid Crystal Lattice Equivalent Circuits
+
+
+
+
+Ver. 1.0                                                                4-5
+

@@ -1,0 +1,1913 @@
+=== page 1 ===
+                                                                  AM 5-267
+
+
+
+
+         SYSTEM FUNDAMENTALS
+                       ADVANCED
+                     AC CIRCUITS
+
+
+                       MARCH 2013
+                            Version 1.0, Aug 2013
+
+
+
+
+DISTRIBUTION RESTRICTION:       Approved for public release. Distribution is unlimited
+
+
+
+
+             DEPARTMENT OF THE ARMY
+         MILITARY AUXILIARY RADIO SYSTEM
+        FORT HUACHUCA ARIZONA 85613-7070
+
+
+                                                                                         i
+
+=== page 2 ===
+                           AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+                                                 CHANGE PAGE
+                                                   INSERT LATEST CHANGED PAGES. DISTROY SUPERSEDED PAGES
+LIST OF EFFECTIVE PAGES                            NOTE         The portion of this text affected by the changes is indicated by a
+                                                                vertical line in the outer margins of the page. Changes to illustrations
+                                                                are indicated by shaded or screened areas or by miniature pointing
+                                                                hands.
+
+
+
+         Changes of issue for original and changed pages are:
+         ORIGIONAL…………..0 …………March 2013
+         Change ……………….1 …………August 2013
+
+
+
+
+ Page                 Change                   Page                               Change       Page                              Change
+  NO.                   No.                    NO.                                 No.          No.                               No.
+Title – …………………………………0
+1-1 to 4-7 ……………………………0
+Title – …………………………………1
+TOC – …………………………………1
+A ………………………………………1
+3-1 to 3-7 ……………………………1
+4-1 to 4-2 ……………………………1
+
+
+
+
+                                           *Zero in this column indicates an original page
+A                   Change 0                                                                                                    US Army
+
+         2.        RETAIN THIS NOTICE AND INSERT BEFORE TABLE OF CONTENTS.
+         3.        Holders of this document will verify that page changes and additions indicated above have been entered.
+         This notice page will be retained as a check sheet. This issuance, together with appended pages, is a separate
+         publication. Each notice is to be retained by the stocking points until the standard is completely revised of canceled
+
+
+
+
+Ver. 1                                                                                                                                     a
+
+=== page 3 ===
+                          AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+
+
+                                          CONTENTS
+1     INTRODUCTION TO CALCULUS ................................................................... 2-1
+    1.1 VARIABLES: ................................................................................................ 2-1
+    1.2 CONSTANTS: .............................................................................................. 2-1
+    1.3 GRAPHS: .................................................................................................. 2-1
+    1.4 FUNCTIONS: ............................................................................................... 2-2
+    1.5 DEPENDENT AND INDEPENDENT VARIABLES:................................................................. 2-3
+    1.6 FUNCTIONAL NOTATION: ................................................................................... 2-3
+    1.7 SINGLE-VALUED AND CONTINUITY OF FUNCTIONS: .......................................................... 2-4
+    1.8 AVERAGE RATES: .......................................................................................... 2-6
+      1.8.1 Increments: ........................................................................................ 2-6
+      1.8.2 Applications of Increments: ..................................................................... 2-7
+      1.8.3 Average Rates: .................................................................................... 2-9
+    1.9 REVIEW OF INTEGRALS:...................................................................................2-12
+      1.9.1 Finding Distance from Speed: ..................................................................2-12
+    1.10 ELECTRICAL QUANTITIES ..................................................................................2-17
+      1.10.1   Average current: ..............................................................................2-17
+      1.10.2   Inductance: ....................................................................................2-17
+      1.10.3   Current in a capacitor: .......................................................................2-18
+      1.10.4   Finding Charge from Current: ...............................................................2-18
+      1.10.5   Flux or Current Required for a Given EMF: ................................................2-20
+      1.10.6   Finding Energy (or Work) From Power: ....................................................2-21
+2     ADVANCED CIRCUIT ANALYSIS .................................................................... 2-1
+    2.1    CURRENT IN A CAPACITOR:................................................................................. 2-1
+    2.2    INDUCED VOLTAGE IN AN INDUCTOR: ....................................................................... 2-1
+    2.3    MUTUAL INDUCTANCE: .................................................................................... 2-2
+3     APPLICATIONS OF KIRCHHOFF'S LAWS:.......................................................... 3-1
+    3.1 KIRCHHOFF'S CURRENT LAW (KCL): ....................................................................... 3-1
+      3.1.1 General: ............................................................................................ 3-1
+      3.1.2 RC Circuits: ........................................................................................ 3-1
+      3.1.3 RL Circuits: ........................................................................................ 3-3
+    3.2 KIRCHHOFF'S VOLTAGE LAW (KVL): ....................................................................... 3-5
+4     ELECTRIC TRANSIENTS: ........................................................................... 4-1
+    4.1 TRANSIENTS IN RC CIRCUITS:.............................................................................. 4-1
+    4.2 TRANSIENTS IN RLC CIRCUITS: ............................................................................ 4-3
+      4.2.1 Solving the RLC Equation: ....................................................................... 4-3
+      4.2.2 Real roots: ......................................................................................... 4-5
+      4.2.3 Damped Oscillations: ............................................................................. 4-5
+      4.2.4 Critical Damping .................................................................................. 4-2
+
+
+
+
+Ver 1.0                                                                                                               i
+
+=== page 4 ===
+                      AM 5-267- System Fundamentals – Advanced AC Circuits
+
+IMPROVEMENTS
+(Suggested corrections, or changes to this document, should be submitted through your State
+Director to the Regional Director. Any Changes will be made by the National documentation team.
+DISTRIBUTION:
+Distribution is unlimited.
+VERSIONS:
+The Versions are designated in the footer of each page if no version number is designated the
+version is considered to be 1.0 or the original issue. Documents may have pages with different
+versions designated; if so verify the versions on the “Change Page” at the beginning of each
+document.
+
+REFERENCES:
+US ARMY DOCUMENTS:
+
+
+US ARMY REGULATIONS:
+           1.    AR 25-6 - Military Auxiliary Radio System (MARS) and Amateur Radio Program
+
+US ARMY MARS DOCUMENTS:
+           2.   AM 5-202     Basic Electronics, AC Circuit Analysis
+           3.   AM 5-203     Basic Electronics, Grounding and Bonding
+           4.   AM 5-204     Basic Electronics, Basic Transistor Theory
+           5.   AM 5-265     System Fundamentals – Test Equipment
+           6.   AM 5-266     System Fundamentals – Circuit testing Methods
+           7.   AM 5-299     Charts Equations and Data Tables
+
+COMMERCIAL REFERENCES:
+           1. Basic Electronics, Components, Devices and Circuits; ISBN 0-02-81860-X, By William P
+              Hand and Gerald Williams Glencoe/McGraw Hill Publishing Co
+
+CONTRIBUTORS:
+This document has been produced by the Army MARS Technical Writing Team under the authority of
+Army MARS HQ, Ft Huachuca, AZ. The following individuals are subject matter experts who made
+significant contributions to this document.
+
+               William P Hand – AAA9TE
+
+
+
+
+                                                                                                  ii
+
+=== page 5 ===
+    AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+      Acronyms and Abbreviations:
+Abbreviations          Definition
+
+C                      Capacitance in Farads
+i                      Current
+KCL                    Kirchhoff's current law
+KVL                    Kirchhoff's voltage law
+L                      Inductance in Henrys
+N                      Number of turns (such as in a coil)
+ø                      Flux in Webbers
+q                      coulombs
+R                      Resistance in Ohms
+
+Σ                      Summation
+                      function
+Δ                      Delta
+
+
+
+
+                                                             iii
+
+=== page 6 ===
+                      AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+
+1      INTRODUCTION TO CALCULUS
+1.1 VARIABLES:
+A quantity, which takes on different values during a given discussion or problem, is called a
+variable.
+
+In many applications, a variable may assume certain kinds of values. For instance, the number of
+stages in an amplifier is a real number. It is also positive; and must be an integer (1, 2, 3, etc.).
+However, resistance of a circuit element does not have to be an integer, since it is entirely possible
+to have a resistor of 17.8 ohms, for example. With certain circuit arrangements, we can even
+obtain a negative resistance, as in a dynatron oscillator. In this document imaginary values of
+resistance are not considered (the imaginary component of impedance being called reactance).
+
+Variables considered in this document are limited to real values unless a statement to the contrary.
+
+In mathematical processes, variable quantities are normally represented by letters occurring
+toward the end of the alphabet, such as s, t, u, v, w, x, y, and z. The symbol t generally indicates
+the variable time. Other symbols may represent other variables, in particular, the symbols for
+physical quantities such as length, current, voltage, force, etc.
+
+1.2 CONSTANTS:
+A quantity with an unchanging value throughout a particular problem or discussion is known as a
+constant. Constants include natural numbers like 1, 2, 3, etc., fractions, irrational constants like
+√2, and the imaginary quantity j =√-1. The quantity π (pi) is an example of a constant, having a
+fixed value of approximately 3.1415927. The base e of the natural system of logarithms has a
+constant value of approximately 2.718.
+
+Symbols often used to represent constants include the earlier or middle letters of the alphabet,
+such as a, b, c, g, and h, or k, l, m, n, and p. The speed of light and of radio waves is represented
+by c = 3 X 108 meters per second (2.99792458 x 108 m/s). The acceleration due to gravity is a
+constant, symbolized by g. It has the value 9.80665 meters per second per second squared.
+
+The symbols in this document are constants or variables, respectively, only if nothing to the
+contrary is indicated. The symbol c, for instance, may be used in one problem to indicate the
+constant speed of light, while in another problem it might denote capacitance.
+1.3 GRAPHS:
+In a graph points on the horizontal axis indicate values of one quantity, while height of the curve
+above the horizontal axis conveys corresponding values of another quantity. An example is Figure 1-
+1. This figure displays how the plate current of a certain pentode changes with plate voltage. Here,
+the screen and control-grid voltages are constant. Graphs can show variations of resonant
+frequency as capacitance in a circuit is changed or variations in output voltage as field current in a
+generator is varied.
+
+In general, horizontal distance is represented by x and vertical distance by y. A point P on a graph
+is identified by giving its x and y coordinates thus: P(x, y). For example, a point 3 units to right of
+the origin (crossing of the axes) and 2 units above might be indicated by P (3,2).
+
+
+
+
+                                                                                                       2-1
+
+=== page 7 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+
+
+                                             Figure 1-1
+                                           Example Graph
+1.4 FUNCTIONS:
+We often read, in a problem or discussion, that a variable y is a function of another variable x, or
+that the current in a transistor is a function of the collector voltage." Unless you have already
+learned a precise definition of the word "function,” you probably have only a half-formed notion of
+the meaning of these statements.
+
+Impressions like "If y is a function of x. then the value of y depends upon the value of x;" or perhaps
+they think, "If y is a function of x, then the value of y changes when x is changed."
+
+For many cases, it is true, these ideas would be sufficient. To allow for certain exceptions,
+however, we adopt the following definition of a function:
+
+              If for each value of a variable x there is a corresponding value of y,
+              then y is said to be a function of x.
+
+Consider, for example, the pentode tube graph of plate current versus plate voltage Figure 1-1.
+There is a value of plate current corresponding to each value of plate voltage shown. According to
+the above definition, then, this graph shows the plate current as a function of plate voltage.
+
+Notice, that over a wide range of voltages (about 80 to 200 volts) the plate current remains
+constant, as far as our instruments can determine. In other words, the plate current in this portion
+of the graph does not change with, or depend upon, the plate voltage. The inexact ideas of the
+function relationship mentioned above become useless for a case like this, but the definition we
+adopted permits even a constant to be considered a function of some variable, and so it covers
+even this situation.
+
+                      The definition of a function should be memorized.
+
+
+
+
+                                                                                                    2-2
+
+=== page 8 ===
+                      AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+
+1.5 DEPENDENT AND INDEPENDENT VARIABLES:
+A variable that can have a value arbitrarily assigned any law of variation whatsoever is an
+independent variable. An independent variable can change at any time.
+
+A dependent variable is a function whose values correspond to those taken by some independent
+variable (or, in some cases, by more than one independent variable). In graphing, the horizontal
+axis of the graph normally portrays values of the independent variable. The height of the graph,
+corresponding to the distance along the vertical axis, indicates the corresponding values of the
+dependent variable as a function of the independent variable.
+
+To illustrate independent and dependent variables, consider a circuit in which the applied emf is
+constant but the resistance is adjustable. We may vary the resistance in the circuit in any way we
+please, so that this quantity is an independent variable. The current in the circuit, will assume
+values that correspond to the amount of resistance in the circuit, so that the current is a
+dependent variable. (It should be said here that we sometimes switch the dependent and
+independent variables around if it meets our mathematical needs to do so, regardless of which is
+actually the cause and which the effect.) The common practice, in considering general functions of
+a single variable, is to take x as representing the independent variable and y the dependent.
+
+
+1.6 FUNCTIONAL NOTATION:
+To indicate that a quantity y is a function () of a variable x we write:
+               y = (x)
+This is read, "y equals  (function) of x," or simply "y equals f of X." The meaning, of course, is that
+y is some function of x; that is, y has a value for each value of x.
+
+This functional notation is widely used because it is brief and convenient. (Note that this symbolism
+does not mean that some quantity f is to be multiplied by some quantity x.)
+
+The functional notation does not indicate, of itself, just what function of x is represented by y. For
+example, the statement y = (x), if nothing further is given, can mean that y = x, or that y = 2 X2,
+or perhaps that y = Sin x.
+
+In a given problem, has more than one function of some variable. To do so we provide similar
+notations to suit our purpose. For instance, g(x), which is read "g function of x," might be used, or
+F(x), "the capital-F function of x," could be considered. As concrete examples, suppose that we are
+dealing with a situation in which y is taken to be the  function of x and that y is known to be equal
+to the tangent of x. Also suppose that a variable u, taken as the g function of x, has been
+determined to be equal to x3 and that an additional variable v, termed the F function of x, equals
+5x. To indicate the foregoing we can write:
+               y = (x) = tan x
+               u = g(x) = x3
+               v =-F(x) = 5x
+
+An important rule is applied to the use of the functional notation. This rule is:
+
+Throughout a single problem, or discussion, a given functional symbol such as ( ), represents
+the same operation or operations performed on whatever expression appears in the
+
+
+                                                                                                     2-3
+
+=== page 9 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+parentheses of the functional symbol.
+
+       Example: If we are given that (x) = x2 - 9x, then in the same discussion. We should take (y)
+       to indicate y2 - 9y; likewise, (z) would indicate Z2 - 9z.
+
+       An application of this rule is:
+       Suppose the value of the function, such as (x), is 5 when x = 3. We may write this
+       statement briefly:
+              (3) = 5
+       To indicate the value of a function of x, which we shall call (x), when x takes a particular
+       value a, write (a). The value of (a) is obtained by substituting a for, every x in the
+       expression for (x). As an example, suppose that (x) = 60x4 + x + L To find (2), we would
+       substitute 2 for each x in this expression, getting (2) = 60(2)4 + 2 + 1 = 963.
+
+
+1.7 SINGLE-VALUED AND CONTINUITY OF FUNCTIONS:
+Consider the curve of Figure 1-2. The equation for this curve is y2 = x (and the curve is an example
+of a horizontal parabola). Solving equation for y, we have y = ±√x. For each positive value of x,
+then, we have two values of y, one positive and one negative. From the definition of the function
+relationship, it does not prevent y from having more than one value for some or all values of x.
+Here, y is a two-valued function.
+
+
+
+
+                                              Figure 1-2
+                                        Single Value Function
+
+Functions can be classed as either single valued, that is, functions having only one value for each
+value of their independent variable, or multi-valued functions having two or more values for each
+value of the independent variable. The plate-current curve of Figure 1-1 illustrates a single-valued
+function, while the function of Figure 1-2 is not single-valued.
+
+In some kinds of problems functions like that of Figure 1-2 are handled by treating the two branches
+of the graph separately; that is, we might first consider function y = √x, representing the upper
+branch of the curve, and afterward we could consider the lower branch, represented by y = - √X. In
+this document will generally be restricted to single-valued functions.
+
+Functions may be sub-classed as either continuous or discontinuous. For our purposes, it is perhaps
+
+
+
+                                                                                                  2-4
+
+=== page 10 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+sufficient to think of a continuous function as one whose graph is free of breaks or open regions or
+abrupt vertical "jumps" in value. Breaks, or jumps, in a graph are known as discontinuities, and a
+function whose graph includes them is called discontinuous.
+
+The plate-current graph of Figure 1-1 illustrates an example of a continuous function. However, the
+graph of Figure 1-3 has a break at A and an abrupt jump at B, so we say that the function graphed
+in Figure 1-3 is discontinuous x at these portions of the graph. Functions representing electric or
+other natural phenomena are, for the most part, continuous. For the purposes of this document,
+the term junction will mean a single-valued, continuous function unless otherwise stated.
+
+
+
+
+                                            Figure 1-3
+                                       Multi Value Function
+
+
+
+
+                                                                                                  2-5
+
+=== page 11 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+
+1.8 AVERAGE RATES:
+One of the most important classes of problems dealt with in calculus is change of a quantity. In this
+section, we prepare the way for handling of this problem by treating average rates and related
+subjects.
+1.8.1 INCREMENTS:
+Expressed in simple terms, an increment is a change in value of a quantity.
+
+The symbol Δ (Greek capital letter delta) indicates an increment. If we write ΔX, read "delta x", it
+is taken to mean an increment, or change in x. In other words, Δx is a symbol representing the
+amount of change taking place in the value of a quantity x, just as X represents the value of the
+quantity itself.
+
+Note that the symbol ΔX does not indicate that some quantity Δ is multiplied by some other
+quantity x, specifically, ΔX is a single quantity, the change in X.
+
+In the same way, Δy indicates an increment or change in the value of y, while Δt and Δz represent,
+respectively, amounts of change in t and in z.
+
+To help fix the idea of an increment, reference Fig. 1-4. This graph shows the functional
+relationship between two variables, X and y.
+
+
+
+
+                                            Figure 1-4
+                                           Average Rate
+
+Suppose that x has some particular value, say X1. Now, if X changes from X1 to some new value, X2,
+we define this amount of change as ΔX. Briefly, ΔX = X2 – X1.
+
+While X changes from X1to X2, y changes from Y1 to Y2, as shown. The increment in y, ΔY , is then
+equal to Y2 – Y1.
+
+A positive increment indicates an increase in value of a quantity, while a negative increment
+indicates the quantity has undergone a decrease in value. A constant, of course, has no increment
+other than zero.
+
+Increments are, in general, variables. We may consider increments in various quantities, and these
+changes may be either large, or small.
+
+
+
+                                                                                                    2-6
+
+=== page 12 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+1.8.2 APPLICATIONS OF INCREMENTS:
+1.8.2.1 For Vacuum Tubes:
+Certain tube characteristics can be defined (at least in an elementary way) as the ratios of small
+changes, or increments, in the voltages and currents of the tube elements. We can get the plate
+resistance of a tube approximately by the formula
+
+                         Δvb
+               rp   =            ohms
+                         Δib
+
+where Vb is plate voltage and ib is plate current. The grid voltage Vc is assumed to be held constant.
+
+Consider a tube whose characteristics are in Figure 1-5. For a grid voltage Vc = -10 volts we find
+"that a plate voltage of 300 volts. This causes a plate current of 10.2 milliamperes to flow. If the
+plate voltage is raised to 320 volts, a new value of plate current, 13.0 milliamperes, is obtained. In
+increment notation, the plate voltage change is ΔVb = 20 volts, while the plate current change is
+
+              Δib = 2.8 milliamperes = 0.0028 ampere
+
+Substituting these values in the plate resistance of a tube equation, we get rp = 7,140 ohms.
+
+The approximate mutual conductance of a tube is:
+
+                         Δib
+               gm =
+                         Δvc
+
+where Vb is assumed constant. In Figure 1-5 we have seen that for Vb = 300 volts and for Vc = -10
+volts we get a current ib = 10.2 milliamperes. It is also easily found from the graph that, when Vb =
+300 volts and Vc = -8 volts, the plate current is 16.2 milliamperes. Thus
+
+       Δib = 6 milliamperes = 0.006 ampere
+
+while Δvc = 2 volts. Substituting these values in the amplification factor equation:
+
+       gm = 3 X 10-3 mho = 3,000 micromhos
+
+Similarly, we can get the amplification factor of a tube approximately from
+
+                        Δvb
+               μ    =
+                        Δvc
+
+keeping ib constant. From the graph, we find that, if we increase the plate voltage of the tube from
+300 to 340 volts and change the grid voltage from -10 to -12 volts, the plate current remains
+unchanged at 10.2 milliamperes. For a constant ib, then, we may take Vb = 40 volts and Δvc = -2
+volts. These values substituted in the amplification factor equation above give μ= 20.
+
+
+
+
+                                                                                                     2-7
+
+=== page 13 ===
+AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+
+
+                                                       Tube characteristic Curves
+                                                              Figure 1-5
+
+
+
+
+                                                                                    2-8
+
+=== page 14 ===
+                      AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+1.8.2.2 For Transistors:
+Similar considerations are used in stating characteristics of transistors. For instance, letting ic
+indicate the collector current and ie the emitter current, we can express the current gain of a
+transistor as
+
+                         Δic
+                α    =
+                         Δie
+
+where the collector voltage Vc is retained constant. Other characteristics, such as mutual
+conductances, are expressed for transistors in much the same way as for tubes.
+1.8.3 AVERAGE RATES:
+Suppose a quantity y is a function of a variable x. As an example, consider the functional
+relationship illustrated in Figure 1-6. Note that, as x changes from X1 to X2, y changes from Y1 to Y2.
+The symbols Δx and ΔY are again used to indicate the increments in X and Y, respectively.
+
+       THE AVERAGE RATE OF CHANGE OF Y WITH RESPECT TO X IS DEFINED AS
+       THE CHANGE IN Y DIVIDED BY THE CHANGE IN X,
+
+or
+
+                                                             Δy
+         Average rate of change of y with respect to x =
+                                                             Δx
+
+If y and x indicate physical quantities, Δy/Δx indicates the average number of units of increase in y
+for each unit of increase in x over the interval Δx. If, for example, we consider a voltage v changing
+as a function of time t, then Δv/Δt might show the average number of volts gained for each second
+of time as time progressed over the interval Δt. Such an average rate is expressed as so many volts
+per second.
+
+
+
+
+                                             Figure 1-6
+                                        Average Rate Change
+
+
+
+
+                                                                                                      2-9
+
+=== page 15 ===
+              AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+Example:
+The output voltage v of a certain generator "builds up" with time, so that 2 seconds after
+starting, the voltage is 100 volts, becoming 155 volts after 13 seconds of operation. What is
+the average rate of change of voltage with respect to time over the interval from t = 2 to t =
+13 seconds?
+
+Substituting in the equation above for the average rate, we have:
+
+       Average rate of change of v with respect to t = 55/11 = 5 volts per second
+
+In many cases, instead of numerical values of x and y, we may be given an equation relating
+these quantities. For example:
+
+       y = x2 - 4x + 4
+
+In such cases, we can obtain a new equation expressing the average rate of change (of y
+with respect to x) as a function of x and Δx. An example follows.
+
+If we wish to find:
+
+(a)    A formula for the average rate of change of y with respect to x if y follows
+
+       y = x2 - 4x + 4
+
+(b)    The value of this average rate of change from x = 1 to x = 4.
+
+If, in y = x2 - 4x + 4 we let x = X1, we get an equation for Y1:
+
+       Y1 = X12 - 4X1 + 4
+
+Likewise, letting x change to a new value X1 + Δx, we obtain an equation for a new value of
+y:
+
+       Y1 + Δy = (X1 + ΔX)2 - 4(X1 + ΔX) + 4
+
+or     Y1 + Δy = X12 + 2X1ΔX + Δx2 - 4XI - 4Δx + 4
+
+Subtracting, we get an expression for Δy:
+
+       Y1 + Δy = X12 + 2X1 Δx + Δx2 - 4X1 - 4Δx + 4
+       Y1      = X12                - 4X1       +4
+           Δy =        2X1 Δx + Δx2       - 4Δx
+
+If this result is divided by Δx, we get the desired formula for Δy/Δx:
+
+       Δy
+             = 2X1 + Δx - 4
+       Δx
+
+This satisfies part (a) of our project. To complete part (b) let X1 = 1 and Δx = 3, getting
+
+
+
+                                                                                              2-10
+
+=== page 16 ===
+                      AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+                 Δy
+                      = 2(1) + 3 - 4 = 1
+                 Δx
+
+        That is, over the interval from, x = 1 to x = 4, Y increased on the average 1 unit for each
+        unit of increase of x.
+
+You should remember the simple sequence of steps used to obtain the formula for Δy/Δx:
+
+   1.   In the given equation, let x = X1, getting an equation for Y1.
+   2.   Again in the given equation, let x = X1 + Δx, getting an equation or Y1 + Δy.
+   3.   Subtract the equation for Y1 from the equation for Y1 + Δy, obtaining an equation for Δy.
+   4.   Divide each term of the equation for Δy, by Δx. This results in the desired equation for
+        Δy/Δx.
+
+
+
+
+                                                                                                      2-11
+
+=== page 17 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+
+1.9 REVIEW OF INTEGRALS:
+A quick review of the uses of integrals:
+1.9.1 FINDING DISTANCE FROM SPEED:
+Let an object move a distance s along a straight line. Let its speed v vary as a function of time t.
+We may write the following
+
+               ds
+                        = v
+               dt
+              or ds = v dt
+       s = v dt
+As soon as we are given a formula for v as a function of t, we may proceed to integrate the right
+member of the equation, getting a formula for the distance s traveled by the object in time t. And
+when we write the value of the integral of the right member, we shall include the single required
+constant, of integration.
+
+       Example 1:
+       A falling object moved at a speed v = 32t feet per second. If the object started from rest
+       when t = 0, find the distance it fell in 4 seconds.
+
+       Applying the previous equation:
+
+              s = v dt =  32t dt = 16t2 + C
+
+       To evaluate C, note that the object started from rest; that is, the distance which it had
+       traveled when t = 0 was zero. We may then substitute s = 0, t = 0 in the equation to show
+       the conditions when the fall began:
+
+              0 = 16(0)2 + C                or C = 0
+
+       Therefore the equation becomes:
+
+              S= 16t2                feet
+
+       Substituting t = 4, the equation becomes:
+
+
+
+
+                                                                                                  2-12
+
+=== page 18 ===
+                        AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+1.9.1.1 Finding Speed from Acceleration:
+It is recalled that acceleration of an object moving along a straight path is given at any time t by:
+
+                         ds
+              a     =
+                         dt
+
+where v is the speed of the object. This equation can be written as:
+               dv = adt
+
+this equation then integrates to give:
+              v = a dt
+
+       Example 1:
+       Over a portion of its path of operation, a rod is actuated by a motor so that its acceleration
+       is 42t meters per second per second. If it starts from rest, when t = 0, what is the speed
+       when t = 0.25 second?
+
+       Applying the equation above we have:,
+              v = 42t dt = 2It2 + C meters per second
+
+       Now since v = 0         when t = 0,
+
+              0=21(0)2+C       or        C=O
+
+       Therefore
+
+              v = 21t2         meters per second
+
+       Now if we substitute where t = 0.25
+
+                  v = 21(0.25)2 = 1.31         meters per second
+
+       Example 3
+       An airplane fires a projectile vertically upward from an elevation of 4,000 feet. If the initial
+       upward speed of the projectile is 960 feet per second, and if the downward acceleration
+       (negative upward acceleration) due to gravity is 32 feet per second per second, find (a) the
+       speed when t = 20 seconds, (b) the time required for the Rise of the projectile to its greatest
+       height, (c) the greatest height attained, (d) the height after 20 seconds, (e) the time at which
+       the projectile strikes the earth, (f) the speed with which it strikes the earth. (Neglect any
+       horizontal motion due to motion of the plane.)
+
+       Applying Speed from Acceleration equation, you will obtain the following equation:
+              v = a dt = - 32  dt = - 32t + C1 feet per second
+       Now if v = 960, when t = 0 then,
+
+              960 = 32(0) + C1           or    or C=960
+
+              v = 960 - 32t                                                                      (A)
+
+
+                                                                                                  2-13
+
+=== page 19 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+
+              v = C1 = 960     feet per second
+
+       Now it we let t = 20, we can obtain the following equation.
+
+              v = 960 - 32(20) = 320 feet per second
+
+       This answers part (a) of the problem. To find the time required for the project tile to reach
+       its greatest height, we set v = dh/dt = 0 (where we use h to indicate height):
+
+              960 - 32t = 0
+              t = 30 seconds
+
+       This solves part (b). To get a formula for the height at any time, we utilize the speed
+       equation to (A) above:
+
+              h = v dt =  (960 - 32t) dt = 960t - 16t2 + C1        feet
+
+       Since h = 4,000 when t = 0,
+
+              4,000 = 960(0) - 160(0)2 + O2           or    C2 = 4,000
+
+              h = 4,000 + 960t - 16t2 feet                                                       (B)
+
+       find the greatest height attained, let t = 30 in the last equation:
+
+              hmax = 4,000 + 960(30) - 16(30)2 = 18,400 feet
+
+       This answers last part of the problem. To solve let t = 20:
+
+              h = 4,000 + 960(20) - 16(20)2 = 16,800 feet
+
+       To find the time at which the projectile strikes the earth, let the height h be made equal to
+       zero.
+
+              0 = 4,000 + 960t - 16t2
+              t2 - 60t - 250 = 0
+
+       Solving by the quadratic formula:
+
+              t = 63.91        or     -3.91 seconds
+
+       (The first of these two results is obviously the correct one.) This is the answer
+
+       To solve part (f), put t = 63.91 in (A):
+
+              v = 960 - 32(63.91) = -1,085 feet per second
+
+
+The minus sign indicates that this is the speed in a downward direction, opposite to the direction
+
+
+                                                                                                  2-14
+
+=== page 20 ===
+                        AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+originally taken as positive.
+
+       Example 4
+       A charged particle P (Figure 1-1) has a mass of m kilograms and carries a charge of q
+       coulombs. At time t = 0, the particle is injected at a horizontal speed vx into a uniform
+       vertical electric field of intensity E volts per meter. Find the equation of motion for this
+       particle.
+
+       While in the field, the particles velocity has a horizontal component vx, and a vertical
+       component vY in time t is the horizontal distance moved by the particle in time t:
+
+
+
+
+                                               Figure 1-1
+                                             Charged Particle
+
+
+               x = vxt          meters                                             (              A)
+
+
+       Simultaneously, a force of F kilograms vertically results from the action of the field, given
+       by:
+
+               F = Eq           kilograms
+
+       By Newton's second law, resulting acceleration ay of the particle in the vertical direction is
+
+                         dvY        F        Eq
+               aY =             =        =        meters per second per second
+                         dt         m        m
+
+       Rewriting this equation and integrating,
+
+
+
+
+       But when t = 0, Vy = 0, so that K1 = 0,
+
+                         Eqt
+               VY =          meters per second
+                         m
+
+This is the rate of change of vertical distance y traveled in time t. We write
+
+
+                                                                                                      2-15
+
+=== page 21 ===
+                AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+
+       dY            Eqt
+                =        meters per second
+       dt            m
+
+Multiplying by dt and integrating,
+
+
+
+
+But at time t = 0, the particle has moved zero distance vertically, making K2 = 0:
+
+                    Eqt
+       Y    =           meters                                             (B)
+                    m
+
+From (A), we substitute t = x/v:
+
+This is the desired equation.
+
+
+
+
+                                                                                     2-16
+
+=== page 22 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+
+1.10 ELECTRICAL QUANTITIES
+1.10.1 AVERAGE CURRENT:
+You know about certain electrical quantities, which are defined in terms of average rates of
+change. The average value of a current, in amperes, flowing past a point in a circuit is defined as
+the average rate of movement of charge past the point, in coulombs per second. Symbolically,
+
+                    Δq
+              Iav            Ampers
+                    Δt
+
+       Example:
+       After a circuit operates for 13 seconds, a total charge of 33 coulombs had been conducted
+       past a certain point. After the circuit operates for 35 seconds, the total charge transmitted
+       had increased to 165 coulombs. Find the average current in the circuit from t = 13 to t = 35
+       seconds.
+
+       Substituting gives:
+
+              lay = 13722 = 6 coulombs per second = 6 amperes     I
+
+1.10.2 INDUCTANCE:
+The property of a circuit called inductance can be described as the ability of a circuit to develop an
+induced emf because of a change of current in the circuit. If, in a certain circuit, current changes
+at an average rate l1i/l1t amperes per second, and if the resulting average induced, voltage is Vav
+volts, then the inductance is given by
+
+                     =        Vav
+              Ii                   henrys
+                     -       Δi/Δt
+
+       Example:
+       The current in a coil was 1.1 amperes at a certain time, which we shall call t = O. Three
+       seconds later the current had become 9.5 amperes. During this period an average voltage of
+       -42 volts was induced as a result of the current change. Find the inductance of the circuit.
+
+       Substituting gives:
+
+                          Vav              -42
+              L     =-                =-           = 15 henrys
+                         Δi/Δt             8.4/3
+
+
+
+
+                                                                                                 2-17
+
+=== page 23 ===
+                       AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+1.10.3 CURRENT IN A CAPACITOR:
+As another application of average rates, is when the voltage v across a capacitor is varied, the
+average current into the capacitor over a time interval Δt is
+
+                               Vv
+               iav = C-              amperes
+                               Δt
+
+       Example:
+       A voltage v = 200 + t2 was applied to the plates of a capacitor. What was the average current
+       into the capacitor over the interval from t = 3 to t = 5 if C = 10 microfarads?
+       A formula for b.v/b. t is obtained by the calculation
+
+               VI = 200 + tI2
+               VI + b.v = 200 + (tr + b.t)2
+               = 200 + tI2 + 2tI b.t + b.t2
+
+       Subtracting,
+
+       so
+
+       b.v = 2t, b.t + b.t2 b.v
+       - = 2t1 + b.t b.t
+
+       If t1 = 3 and b.t = 2 and if C = 10-5 farad, Formula (12) gives i.v = 10-5(6 + 2) = 8 X .10-5
+       ampere
+
+1.10.4 FINDING CHARGE FROM CURRENT:
+Since the current in a circuit at any instant is defined as:
+
+                          dq
+               i   =
+                          dt
+
+we may write
+
+               dq=idt
+
+which, when both members are integrated, becomes
+               q = i dt            coulombs
+
+when i is in amperes and t in seconds.
+
+From this we can find the total charge transmitted in a circuit by integrating the expression for the
+current in terms of time.
+
+As an application of this equation, the charge in a capacitor is:
+
+               q = Cvc              coulombs
+
+
+
+                                                                                                       2-18
+
+=== page 24 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+where C is the capacitance in farads and Vc the voltage across the capacitor terminals. Substituting
+in this equation and rearranging, we get the following:
+
+
+
+
+                                              NOTE:
+       This is the formula for the voltage across a capacitor at any given instant in time.
+
+       Example 5.
+       A 1-μ farad capacitor is charged to 67 volts. It is then connected at an instant which we shall
+       call t = 0 to a source sending a current i = t2 amperes into it. Find the voltage across the
+       capacitor when t = 0.1 second.
+
+       According to equation for the voltage across a capacitor at any instant
+
+
+
+       When t = 0, Va = 67, so that K = 67 volts. Then we can state:
+
+              VC = 3.33 X 105t3 + 67 + 400 Volts
+
+       If we let t = 0.1 second, we get:
+
+              VC = 3.33 X 105 X 10-3 + 67 = 400 volts
+
+
+
+
+                                                                                                 2-19
+
+=== page 25 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+1.10.5 FLUX OR CURRENT REQUIRED FOR A GIVEN EMF:
+When the magnetic flux head a coil of N turns is varied, produces an emf in the coil given by:
+
+
+
+
+This can be rearranged and integrated, giving
+
+
+
+If the inductance of a circuit is given, rather than number of turns, induced emf is then:
+
+                               dq
+              vind   = -L
+                               dt
+
+Integration shows that the current required to produce a given emf is
+
+
+
+       Example 6
+       The current in a 10-henry inductor when t = 0 is 2.2 amperes. What must be the current at
+       any time t after this instant for the induced emf to be Vind = 4.2t2 - t volts?
+       Using (24),
+
+
+
+
+              = - 0.1(1.4t3 - 0.5t2) + K        amperes
+
+       If i = 2.2 when t = 0, we solve for K:
+
+              2.2 = -0.1[1.4t3 - 0.5t2] + .K          or   K = 2.2 ampères
+
+       Then
+
+              i = 2.2 - 0.14t3 + 0.5t2          amperes
+
+       Similarly, when current i1 in a winding varies, the induced emf v2 in a second winding is
+       given by
+
+                                         Di1
+                      V2     = -M
+                                         dt
+
+       where M is the mutual inductance between the windings. Solving for il:
+
+
+
+
+                                                                                                   2-20
+
+=== page 26 ===
+                       AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+1.10.6 FINDING ENERGY (OR WORK) FROM POWER:
+The power in a circuit at any instant is:
+
+                       Dw
+               p   =
+                       dt
+
+where w is the energy expended. Integrating this equation gives
+
+
+
+
+This can be written dw = p dt. When this is integrated we obtain:
+
+
+
+Also, instantaneous power in a circuit can be represented variously as p = vi, p = i2r, or p = v2/r.
+These expressions can be substituted for p in the previous equation where desired. For example, if
+both the voltage and the current in a circuit are known functions of time, we can get the total
+energy used in the circuit by
+
+
+
+
+                                                                                                2-21
+
+=== page 27 ===
+                        AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+2      ADVANCED CIRCUIT ANALYSIS
+2.1 CURRENT IN A CAPACITOR:
+This section is additional details for Voltage in a capacitor. According to the formula, the charge of
+q coulombs in a capacitor of constant capacitance C farads varies with the applied capacitor
+voltage v according to the following:
+
+           q = Cv       coulombs
+
+Let v be varied, so that q also changes. Since the two members of the equation are equal, their
+rates of change with respect to time t (time), must also be equal. To find these rates we express
+the derivatives of both members of the equation. The rate of change of q we may call dq/dt. The
+rate of change of the right member is:
+
+              d                     dv
+                    (Cv) =     C
+              dt                    dt
+
+Therefore dq/dt = C dv/dt. But dq/dt is the value of the current ic in the capacitor at any instant.
+Thus:
+
+                               dv
+              ic    =     C         amperes
+                               dt
+
+Among the many consequences of this result, we note that the voltage across a capacitor CANNOT
+instantly change from one value to another.
+
+For this would mean that dv/dt must be infinite, which would require an infinite current according
+to the equation and an infinite current (i) cannot exist in a physical sense. A square wave of voltage
+is a theoretical impossibility, for example, since every circuit must be assumed to have at least a
+little capacitance.
+2.2 INDUCED VOLTAGE IN AN INDUCTOR:
+The inductance L in henrys of a coil is defined as the product of the number of turns N times the
+magnetic flux ø in Webbers passing through the coil divided by the current i in amperes required to
+produce this flux.
+That is,
+
+                          Nø
+               L    =          henrys
+                          i
+
+While this definition is perhaps not familiar to you, some calculus operations will relate it to your
+previous experience.
+
+We may rewrite the equation as
+
+               Li = Nø>
+
+Assuming that L and N are constants let the current i vary as required to produce any desired flux ø.
+We now differentiate. Taking into account the constant multipliers L and N gives:
+
+
+                                                                                                    2-1
+
+=== page 28 ===
+                       AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+                            dø
+               L   =    N
+                            dt
+
+However the right member is the negative of the expression for the voltage induced in a coil.
+Therefore we can write:
+
+                                 di
+               Vind     =   -L        volts
+                                 dt
+
+From experience we know that a coil produces a negative, or kickback, voltage proportional to the
+product of its inductance and the rate at which the current is changed.
+
+The current in a coil cannot be changed instantly from one value to another. This would require an
+infinite voltage Vind across the coil. Accordingly, a perfect square wave of current theoretically
+cannot be obtained, since every circuit must contain some inductance.
+2.3 MUTUAL INDUCTANCE:
+Let two coils be coupled together (reference Figure 2-1) so that a magnetic flux of ø2 webers links
+winding 2 as a result of the current i1 in winding L. If winding 2 has N2 turns, we can define the
+mutual inductance between the windings as:
+
+                            N2ø2
+                   M    =        henrys
+                            i1
+
+
+
+
+                                             Figure 2-1
+                                          Mutual Inductance
+
+
+
+
+                                                                                                 2-2
+
+=== page 29 ===
+                       AM 5-267- System Fundamentals – Advanced AC Circuits
+
+Rearranging the equation and differentiating we obtain:
+
+                       dø2                   di1
+                Vind            =     -M
+                       dt                    dt
+
+
+                                    di1
+                V2     =   -M             volts
+                                    dt
+
+This use of the minus sign satisfies Lenz’s law.
+
+
+
+
+                                                                              2-3
+
+=== page 30 ===
+                      AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+
+3      APPLICATIONS OF KIRCHHOFF'S LAWS:
+3.1 KIRCHHOFF'S CURRENT LAW (KCL):
+3.1.1 GENERAL:
+Kirchhoff's current law, or KCL, may be stated as follows:
+
+       KCL CAN BE STATED IN MORE THAN ONE FORM, BUT WE CHOOSE TO SAY:
+       THE SUM OF THE CURRENTS FLOWING TOWARD ANY POINT IN A CIRCUIT IS,
+       AT ANY INSTANT, EQUAL TO ZERO.
+
+Stated as an equation:
+
+
+               Σi = 0
+The Greek symbol: Σ (capital letter sigma) is the symbol of summation, and it indicates that one is
+to take the sum of all the quantities of the kind indicated by the symbol which follows Σ. We could
+read the previous equation aloud by saying that "the summation of the currents flowing toward any
+point in a circuit is zero."
+3.1.2 RC CIRCUITS:
+To illustrate KCL, reference Figure 3-1 here a battery supplies a fixed voltage V to a parallel
+combination of two resistors Rl and R2. Consider a point P in this figure. According to KCL, the sum
+of the currents flowing toward this point is zero.
+
+
+
+
+                                             Figure 3-1
+                                      KCL on Parallel Resistors
+
+In this circuit the battery current I flows toward point P but resistor currents I1 and I2 flow away
+from this point, so we consider I1 and I2 as negative currents flowing toward P. This gives
+
+
+               Σi = I – I1 - I2 = 0
+If I1 = 2 amperes and I2 = 3 amperes, we should expect, the battery current I to be 5 amperes,
+since:
+
+               5–2–3=0
+
+
+Ver. 1.0                                                                                               3-1
+
+=== page 31 ===
+                       AM 5-267- System Fundamentals – Advanced AC Circuits
+
+Now consider the circuit of Figure 3-2 with a generator “GEN” supplying a varying voltage (v) of any
+obtainable waveform. When this voltage is applied to this parallel resistor capacitor combination
+and let i represent the generator current, flowing toward point P. The current in the resistor, by
+Ohm's law, is iR = v/R at all times. The capacitor current in the circuit is
+
+                             dv
+             ic    =     C           amperes
+                             dt
+
+
+
+
+                                             Figure 3-2
+                       Kirchhoff’s First Law with AC applied to an RC Circuit
+
+Thus the equation following can be established for the circuit of Figure 2-3
+
+
+
+
+       Example:
+       In Figure 3-2 let C=10 μ fd, R = 100,000 ohms, and v = 2t3 + 100 volts. Find the current i
+       supplied by the generator when t = 10 seconds.
+
+       We find dv/dt = 6t2, which takes the value 600 volts per second when t = 10. Also, v = 2,100
+       volts when t = 10. Therefore the result is
+
+                                  2.1 X 103
+               10-5(6 X 102) +                 -I = 0
+                                      105
+
+              i = 2.7 X 10-2 ampere = 27 milliamperes
+
+
+
+
+Ver. 1.0                                                                                            3-2
+
+=== page 32 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+3.1.3 RL CIRCUITS:
+3.1.3.1 KCL:
+Figure 3-3 shows a resistance R connected in parallel with an inductance L. A generator supplies a
+current i of any physically realizable waveform. Let v represent the voltage of the generator at any
+instant. The current in the resistor is iR = v/R, while by the current in the inductance is:
+
+
+
+
+                                           Figure 3-3
+                    Kirchhoff’s Current Law with AC Applied to an RL Circuit
+
+According to Kirchhoff's current law:
+
+
+
+
+       Example 1:
+       In the circuit of Figure 3-3, assume R = 20 ohms and L = 10 henrys. If a voltage v = t3 + 25t is
+       supplied by the generator, and if i = 0 when t = 0, find i when t = 2 seconds.
+
+       v dt =  (t3 + 25t) dt = t4/4 + 25t2/2 + K.      This gives
+
+                                        T4
+             1
+            20
+                  (T2 + 25t)
+                                1
+                               10   (   4
+                                             + 12.5t2 + K    ) -I = 0
+           For convenience, let K/1O be represented by K1. Rewriting,
+
+           i == 0.025t2 + O.O5t3 + 1.25t2 + 1.25t + K1
+
+           Since i = 0 when t = 0, we get K1 = O. Letting t = 2, we have i = 8.3 amperes.
+
+If we connect a shunt capacitance C to the circuit as shown in Figure 3-3 this capacitance will take
+a current ic = C dv/dt.
+
+
+
+
+Ver. 1.0                                                                                            3-3
+
+=== page 33 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+       Example 2
+       Suppose that a capacitor C= 20 mfd, resistor R =1O K ohms, and inductor L = 100 henrys are
+       connected in parallel. If the applied emf is v = 60t2, and if i = 0 when t = 0, find i when t = 1
+       second. Since v = 60t2, we find dv/dt = 120t, and  v dt = 2Ot3 + K. By using the equation,
+
+
+
+
+       We will obtain:
+
+              2 X 10-5 (120t) + 1O-4(60t2) + 10-2 (20t3 + K) - i = 0
+
+              Let K1 = 1O-2 K. Solving the above equation for i
+
+              i = 2 X 1O-l t3 + 6 X 1O-3 t2 + 2.4 X 1O-3 t + K1
+
+              Since i = 0 when t = 0, we get K1 = 0 ampere
+
+              Setting t = 1, we find i = 0.2O84
+
+
+
+
+Ver. 1.0                                                                                             3-4
+
+=== page 34 ===
+                      AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+3.2 KIRCHHOFF'S VOLTAGE LAW (KVL):
+Kirchhoff's voltage law, or KVL, may be stated as follows:
+
+               The sum of the voltage drops around a circuit is, at any instant,
+               equal to zero.
+The equation is:
+
+
+               Σv = 0
+To illustrate, reference Figure 3-4. This circuit has a battery of voltage V supplying a current I to
+two resistors R1 and R2 in series. At the top of R1, consider the voltage drops in a clockwise
+direction around the circuit. The first voltage drop is across R1 we shall label as V1. The next
+voltage drop existing across R2 we will label as V2. We take a source voltage drop as a negative
+voltage drop if its polarity is such as to aid the current in a clockwise direction. This gives:
+
+       v = V1 + V2 - V = 0
+For instance, if V1 = 20 volts, and V2 = 50 volts, the source voltage will be 70 volts.
+
+Reference Figure 3-5, where a generator (GEN in the circuit) supplies an AC current i of any
+obtainable waveform to a circuit composed of resistance R in series with inductance L. (To simplify
+our calculations imagine R includes any resistance present in the inductor). v represents the
+generator voltage at any moment in time.
+
+
+
+
+                  Figure 3-4                                            Figure 3-5
+                KVL, DC Applied                                       KVL, AC Applied
+
+
+
+
+Ver. 1.0                                                                                                3-5
+
+=== page 35 ===
+                        AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+The voltage drop across R is, VR = Ri. This voltage drop has a polarity such that it tends to reduce
+current in the circuit. We take this as a, positive drop.
+
+Since we neglect resistance in inductor L, voltage across L is induced emf due to the rate of change
+of current, Vind = -L di/dt. This value of voltage drop across L is always L di/dt; the minus sign is a
+convention indicating that the induced emf has a polarity such as to oppose the change in current.
+We must now decide what algebraic sign should be attached to the voltage drop L di/dt so that
+actual circuit conditions will be correctly represented. Suppose current is increasing; that is di/dt is
+positive. Lenz's law and our experience with inductors tell us that induced emf reduces the
+current. As in the case of resistance R, discussed above, we consider the voltage drop across L to be
+positive. Similarly, the induced emf in L tends to aid current flow if di/dt is negative, and we call
+such an emf a negative voltage drop. Thus the voltage drop across L is positive or negative
+according as di/dt is positive or negative. Therefore we may indicate the voltage drop across L
+simply as:
+
+                         di
+               vL = L
+                         dt
+
+                                                     NOTE
+       This voltage-drop equation expresses the voltage we should have across an inductor
+       (of negligible resistance) in order to cause a prescribed current i to flow.
+
+In the circuit of Figure 3-5, the various voltage drops around the circuit and we equate their sum to
+zero:
+
+                   di
+               L         + Ri –v = 0
+                   dt
+
+       Example:
+       In the circuit of Figure 3-5 let i = t2 - 2t - 3 amperes. If L = 6 henrys, and if R = 8 ohms, what
+       must be the equation for the generator voltage v?
+
+       We find di/dt = 2t - 2 amperes per second.
+
+       or
+
+               6(2t - 2) + 8(t2 - 2t - 3) '- v = 0
+
+               v = 8t2 - 4t – 36        volts
+
+Currents and voltages in the preceding examples are neither steady DC nor sinusoidal AC in form.
+Here, too, we are working with circuits where the voltages and currents do not, in general, have
+the same waveforms. These methods allow you to work some problems not solvable by the
+impedance formulas of elementary electricity or by any ordinary applications of vector methods. In
+fact, impedance relationships appear in advanced studies as special cases of the present methods.
+Applications to more complicated circuits are treated in other texts.
+
+
+
+
+Ver. 1.0                                                                                              3-6
+
+=== page 36 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+3.2.1.1 KVL:
+Consider the circuit of Figure 3-6. If a current i is supplied at a voltage v from a generator (GEN in
+Figure 2-7) to a series RC circuit and if the sum of the voltage drops around the circuit is equal to
+zero, we get:
+
+
+
+
+                                             Figure 3-6
+                                          Series RC Circuit
+
+If an inductance L is connected in series with this circuit, the following equation applies:
+
+
+
+
+Ver. 1.0                                                                                            3-7
+
+=== page 37 ===
+                              AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+4      ELECTRIC TRANSIENTS:
+Previously, you were given certain exponential expressions as representing transient waveforms
+obtained when a voltage or current is suddenly applied, to a circuit. We now find that our calculus
+preparation allows us to derive and to study these expressions directly.
+4.1 TRANSIENTS IN RC CIRCUITS:
+First, consider the RC circuit of Figure 4-1. Upon closing the
+switch at time t = 0, we get a charging current into the
+capacitor C through the resistor R. Assume that C is initially
+discharged. KVL states that the sum of the voltage drops across
+R and C must equal the battery voltage V:
+
+                     q
+           Ri +              =V
+                     C
+
+Differentiating we have:
+
+                di            1                                                 Figure 4-1
+           R             +             i=0
+                dt            C                                            Transient RC Circuit
+
+or
+
+           di                 1
+                  =-               i
+           dt                RC
+
+The solution:
+
+       i = i(O)e-I/RC
+
+To know the initial current i(0), when t = 0, the voltage across C must be zero, since the voltage
+across a capacitor cannot change instantly from one value to another. Thus at t = 0 the entire
+battery voltage V must exist across R, making the initial current equal to V / R. The final current
+formula is then:
+
+                V
+           i             E –t/RC
+                R
+
+Thus, current resulting when a battery charges a capacitor through a resistor is a decreasing
+exponential function. This form is graphed in Figure 4-2. As a mathematical formality, it could be
+said that the capacitor theoretically never charges quite to the battery voltage, no matter how long
+we leave the circuit closed, it will always indicate some current, no matter how large we make t.
+Most physical RC circuits reach a value so small that we cannot measure it, since it becomes of the
+same order of magnitude as the random thermal movement of electrons in the circuit. For practical
+purposes the capacitor is then charged to the source voltage.
+
+It is of interest to have a simple way of expressing the" speed" of the transient wave, that is, to be
+able to express the relative length of time needed for the current to fall to some certain proportion
+of its initial value. To approach this problem, let us first assume the current of Figure 2-9 decreased
+continually at its initial rate.
+
+
+Ver. 1.0                                                                                              4-1
+
+=== page 38 ===
+                      AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+
+
+                                                 Figure 4-2
+                                              Change in Current
+
+the dotted line, instead of following the actual exponential curve. Then let us find how long it
+would take the current to decrease to zero at this rate. Differentiating the previous equation we
+get,
+
+                 di           V
+                      =-     2      e –t/RC
+                 dt          R C
+
+Letting t = 0 in this expression, we find the initial rate of change of current (Δi) to be - V /R2C. At
+this rate, the time T required for the current to drop from V/R to zero would be:
+
+                        -v/R
+                 T=                = RC Seconds
+                       -V/R2 C
+
+The time T in we call the time constant of a series RC circuit. It is numerically equal in seconds to
+the product RC (in ohms and farads, respectively'.
+
+To determine what extent the actual current drops during the time interval T. Letting t = T = RC in
+and using the original equation we get:
+
+                       V/R
+                 I=
+                        e
+
+At time T seconds the actual current drops to a value equal to 1/e times its initial value. That is,
+
+                                                  NOTE
+       The time constant of a series RC circuit is defined as the time required for a charging
+       current from a dc source to decrease to a value equal to 1/e times its initial value. The
+       time constant is numerically equal to T = RC seconds.
+
+
+
+
+Ver. 1.0                                                                                               4-2
+
+=== page 39 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+4.2 TRANSIENTS IN RLC CIRCUITS:
+4.2.1 SOLVING THE RLC EQUATION:
+In the circuit of Figure 4-3, consider the capacitor to be originally discharged and the switch to be
+closed at a time t = O. The voltages around the circuit are related by the equation
+
+
+
+
+Differentiating and dividing each term by L,
+
+
+
+
+The solution of this equation is the Equation for the RLC circuit of Figure 4-3.
+
+
+
+
+                                                Figure 4-3
+                                               RLC Circuit
+
+First we must find m1 and m2. The auxiliary equation is
+
+
+
+
+By the quadratic formula we have:
+
+
+
+
+and
+
+
+
+
+We now evaluate the arbitrary constants Kl and K2. This is done through a knowledge of the circuit
+
+Ver. 1.0                                                                                           4-3
+
+=== page 40 ===
+                      AM 5-267- System Fundamentals – Advanced AC Circuits
+
+conditions when t = 0. Since the current in the inductor and the charge in the capacitor cannot rise
+instantly from zero to some other value, we have:
+
+               i=0        when   t=0
+               i dt = 0         when t = 0
+
+These values substituted into equations derived by the quadratic formula above to give a further
+initial condition:
+
+                     di          V
+                            =            when t = 0
+                     dt          L
+
+Condition when i and t are both = 0, gives us
+
+
+
+
+                K1 = K2
+Substituting and differentiating, we have
+
+
+
+
+Letting t = 0 in and equating the result, we solve for K1:
+
+
+
+
+Substituting into the Circuit equation
+
+
+
+
+and solving for i, we have:
+
+
+
+
+or
+
+
+
+
+Ver. 1.0                                                                                           4-4
+
+=== page 41 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+4.2.2 REAL ROOTS:
+When the components of the circuit have values such that
+
+                              4L
+                   R2    >
+                              C
+
+the solutions will be real. Upon closing the switch, there is an inrush of current which begins to
+rise, then decrease as capacitor voltage approaches battery voltage. It is convenient in this case to
+write in the form
+
+
+
+
+A graph of such a current is shown in Figure 4-4. The current, after once beginning to decrease,
+never again increases but approaches zero.
+
+
+
+
+                                              Figure 4-4
+                                   In-rush Capacitor Charge Current
+
+4.2.3 DAMPED OSCILLATIONS:
+If the series RLC circuit has components such that
+
+                              4L
+                   R2    >
+                              C
+
+we can write the radical expression as
+
+
+
+
+Substituting the latter form and applying the identity
+
+              sinh jx = j sin x
+
+
+
+Ver. 1.0                                                                                           4-5
+
+=== page 42 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+Using substitution from our Math Tables Handbook from the Handbook of Chemistry and Physics in
+table of differentials, substituting we make the equation read as follows:
+
+
+
+
+This expression is the product of three factors:
+
+       1. a constant
+       2. a decreasing exponential called the damping factor
+       3. a real sinusoidal oscillation
+
+The result is a current function that approaches zero in an oscillating manner as shown in Figure 4-
+5. This type of wave (or signal if you prefer) is called a damped oscillation.
+
+
+
+
+It is of importance in describing the behavior of circuits when they are subjected to a suddenly
+applied voltage (shock excitation).
+
+
+
+
+                                           Figure 4-5
+                                        Damped Oscillation
+
+
+
+
+Ver. 1.0                                                                                           4-6
+
+=== page 43 ===
+                     AM 5-267- System Fundamentals – Advanced AC Circuits
+
+
+4.2.4 CRITICAL DAMPING
+Between the two foregoing conditions there is a somewhat hypothetical state which applies when
+
+                              4L
+                    R2   =
+                              C
+
+This condition indicates that an arbitrarily small change (in the proper direction) of the circuit
+values will make the circuit subject to damped oscillations. This borderline condition is called
+critical damping. A circuit that is subject to damped oscillations is said to have less than critical
+damping (as when applies). If damped oscillations cannot occur, as when (60) applies, the damping
+is greater than critical.
+
+The idea of damping is important in mechanical applications as well as in electrical circuits. Assume
+that a galvanometer has an equation for its pointer displacement similar to the final equation for
+Real Roots, with friction, mass, and stiffness substituted for the analogous electrical quantities of
+resistance, inductance, and the reciprocal of capacitance. (The constants of the electric circuit
+must also be considered in setting up the equation). If the damping is critical or greater, the
+pointer will rise to its final position without oscillating about the final reading. The most rapid rise
+without oscillation is obtained with exactly critical damping.
+
+
+
+
+Ver. 1.0                                                                                            4-2
+
+=== page 44 ===
+                        AM 5-267- System Fundamentals – Advanced AC Circuits
+
+                                           Appendix A
+                                       The Greek Alphabet
+The Greek alphabet is widely used to demote various constants and values within the scientific and
+technology arenas. These Greek letters are used for everything from the values of resistance and
+resistivity, through to impedance, permeance and ratios of circles and much more.
+
+There are only 24 letters in the Greek alphabet in comparison to the 26 in the widely used Latin
+script used in much of the world today. The letters in the Greek alphabet also have different
+symbols used to denote them, although the Greek alphabet does have capitals and small versions of
+each letter.
+
+
+Letter      Capital Small Used to Denote
+Alpha           Α       α     Angles, coefficients, attenuation constant, absorption factor, area
+Beta            Β       β     Angles, coefficients, phase constant
+                              Complex propagation constant (cap), specific gravity, angles, electrical
+Gamma           Γ       γ
+                              conductivity, propagation constant
+Delta           Δ       δ     Increment or decrement, determinant (cap), permittivity (cap), density, angles
+Epsilon         Ε       ε     Dielectric constant, permittivity, electric intensity
+Zeta            Ζ       ζ     Coordinates, coefficients
+Eta             Η       η     Intrinsic impedance, efficiency, surface charge density, hysteresis, coordinates
+Theta           Θ       θ     Angular phase displacement, angles, time constant, reluctance
+Iota            Ι       ι     Unit vector
+Kappa           Κ       κ     Susceptibility, coupling coefficient, thermal conductivity
+Lambda          Λ       λ     Permeance (cap), wavelength, attenuation constant
+                              Permeability, amplification factor (in valves/ vacuum tubes), prefix for the
+Mu              Μ       μ
+                              micro multiplier.
+Nu              Ν       ν     Reluctivity, frequency
+Xi              Ξ       ξ     Coordinates
+Omicron         Ο       ο
+Pi              Π       π     Universally used for 3.14159
+Rho             Ρ       ρ     Resistively, volume charge density, coordinates
+                              Summation (cap), surface charge density, complex propagation constant,
+Sigma           Σ       σ
+                              electrical conductivity, leakage coefficient, deviation
+                              Time constant, volume resistively, time-phase displacement, transmission
+Tau             Τ        τ
+                              factor, density
+Upsilon         Υ       υ
+Phi             Φ       φ     Scalar potential (cap), magnetic flux, angles
+Chi             Χ       χ     Electric susceptibility, angles
+Psi             Ψ       ψ     Dielectric flux, phase difference, coordinates, angles
+Omega           Ω       ω     Electrical resistance (cap), solid angle, angular velocity
+
+
+                                                   Note:
+          The small Greek letter in the alphabet is used except where the notation (cap) is used
+          where the capital version of the Greek letter is used.
+
+
+Ver. 0.0                                                                                                         1
+

@@ -1,0 +1,776 @@
+=== page 1 ===
+                                                                  AM 2-202
+
+
+
+
+                 BASIC ELECTRONICS
+                AC CIRCUIT ANALYSIS
+
+
+
+                             December 2011
+                                     Version 1.0
+
+
+
+
+DISTRIBUTION RESTRICTION: Approved for public release. Distribut ion is unlimited.
+
+
+
+
+              DEPARTMENT OF THE ARMY
+          MILITARY AUXILIARY RADIO SYSTEM
+         FORT HUACHUCA ARIZONA 85613-7070
+
+=== page 2 ===
+
+=== page 3 ===
+           AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+
+                This Page Intentionally Left Blank
+
+
+
+
+Ver. 1.0                                                          i
+
+=== page 4 ===
+                         AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+
+                               CHANGE PAGE
+                                          INSERT LATEST CHANGED PAGES. DISTROY SUPERSEDED
+LIST OF EFFECTIVE PAGES                   PAGES
+                                          NOTE The portion of this text effected by the changes is
+                                                  indicated by a vertical line in the outer margins of
+                                                  the page. Changes to illustrations are indicated by
+                                                  shaded or screened areas or by miniature pointing
+                                                  hands.
+
+
+     Changes of issue for original and
+     changed pages are:
+     ORIGIONAL………..0………………….
+     Version …………….1.0
+
+
+
+
+Page                 Change               Page                     Change      Page                        Change
+NO.                   No.                 NO.                       No.        No.                          No.
+Title – …………………………………….0
+1-1 – 3-6- …………………………….0
+Title – …………………………………….1
+A …………………………………………….1
+III. …………………………………………….1
+1-2, 1-3 ……………………………………. 1
+2-2, 2-3 ……………………………………. 1
+
+
+
+
+                           *Zero in this column indicates an original page
+A         Change 1                                                                                        US Army
+
+    2.      RETAIN THIS NOTICE AND INSERT BEFORE TABLE OF CONTENTS.
+    3.        Holders will verify that page changes and additions indicated above have been entered. This notice page
+    will be retained as a check sheet. This issuance, together with appended pages, is a separate publication. Each
+    notice is to be retained by the stocking points until the standard is completely revised of canceled.
+
+=== page 5 ===
+                                      AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+
+                                                       CONTENTS
+1    AC CIRCUIT ANALYSIS ................................................................................................. 1-1
+    1.1    REFERENCE ..........................................................................................................................1-1
+     1.1.1       Introduction ..................................................................................................................................... 1-1
+     1.1.2       Alternating Current ......................................................................................................................... 1-2
+     1.1.3       Frequency and Cycle ..................................................................................................................... 1-2
+     1.1.4       Resistance in AC Circuits ............................................................................................................... 1-2
+     1.1.5       Inductance in an AC Circuit ............................................................................................................ 1-2
+2    INDUCTIVE REACTANCE ............................................................................................. 2-1
+    2.1    POWER .................................................................................................................................2-2
+     2.1.1       Power Factor .................................................................................................................................. 2-2
+     2.1.2       More Cosine o ................................................................................................................................ 2-2
+    2.2    INDUCTIVE REACTANCE IN SERIES AND PARALLEL ....................................................................2-3
+3    CAPACITIVE REACTANCE ........................................................................................... 3-1
+    3.1    PARALLEL RESONANCE ..........................................................................................................3-3
+     3.1.1       Impedance of a Parallel Resonant Circuit ...................................................................................... 3-3
+     3.1.2       Resonant Frequency and Bandwidth ............................................................................................. 3-3
+
+
+
+
+Ver. 1.0                                                                                                                                                           iii
+
+=== page 6 ===
+
+=== page 7 ===
+                          AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+
+                                         PREFACE
+Improvements
+(U) Suggested corrections, or changes to this document, should be submitted through your State
+Director to the Regional Director. Any Changes will be made by the National documentation team.
+
+Distribution
+(U) Distribution is limited to the Department of Defense, U.S. Government agencies and authorized
+Army MARS members. Publication on the Internet or other public access electronic bulletin boards
+is strictly prohibited.
+
+(U) This document contains operational information. Requests from outside the U.S. Government
+for release of this publication under the Freedom of Information Act or the Foreign Military Sales
+Program must be made to:
+
+                COMMANDER, NETCOM/9th SC (A)
+                ATTN: NETC-PE
+                2133 Cushing St.
+                Fort Huachuca, AZ
+                85613-7070.
+
+
+Versions
+(U) The Versions are designated in the footer of each page if no version number is designated the
+version is considered to be 1.0 or the original issue. Documents may have pages with different
+versions designated; if so verify the versions on the “Change Page” at the beginning of each
+document.
+
+    Contributors
+This document has been produced by the Army MARS Technical Writing Team under the authority of Army
+MARS HQ, Ft Huachuca, AZ. The following individuals are subject matter experts who made significant
+contributions to this document.
+
+    William P Hand
+
+
+
+
+i                                                                                                Ver. 1.0
+
+=== page 8 ===
+     AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+
+                  This Page is Blank
+
+
+
+
+ii                                                          Ver. 1.0
+
+=== page 9 ===
+                        AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+References
+
+Allied Communications Publications (ACP):
+      ACP - 121 - Communications Instruction, General
+      ACP - 124 - Radiotelegraph Procedures
+      ACP - 125 - Radiotelephone Procedures
+      ACP - 126 - Communications Instructions – Radio Teletypewriter
+      ACP - 131 - Communications Instructions Operating Signals
+
+US Army Regulations
+      1.       AR 25-6 - Military Auxiliary Radio System (MARS) and Amateur Radio Program
+
+US Army FM/TM Manuals
+      1. FM 6-02.52 – Tactical Radio Operations
+      2. TM 5-811-3 - Electrical Design, Lightning and Static Electricity Protection
+      3. TM 5-682 - Facilities Engineering Electrical Facilities Safety
+      4. TM 5-690 - Grounding and Bonding in Command, Control, Communications, Computer, Intelligence,
+         Surveillance, and Reconnaissance (C4ISR) Facilities
+      5. TM 11-661 Electrical Fundamentals, Direct Current
+      6. TM-664 – Basic Theory and Use of Electronic Test Equipment
+
+US Army Handbooks
+      1. MIL-HDBK 1857 - Grounding, Bonding and Shielding Design Practices
+
+US Army MARS Documents
+      1. AM 2 – 200 US Army MARS Net Plan
+      2. AM 5 - xxx Basic Electronics Series
+      3. AM 5 – xxx System Fundamentals Series
+
+Commercial References
+      1. Basic Electronics, Components, Devices and Circuits; ISBN 0-02-81860-X, By William P Hand and
+         Gerald Williams Glencoe/McGraw Hill Publishing Co.
+      2. Standard Handbook for Electrical Engineers - McGraw Hill Publishing Co.
+
+
+
+
+iii                                                                                             Ver. 1.0
+
+=== page 10 ===
+                      AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+Acronyms and Abbreviations:
+
+          Abbreviations       Definition
+
+          AM                  Amplitude Modulated
+          ANCS                Alternate Net Control Station
+          APC                 Allied Communications Publication
+          AR                  Army Regulation
+          BT                  Break
+          C                   Celsius
+          CCTV                Closed Circuit Television
+          CK                  Check the count of words
+          CW                  Continuous Wave (Morse Code)
+          DoD                 Department of Defense
+          DoT                 U.S. Department of Transportation
+          DTG                 Date Time Group
+          ECOM                Emergency Communications
+          EPA                 Environmental Protection Agency
+          F                   Fahrenheit
+          FOUO                Official Use Only
+          FM                       1. Frequency modulated
+                                   2. From
+                                   3. Field Manual
+
+          GHz                 Gigahertz 1,000,000 Hertz
+          HVAC                High Voltage AC
+          HM                  Hazardous Materials ()
+          Hz                  Hertz, one cycle per second
+          KHz                 Kilohertz, 1,000 Hertz
+          L                   Length
+          LAN                 Local Area Network
+          MF                  Field Manual
+          MHz                 Megahertz, 1,000,000 Hertz
+          MIL                 Military
+          MSDS                Material Safety Data Sheets
+
+
+
+
+iv                                                                           Ver.0
+
+=== page 11 ===
+                          AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+
+1          AC CIRCUIT ANALYSIS
+1.1        REFERENCE
+Basic Electronics, Components, Devices and Circuits; ISBN 0-02-81860-X By William P Hand and
+Gerald Williams.
+1.1.1      Introduction
+Alternating current (ac) is probably the most common, and most important, available form of
+electricity. Alternating current is a current that begins at zero, rises to some set value, and then
+falls to zero again. It then reverses its direction of current flow and rises to the same set value in
+the reverse direction, and then falls to zero again. This reversal of current flow direction is in
+contrast to direct current (dc), which always maintains the same direction of flow. Standard
+alternating current can be plotted on a graph as shown in Figure 1-1. The graph shows how the
+waveform is produced by an alternating current generator as the armature (rotating part) rotates
+through 360 circular degrees for each cycle.
+
+
+
+
+                                              Figure 1-1
+                                         A Sine Wave Voltage
+
+
+
+
+Ver. 0                                                                                               1-1
+
+=== page 12 ===
+                         AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+1.1.2      Alternating Current
+As the generator armature moves through one 360 degree rotation (full circle), the generator
+voltage goes through one complete cycle, as shown in Figure 1-1. The curve displayed in the figure
+can also be described by the mathematical equation
+
+                      e = Em sin t         ( = 2Nf)
+
+where e equals the voltage, Em the maximum value of generated voltage, and ωt the angular
+velocity multiplied by the time.
+
+When a generator produces an ac voltage, the current arising from it varies in step with the
+voltage. Like the voltage, the current can be represented graphically by a sine wave and by the
+following equation:
+
+                      i = Im sin t
+
+where i equals the current, Im the maximum value of generated current, and t the angular velocity
+multiplied by the time.
+
+1.1.3      Frequency and Cycle
+While the coil in a generator rotates 360° (one complete revolution), the output voltage goes
+through one complete cycle. During one cycle, the voltage increases from zero to positive Em in one
+direction, decreases to zero, increases in the opposite direction to negative Em, and then decreases
+again to zero, The first 180° (one-half of the voltage cycle) is called the positive alternation and
+the last 180°, from 180° to 360°, is called the negative alternation. The value of the Em voltage at
+90° is called the amplitude or peak voltage. The time required for a positive and a negative
+alternation is called the period. The number of complete cycles per second is the frequency of the
+sine wave. When the angular velocity, , at which the coil rotates, is expressed in radians per
+second, the mathematical relation between  and f is given by the equation
+
+                       = 2Nf
+
+1.1.4      Resistance in AC Circuits
+Resistance is the property by which a conductor opposes the flow of current. The resistance of a
+conductor opposes alternating current in the same way that it opposes direct current.
+1.1.5      Inductance in an AC Circuit
+In the discussion of induction you learned that a coil opposes a change in the current through it by
+building up a counter voltage. This counter voltage is an induced voltage that is equal to:
+
+
+
+
+where ei is the counter voltage, L the inductance in henrys, Li the change in current, and Lt the
+change in time. The term Li / Lt is the rate of change in current with respect to time (how fast the
+current changes). Reference Figure 1-2.
+
+
+
+1-2                                                                                             Ver. 0
+
+=== page 13 ===
+                         AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+
+                                             Figure 1-2
+                                             Phase Shift
+
+In alternating current, the instantaneous value of i is
+
+                      ei = Llm cos t
+
+This is the equation for the instantaneous value of the alternating voltage. It is also the equation of
+a cosine curve, a curve that has the same shape as a sine wave curve but differs in phase from it by
+900 (I j 4 cycle). This phase difference exists because the counter voltage reaches its maximum not
+at the time of maximum current, but at the time the current is changing most rapidly; that is, at
+the time when i is zero. The counter voltage is in such a direction as to oppose the change in
+current. Hence, if i is increasing, the counter voltage will be in the opposite direction to the
+current. Figure 1-3 illustrates this condition. When i is decreasing, the direction of the voltage is
+the same as that of the current. The counter voltage (ec) lags the current (i) by 90 degrees.
+
+
+
+
+                                                   ec
+
+                                           Figure 1-3
+                         Voltage and Current Relationships in an Inductor
+
+The analogy in Figure 1-4 is: What is in the black box? By Ohm's law 10 volts will drive ½ amp of
+current through 20 ohms of resistance:
+
+
+
+
+Ver. 0                                                                                              1-3
+
+=== page 14 ===
+                         AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+
+                                            Figure 1-4
+                                        Black Box Example
+
+Because there are 10 ohms of resistance visible in the drawing, we must assume that the black box
+contains a 10 ohm resistor.
+
+There is another alternative, however. A 5 volt battery connected in opposition to the battery Bl
+makes the total potential applied across the 10 ohm resistor only 5 volts (reference Figure 1-5)
+again by Ohm's law,
+
+
+
+
+                                           Figure 1-5
+                                   The Secret of the Black Box
+
+
+
+
+1-4                                                                                            Ver. 0
+
+=== page 15 ===
+         AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+                            NOTES
+
+
+
+
+Ver. 0                                                          1-5
+
+=== page 16 ===
+
+=== page 17 ===
+                          AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+
+2           INDUCTIVE REACTANCE
+The counter voltage produced in a coil with an alternating current passing through it opposes the
+applied voltage. As in the previous analogy, opposing voltage reduces current. This apparent
+opposition to current flow in an inductor is called inductive reactance. The unit of measurement is
+the ohm. The higher the inductance value of the coil, the greater the counter voltage, and larger
+counter voltages mean higher reactances. Counter voltage is also dependent upon how fast the
+field is changing. The rate of change for alternating current is determined by frequency (frequency
+implies a cyclical change). Inductive reactance is found by using the formula,
+
+                       XL = 2NfL
+
+where XL = the inductive reactance in ohms, 2N = 6.28, L = the inductance in henrys, and f = the
+frequency in hertz.
+
+         Example 6-1
+         Problem:
+
+         Find the inductive reactance of a 10 Henry inductor at a frequency of 60 hertz (Hz):
+
+         Solution:
+
+                       XL = 2NfL
+
+                       XL = 6.28 x 60 x10 = 3768
+
+
+
+
+Ver. 0                                                                                             2-1
+
+=== page 18 ===
+                          AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+2.1        POWER
+In a dc circuit, power is equal to E x I (voltage times current). In an ac circuit, actual power is less
+than the voltage-current product, whenever there is any phase shift in the circuit. This is true
+because maximum voltage and maximum current do not occur at the same time. The maximum
+voltage-current product is never realized and thus the maximum power is not produced.
+
+The voltage-current product (E x I) is called apparent power. The true power depends upon the
+phase angle and is expressed by the formula:
+
+        true power = apparent power X cosine of the phase angle,
+        or true power = E x I cosine o
+        The cosine is simply the ratio of resistance to Impedance.
+        The cosine is a trigonometric relationship defined as:
+
+
+
+
+2.1.1      Power Factor
+The cosine of Θ (theta) is also known as power factor. It is often multiplied by 100 so that it can be
+expressed as a percentage. In the case of the previous example cosine of o was found to be 0.6.
+Multiplying by 100, power factor is 60%. This is interpreted to mean that true power is equal to 60%
+of apparent power.
+2.1.2      More Cosine o
+           1. Series Circuits Only:
+               The cosine of Θ can also be expressed as:
+
+
+
+
+           2. Parallel Circuits Only:
+               The cosine of Θ can also be expressed as:
+
+
+
+
+               where ER is the voltage across the resistor, IR is the current through it, EZ is the voltage
+               across the total impedance, and IZ is the circuit current. These quantities can also be
+               plotted on a vector diagram.
+
+If cosine values are plotted against time, the result will be a curve identical in shape to the sine
+curve, but displaced in time by 90°.
+
+
+
+
+2-2                                                                                                   Ver. 0
+
+=== page 19 ===
+                         AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+2.2        INDUCTIVE REACTANCE IN SERIES AND PARALLEL
+When inductances are connected in series and are not close enough to be in the magnetic field of
+each other, the inductances and their inductive reactances add like resistances connected in series.
+Thus, in a series circuit the sum of the inductive reactances can be expressed by the equation,
+
+
+
+
+and the sum. of the inductances by the equation,
+
+
+
+
+When inductances are connected in parallel, their inductances and the inductive reactances add by
+the sum of the reciprocals method, like resistances connected in parallel. In a parallel circuit, the
+sum of the inductive reactances is expressed by the equation,
+
+
+
+
+and the sum of the inductances, by the equation,
+
+
+
+
+When mutual coupling exists between two inductances, the equations become somewhat more
+involved. For example, in the case of two inductances, Ll and L2 with a mutual inductance of M, the
+total reactance is equal to:
+
+
+
+
+The plus or minus sign preceding X2m (mutual coupling) is a necessary part of the equation since the
+two coils may be located in such a way that the fields either aid or oppose each other. When the
+fields are aiding, X2m is preceded by the plus sign; when they are opposing, it is preceded by the
+negative sign.
+
+
+
+
+Ver. 0                                                                                            2-3
+
+=== page 20 ===
+      AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+                         NOTES
+
+
+
+
+2-4                                                          Ver. 0
+
+=== page 21 ===
+                           AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+
+3           CAPACITIVE REACTANCE
+A capacitor also exhibits an opposition to current in an ac circuit. The mechanism is similar to that
+of inductive reactance in the sense that the opposition is due to an opposing voltage instead of
+heat-producing resistance.
+
+Capacitive reactance (Xc) also produces a 90° phase shift, but in the opposite direction from the
+phase shift in an inductor. In a capacitor, the current leads the voltage by 90° where current lags by
+90° in an inductor. Figure 3-1shows a vector diagram of resistance, capacitive reactance, and
+inductive reactance.
+
+The reactance of a capacitor is also dependent upon the frequency of the ac sine wave current.
+However, capacitive reactance decreases as the frequency increases as opposed to inductive
+reactance which increases as the frequency increases.
+
+
+
+
+                                            Figure 3-1
+                    Resistance, Capacitive Reactance, and Inductive Reactance
+
+The formula for capacitive reactance is
+
+
+
+
+         Where Xc = capacitive reactance
+
+                2N= 6.28
+
+         f = the frequency in hertz (cycles per second)
+         C = capacitance in farads
+
+
+
+Ver. 0                                                                                             3-1
+
+=== page 22 ===
+                         AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+       Example 6-7
+
+       Problem: Find the capacitive reactance of a 1 μfd capacitor at 60 Hz.
+
+       Solution:
+
+
+
+
+       Therefore
+
+              Xc = 2650 Ohms
+
+If there is only capacitance in the circuit, the special forms of ac Ohms law apply.
+
+
+
+
+where I = current, E = voltage, and Xc = capacitive reactance.
+
+
+
+
+3-2                                                                                    Ver. 0
+
+=== page 23 ===
+                         AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+3.1        PARALLEL RESONANCE
+The parallel resonant circuit shown in Figure 3-2 is often called a tank circuit. The unique resonant
+condition provides energy storage in the capacitor that is exactly equal to the energy storage in the
+magnetic field of the inductor. Assuming the capacitor to be fully charged to start, the capacitor
+will discharge through the inductor storing the capacitor's stored energy in the inductor's magnetic
+field. When the capacitor is discharged, the inductor's field begins to collapse, driving its stored
+energy back into the capacitor. Thus, current will continue to circulate from inductor to capacitor
+and back again.
+
+
+
+
+                                            Figure 3-2
+                                        Resonant tank circuit
+
+If there were no losses in the circuit, the current would circulate forever. In real circuits there is
+always some resistance and this resistance gradually dissipates the energy in the form of heat. The
+smaller the resistance (in dotted lines) the faster the circulating energy is dissipated.
+
+"Q" is measured by the relationship Q= XL/ R. It can also be written as Q = Xc/R because, at
+resonance, XL = Xc. A high value of the quality Q means the energy of a tank circuit will circulate
+longer than it will with a lower value Q.
+3.1.1      Impedance of a Parallel Resonant Circuit
+Because XL cancels Xc at resonance, the impedance is simply the resistance if the resistance is in
+parallel as shown in Figure 1-8. If the resistance is in series, the impedance approaches infinity. The
+reason for this is the circulating current. The only current demanded by the parallel tank is that
+which is lost in heat by the series resistance. With a small series resistance and a large value for XL
+(and Xc), the current required to maintain the circulating current is very small. A small current
+means high impedance. A parallel tank has high impedance at resonance.
+3.1.2      Resonant Frequency and Bandwidth
+Every parallel inductor-capacitor circuit will be resonant at some frequency. When you examine
+Figure 3-3, you will see that as the frequency increases, XL increases and Xc decreases. The XC curve
+in the figure is going downward while the XL curve is going upward. The two curves must inevitably
+cross somewhere. The point at which they cross (point 0) is the resonant frequency, because at this
+point XL = Xc. The resonant frequency is designated fo.
+
+
+
+
+Ver. 0                                                                                                3-3
+
+=== page 24 ===
+                         AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+The resonant frequency can be determined for any inductor / capacitor combination by using the
+following formula:
+
+
+
+
+Where
+
+fa is the frequency of resonance 2N is the constant; 2 X 3.14159 L is the inductance in henrys C is
+the capacitance in farads
+
+Curve A in Figure 3-3 is called the resonant frequency curve, or bandwidth curve. Resonance does
+not occur at a single frequency because all real inductors have'
+
+some resistance. The more resistance there is in the circuit, the flatter and wider the curve will be.
+A narrow, tall curve results when the Q is high (Q = XLI R) and will be squat and:
+
+
+
+
+                      X and Z
+
+
+
+
+                                     FREQUENCY
+
+                                              Figure 3-3
+                                XL, Xc, and the Resonant Frequency.
+
+broad when the Q is low. The bandwidth defined as those frequencies within the cu.1 where the
+curve is above 70.7% of the ic'_ curve height.
+
+Figure 3-4 shows a high Q and a low I resonant frequency curve. Note the band of frequencies
+covered by the low Q curve is wider than that covered by the high Q tank circuit. In many
+applications, resistance is deliberately added to the circuit to make it respond to a wider band of
+frequencies. In other applications the resistance is kept small to respond to only a narrow band of
+frequencies.
+
+The bandwidth of a circuit can be found by the equation,
+
+
+Bandwidth
+
+
+
+
+3-4                                                                                             Ver. 0
+
+=== page 25 ===
+                         AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+Where bandwidth is measured at the 70.7% point on the resonance curve
+
+fa = resonant frequency
+Q = the figure of merit of the tank
+Q = XL/R, where XL is the inductive reactance at the resonant frequency, and R is the series
+resistance in the tank.
+
+
+
+
+                                   Figure 3-4 Q and bandwidth.
+
+
+
+
+Ver. 0                                                                                         3-5
+
+=== page 26 ===
+      AM 5 – 202 – Basic Electronics – AC Circuit Analysis
+
+
+
+                        NOTES:
+
+
+
+
+3-6                                                          Ver. 0
+

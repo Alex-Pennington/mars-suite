@@ -1,0 +1,2050 @@
+=== page 1 ===
+                                                                    AM 5-503
+
+
+
+
+                  BASIC SOLDERING
+                                FOR
+
+                              MARS
+
+
+
+
+                            March 2012
+
+
+DISTRIBUTION RESTRICTION:     Approved for public release. Distribut ion is unlimited.
+
+
+
+
+             DEPARTMENT OF THE ARMY
+         MILITARY AUXILIARY RADIO SYSTEM
+        FORT HUACHUCA ARIZONA 85613-7070
+
+=== page 2 ===
+                                     AM 5-503 – Basic Soldering
+
+
+
+
+This Page Intentionally Left Blank
+
+=== page 3 ===
+                                                                                               AM 5-503 – Basic Soldering
+
+
+                                              CHANGE PAGE
+                                                          INSERT LATEST CHANGED PAGES. DISTROY SUPERSEDED PAGES
+        LIST OF EFFECTIVE PAGES                   NOTE         THE PORTION OF THIS TEXT AFFECTED BY THE CHANGES IS
+                                                             INDICATED BY A VERTICAL LINE IN THE OUTER MARGINS OF THE
+                                                            PAGE. CHANGES TO ILLUSTRATIONS ARE INDICATED BY SHADED OR
+                                                                  SCREENED AREAS OR BY MINIATURE POINTING HANDS.
+
+
+
+           CHANGES OF ISSUE FOR ORIGINAL AND CHANGED
+                           PAGES ARE:
+                  ORIGIONAL………..0………………….
+
+
+
+
+  PAGE                   CHANGE              PAGE                          CHANGE       PAGE                           CHANG
+   NO.                     NO.                NO.                            NO.         NO.                            E NO.
+    TITLE – ……………………………………….0
+    1-1 – 5-34- …………………………….0
+
+
+
+
+                                     *ZERO IN THIS COLUMN INDICATES AN ORIGINAL PAGE
+    A          CHANGE 0                                                                                              US ARMY
+
+         2.        RETAIN THIS NOTICE AND INSERT BEFORE TABLE OF CONTENTS.
+         3.        Holders of this document will verify that page changes and additions indicated above have been entered.
+         This notice page will be retained as a check sheet. This issuance, together with appended pages, is a separate
+         publication. Each notice is to be retained by the stocking points until the standard is completely revised of canceled
+
+
+
+
+Ver. 1.0                                                                                                                     C
+
+=== page 4 ===
+                                                                          AM 5-503 – Basic Soldering
+
+
+
+IMPROVEMENTS
+(U) Suggested corrections, or changes to this document, should be submitted through your State
+Director to the Regional Director. Any Changes will be made by the National documentation team.
+
+DISTRIBUTION
+(U) Distribution is limited to the Department of Defense, U.S. Government agencies and authorized
+Army MARS members. Publication on the Internet or other public access electronic bulletin boards
+is strictly prohibited.
+
+(U) This document contains operational information. Requests from outside the U.S. Government for
+release of this publication under the Freedom of Information Act or the Foreign Military Sales
+Program must be made to:
+
+              COMMANDER, NETCOM/9th SC (A)
+              ATTN: NETC-PE
+              2133 Cushing St.
+              Fort Huachuca, AZ
+              85613-7070.
+
+VERSIONS
+(U) The Versions are designated in the footer of each page if no version number is designated the
+version is considered to be 1.0 or the original issue. Documents may have pages with different
+versions designated; if so verify the versions on the “Change Page” at the beginning of each
+document.
+
+CONTRIBUTORS
+This document has been produced by the Army MARS Technical Writing Team under the authority of
+Army MARS HQ, Ft Huachuca, AZ. The following individuals are subject matter experts who made
+significant contributions to this document.
+
+       • William P Hand
+
+
+
+
+Ver. 1.0                                                                                            D
+
+=== page 5 ===
+                                                                                 AM 5-503 – Basic Soldering
+
+
+DEFINITIONS
+The following definitions apply to terms used in this document.
+Article.                A unit of hardware or any portion thereof required by the contract.
+Assembly.               A functional subdivision of a component, consisting of parts or subassemblies that
+                        perform functions necessary for the operation of the component as a whole.
+                        Examples: regulator assembly, power amplifier assembly, gyro assembly, etc.
+Axial lead.             Lead wire extending from a component or module body along its longitudinal axis.
+Bifurcated (split)
+Terminal.               A terminal with a slot or split opening in which conductors are placed before
+                        soldering.
+Birdcage.               A defect in stranded wire where the strands in the stripped portion between the
+                        covering of an insulated conductor and a soldered connection (or an end-tinned lead)
+                        have separated from the normal lay of the strands.
+Blister.                Raised areas on the surface of the laminate caused by the pressure of volatile
+                        substances entrapped within the laminate.
+Blow Hole.              A cavity in the solder surface whose opening has an irregular and jagged form,
+                        without a smooth surface.
+Bridging.               A buildup of solder between components, conductors, and/or base substrate forming
+                        an undesired conductive path.
+Certification.          The act of verifying and documenting that personnel have completed required
+                        training and have demonstrated specified proficiency and have met other specified
+                        requirements.
+Circumferential
+Separation.            A crack or void in the plating extending around the entire circumference of a PTH, or
+                       in the solder fillet around the conductor, in the solder fillet around an eyelet, or at
+                       the interface between a solder fillet and a land.
+Cold Flow.             Movement of insulation (e.g. Teflon) caused by pressure.
+Cold Solder Connection A solder connection exhibiting poor wetting and a grayish, porous appearance due to
+                       insufficient heat, inadequate cleaning before to soldering, or excessive impurities in
+                       the solder.
+Component.             A functional subdivision of a system, generally a self-contained combination of
+                       assemblies performing a function necessary for the system's operation. Examples:
+                       power supply, transmitter, gyro package, etc.
+Conduction
+Soldering.             Method of soldering which employs a soldering iron for transfer of heat to the
+                       soldering area.
+Conductor.             A lead, solid or stranded, or printed wiring path serving as an electrical connection.
+Conformal Coating.     A thin electrically nonconductive protective coating that conforms to the
+                       configuration of the covered assembly.
+Connection.            An electrical termination that was soldered. A solder joint.
+Construction
+Analysis.              The process of destructively disassembling, testing, and inspecting a device for the
+                       purpose of determining conformance with applicable design, process, and
+                       workmanship requirements. This process is also known as Destructive Physical
+                       Analysis (DPA).
+Contaminant.           An impurity or foreign substance present in a material that affects one or more
+                       properties of the material. A contaminant may be either ionic or nonionic. An ionic,
+                       or polar compound, forms free ions when dissolved in water, making the water a more
+                       conductive path. A non-ionic substance does not form free ions, nor increase the
+                       water's conductivity. Ionic contaminants are usually processing residue such as flux
+                       activators, finger prints, and etching or plating salts.
+Crazing.               An internal condition occurring in the laminate base material in which the glass fibers
+                       are separated from the resin.
+Cup Terminal           A hollow, cylindrical terminal to accommodate one or more conductors.
+Delamination           A separation between plies within a base material or any planar separation within a
+                       multilayer PWB.
+Deviation.             A specific authorization, granted before the fact, to depart from a particular
+
+
+
+Ver. 1.0                                                                                                     E
+
+=== page 6 ===
+                                                                                  AM 5-503 – Basic Soldering
+
+
+                        requirement of specifications or related documents.
+Dewetting.              The condition in a soldered area in which the liquid solder has not adhered
+                        intimately, but has receded, characterized by an abrupt boundary between solder and
+                        conductor, or solder and terminal/termination area leaving irregularly shaped mounds
+                        of solder separated by areas covered with a thin solder film.
+Disturbed Solder Joint. Unsatisfactory connection resulting from relative motion between the conductor and
+                        termination during solidification of the solder.
+Dross.                  Oxide and other contaminants that form on the surface of molten solder.
+Egress.                 An opening that provides a pathway from the interior of an enclosed space.
+Encapsulating
+Compound.               An electrically nonconductive compound used to completely enclose and fill in voids
+                        between electrical components or parts.
+Excessive Solder Joint. Unsatisfactory solder connection wherein the solder obscures the configuration of the
+                        connection.
+Eyelet.                 A hollow tube inserted in a terminal or PWB to provide mechanical support for
+                        component leads or for electrical connection.
+Flatpack.               A part with two straight rows of leads (normally on 0.050 inch centers) that are
+                        parallel to the part body.
+Fillet.                 A smooth concave buildup of material between two surfaces; e.g., a fillet of solder
+                        between a conductor and a solder pad or terminal.
+Flux.                   A chemically-active compound which, when heated, removes minor surface oxidation,
+                        minimizes oxidation of the basis metal, and promotes the formation of an
+                        intermetallic layer between solder and basis metal.
+Fractured Solder Joint. A joint showing evidence of cracking, resulting from movement between the
+                        conductor and termination, after solidification of the solder.
+Haloing.                Mechanically-induced fracturing or delaminating on or below the surface of the base
+                        PWB material; it is usually exhibited by a light area around holes, other machined
+                        areas, or both.
+Hook Terminal.          A terminal formed in a hook shape.
+Insufficient Solder
+Connection.             A solder connection characterized by incomplete coverage of one or more of the
+                        metal surfaces being joined or by incomplete solder fillets.
+Interfacial Connection A conductor that connects conductive patterns between opposite sides of a PWB.
+Interlayer Connection. An electrical connection between conductive patterns in different layers of a PWB.
+Joint.                  A solder joint; a termination.
+Lifted Land.            A land that has lifted or separated from the base material, whether or not any resin is
+                        lifted with the land.
+Mission Essential
+Support Equipment.      Equipment used in a closed loop with the system, where failure of this equipment
+                        would degrade the mission or imperil personnel. This category includes items of
+                        ground support equipment whose functions are necessary to support the count down
+                        phase and those items of ground support equipment used in pre-count down phases
+                        whose problems can create a safety hazard, cause damage to flight hardware, or
+                        inability to detect a problem on the flight hardware.
+Measling.               Discrete white spots below the surface of the base material usually caused by
+                        moisture, pressure, and/or thermally induced stress.
+Nick.                            A cut or notch on a conductor.
+Nonwetting.             A condition whereby a surface has contacted molten solder, but the solder has not
+                        adhered to all of the surface; basis metal remains exposed.
+Offgassing.             The release of volatile parts from a substance when placed in a vacuum environment
+                        that may affect crew members.
+Outgassing.             The release of volatile parts from a substance when placed in a vacuum environment.
+Overheated Joint.       An unsatisfactory solder joint, characterized by rough solder surface; dull, chalky,
+                        grainy, porous or pitted.
+Pad.                    A portion of a conductive pattern used as a soldering area. Also called a land.
+Part.                   An element of a component, assembly, or subassembly that is not normally subject to
+                        further subdivision or disassembly without destruction of designed use.
+Part Lead.              The solid conductor attached to a part.
+
+Ver. 1.0                                                                                                     F
+
+=== page 7 ===
+                                                                                  AM 5-503 – Basic Soldering
+
+
+Pierced (Perforated)
+Terminal.               A terminal containing a hole through which conductors are placed before soldering.
+Pinhole.                A solder connection with a small hole penetrating from the surface of the solder to a
+                        void of indeterminate size within the solder connection.
+Pit.                    A relatively small recess in the solder surface, the bottom of which is visible from all
+                        angles of vision.
+Plated-Through-Hole.    A plated-through hole is one formed by a deposition of metal on the inside surface of
+                        a through-hole. Also known as a supported hole. The configuration is used to provide
+                        additional mechanical strength to the soldered termination or to provide an electrical
+                        interconnection on a multilayer PWB.
+Porous Solder Joint.    A joint having a grainy or gritty surface.
+Potting Compound.       An electrically nonconductive compound used to partially encapsulate or for a filler
+                        between parts, conductors, or assemblies.
+Printed Wiring
+Assembly.              The PWA consists of the PWB, components, and associated hardware and materials.
+Printed Wiring Board.  A pattern of conductors printed (screened) onto the surface of an insulating base to
+                       provide interconnection for parts.
+Radial Lead.           Lead wire extending from a component or module body along its latitudinal axis.
+Radial Split.          A crack or other separation in the flange of an eyelet or other circular connector,
+                       which extends outward from the center. Such cracking is usually the result of swaging
+                       or other setting process as the item is embraced in a printed wiring board.
+Repair.                Operations performed on a nonconforming article to place it in usable condition.
+                       Repair is distinguished from rework in that alternate processes rather than
+                       reprocessing are employed.
+Resistance Soldering. Method of soldering by passing a current between two electrodes through the area to
+                       be soldered.
+Rework.                The reprocessing of articles or material that will make it conform to drawings,
+                       specifications, and contract.
+Rosin Solder Joint.    Unsatisfactory connection that has entrapped rosin flux. This entrapment is usually
+                       due to insufficient heat or insufficient time at soldering temperature, or both, not
+                       enabling the rosin to rise to the surface of the solder. This results in insufficient
+                       bonding and/or high electrical resistance.
+Solder.                A nonferrous, fusible metallic alloy used to join metallic surfaces.
+Solderability.         The property of a surface that allows it to be wetted by a molten solder.
+Solder Connection.     An electrical/mechanical connection that employs solder for the joining of two or
+                       more metal surfaces.
+Solder Mask.           Coating material used to mask or protect selected areas of a pattern from the action
+                       of an etchant, solder, or plating.
+Solder Pad.            Termination area on a printed wiring conductor.
+Solder Spatter.        Extraneous irregular-shape solder fragments.
+Solder Spike.          A cone shaped peak or sharp point of solder usually formed by the premature cooling
+                       and solidification of solder on removal of the heat source.
+Soldering.             The process of joining clean metallic surfaces through the use of solder without
+                       direct fusion of the base metals.
+Staking Compound.      An electrically nonconductive adhesive material used for additional support after a
+                       component has been attached by mechanical or soldering process.
+Straight Pin Terminal. A round post-type smooth terminal, with no grooves.
+Straight-Through
+Termination.           A conductor termination extending through a PWB without subsequent forming of the
+                       lead.
+Stress Relief.         The formed portion of a conductor that provides sufficient length to minimize stress
+                       between terminations.
+Stud Termination.      An unbendable conductor termination extending through a PWB.
+Supplier.              In-house NASA, NASA contractors, and subtier contractors.
+Surface Mounting.      The electrical connection of components to the surface of a conductive pattern that
+                       does not utilize part holes.
+Supportive Hole.       A hole in a printed board that has its inside surface plated or otherwise reinforced.
+Terminal.              A tie point device used for making electrical connection.
+
+
+Ver. 1.0                                                                                                      G
+
+=== page 8 ===
+                                                                              AM 5-503 – Basic Soldering
+
+
+Termination.        The point at which electrical conductors are joined.
+Termination Area.   A conductive surface on a PWB used for making electrical connections (also referred
+                    to as a solder pad).
+Thermal Shunt.      A device with good heat dissipation characteristics used to conduct heat away from
+                    an article being soldered.
+Tinning.            The coating of a surface with a uniform layer of solder.
+Tubelet.            A tubular metal part. Its ends may or may not be flared.
+Turret Terminal.    A round post-type grooved stud around which conductors are fastened before
+                    soldering.
+Unsupported Hole.   A hole containing no plating or other type of conductive reinforcement.
+Via.                A PTH used as an interlayer connection, but in which there is no intention to insert a
+                    component or other reinforcing material.
+Void.               A space enclosed on all sides by the solder.
+Wave Soldering.     A process wherein PWAs are brought in contact with the surface of continuously
+                    flowing and circulating solder.
+Wetting.            Flow and adhesion of a liquid to a solid surface, characterized by smooth, even
+                    edges, and a low dihedral angle.
+Wicking.            A flow of molten solder, flux, or cleaning solution by capillary action.
+
+
+
+
+Ver. 1.0                                                                                                 H
+
+=== page 9 ===
+                                                                      AM 5-503 – Basic Soldering
+
+
+Acronyms
+The following acronyms apply to terms used in this Document.
+       ACS           American Chemical Society
+       ANSI          American National Standards Institute
+       ASTM          American Society for Testing and Materials
+       AWG           American Wire Gage
+       CFR           Code of Federal Regulation
+       CVCM          Collected Volatile Condensable Material
+       DWV           Dielectric Withstanding Voltage
+       EEE           Electrical, Electronic, and Electromechanical
+       EMI           Electromagnetic Interference
+       ESD           Electrostatic Discharge
+       ESDS          Electrostatic Discharge Sensitive
+       FEP           Fluorinated Ethylene Propylene
+       GHz           Gigahertz
+       GSFC          Goddard Space Flight Center
+       IR            Insulation Resistance
+       JPL           Jet Propulsion Laboratory
+       lm/m2         Lumens per Square Meter
+       MSDS          Material Safety Data Sheet
+       NaCl          Sodium Chloride
+       NIST          National Institute of Standards and Technology
+       OD            Outside Diameter
+       OSHA          Occupational Safety and Health Administration
+       PTH           Plated Through Hole
+       PWA           Printed Wiring Assembly
+       PWB           Printed Wiring Board
+       RF            Radio Frequency
+       RFI           Radio Frequency Interference
+       RH            Relative Humidity
+       RMS           Root Mean Squared
+       ROSE          Resistivity of Solvent Extract
+       SMT           Surface Mount Technology
+       TML           Total Mass Loss
+
+
+
+
+Ver. 1.0                                                                                       I
+
+=== page 10 ===
+                                                                    AM 5-503 – Basic Soldering
+
+
+REFERENCES
+FEDERAL
+     QQ-N-290         Nickel Plating,
+     QQ-S-571         Solder, Tin Alloy, Lead-Tin Alloy and Lead Alloy
+
+MILITARY
+
+       MIL-F-14256    Flux, Soldering, Liquid (Rosin Base)
+       MIL-I-46058    Insulating Compound, Electrical for Coating Printed Circuit Assemblies
+       MIL-P-50884    Printed Wiring, Flexible and Rigid-Flex
+       MIL-P-55110    Printed Wiring Boards`
+       MIL-S-83519    Splice, Shield Termination, Solder Style, Insulation, Heat Shrinkable,
+                      Environment Resistant; General Specification for
+       MIL-STD-202    Test Methods for Electronic and Electrical Component Parts
+       MIL-STD-275    Printed Wiring for Electronic Equipment
+       MIL-STD-1686   Electrostatic Discharge Control Program for Protection of Electronic
+                      Parts, Assemblies, and Equipment (Excluding Electrically-Initiated
+                      Explosive Devises) (Metric)
+
+
+
+
+Ver. 1.0                                                                                       J
+
+=== page 11 ===
+                                                                                     AM 5-503 – Basic Soldering
+
+
+
+
+                                              CONTENTS
+1  SCOPE ........................................................................................................1-1
+ 1.1    Purpose ................................................................................................1-1
+ 1.2    Reliable Soldered Connections.....................................................................1-1
+2 FACILITIES, EQUIPMENT, MATERIALS, AND PARTS .....................................................2-1
+ 2.1    Facility Cleanliness ..................................................................................2-1
+   2.1.1 Controlled Environment:.........................................................................2-1
+   2.1.2 Ventilation System: ...............................................................................2-1
+   2.1.3 Field Operations:..................................................................................2-2
+   2.1.4 Lighting: ............................................................................................2-2
+ 2.2    Electrostatic Discharge Requirements ............................................................2-2
+3 SOLDERING TOOLS AND EQUIPMENT .....................................................................3-1
+   3.1.1 Resistance-Type Soldering: ......................................................................3-1
+   3.1.2 Conductive-Type Irons: ..........................................................................3-1
+   3.1.3 Solder Pots: ........................................................................................3-1
+   3.1.4 Conductor Preparation Tools ....................................................................3-1
+   3.1.5 Insulation Stripping Tools: .......................................................................3-1
+   3.1.6 Holding Devices: ..................................................................................3-2
+   3.1.7 Bending Tools:.....................................................................................3-2
+   3.1.8 Conductor Cutting Tools: ........................................................................3-2
+   3.1.9 Antiwicking Tools: ................................................................................3-2
+   3.1.10    Cleaning Tools: .................................................................................3-2
+   3.1.11    Thermal Shunts: ................................................................................3-2
+ 3.2    Inspection .............................................................................................3-2
+ 3.3    Storage and Handling................................................................................3-3
+ 3.4    Material Solderability ...............................................................................3-3
+   3.4.1 Solderability: ......................................................................................3-3
+ 3.5    Solder ..................................................................................................3-3
+   3.5.1 Types and Usage: .................................................................................3-3
+   3.5.2 High Temperature: ...............................................................................3-3
+   3.5.3 Rosin Flux: .........................................................................................3-3
+ 3.6    Solvents and Cleaners ...............................................................................3-3
+ 3.7    Personnel Protection ................................................................................3-4
+ 3.8    PREPARATION FOR SOLDERING .....................................................................3-5
+   3.8.1 Insulation Removal:...............................................................................3-5
+   3.8.2 Damage to Insulation: ............................................................................3-5
+   3.8.3 Damage to Conductors: ..........................................................................3-5
+   3.8.4 Wire Lay: ...........................................................................................3-5
+   3.8.5 Tinning of Conductors: ...........................................................................3-5
+   3.8.6 Conductor Tinning Product Control: ...........................................................3-6
+ 3.9    Preparation of Printed Wiring Boards, Terminals, and Solder Cups ..........................3-6
+ 3.10 PARTS MOUNTING ....................................................................................3-7
+   3.10.1    General: .........................................................................................3-7
+   3.10.2    Stress Relief:....................................................................................3-7
+   3.10.3    Visibility of Markings:..........................................................................3-7
+   3.10.4    Glass Encased Parts:...........................................................................3-7
+   3.10.5    Hookup Wire: ...................................................................................3-7
+   3.10.6    Lead Bending and Cutting: ...................................................................3-8
+   3.10.7    Coated Parts: ...................................................................................3-8
+
+
+
+Ver. 1.0                                                                                                           i
+
+=== page 12 ===
+                                                                                     AM 5-503 – Basic Soldering
+
+
+
+   3.10.8    Splices: ..........................................................................................3-8
+   3.10.9    Mounting of Terminals:........................................................................3-8
+ 3.11 Mounting of Parts to Terminals ....................................................................3-9
+   3.11.1    Parallel Mounting: .............................................................................3-9
+   3.11.2    Lead Lengths:...................................................................................3-9
+   3.11.3    Stress Relief:....................................................................................3-9
+   3.11.4    Axial Lead Mounting: ..........................................................................3-9
+   3.11.5    Radial Lead Mounting:....................................................................... 3-10
+   3.11.6    Parts with Leads Terminating on Opposite Sides: ....................................... 3-11
+   3.11.7    Parts with Leads Terminating on the Same Side: ....................................... 3-12
+   3.11.8    Conductors Terminating on Both Sides:................................................... 3-12
+ 3.12 Boards Lead Terminations, Printed Wiring ..................................................... 3-13
+   3.12.1    Part Lead Terminations: .................................................................... 3-13
+   3.12.2    Clinched Lead Terminations: ............................................................... 3-16
+   3.12.3    Straight-Through Lead Terminations: ..................................................... 3-17
+4 ATTACHMENT OF CONDUCTORS TO TERMINALS ...................................................... 4-19
+ 4.1    General .............................................................................................. 4-19
+   4.1.1 Minimum Insulation Clearance: ............................................................... 4-19
+   4.1.2 Maximum Insulation Clearance:............................................................... 4-19
+   4.1.3 Multiple Parallel Entries: ...................................................................... 4-19
+   4.1.4 Variations: ....................................................................................... 4-19
+   4.1.5 Breakouts from Wire Bundles: ................................................................ 4-19
+   4.1.6 Mechanical Support: ............................................................................ 4-19
+   4.1.7 Stress Relief: .................................................................................... 4-19
+   4.1.8 Wrap Orientation:............................................................................... 4-19
+   4.1.9 Terminal Fill: .................................................................................... 4-20
+   4.1.10    Part Leads:.................................................................................... 4-20
+   4.1.11    Terminals:..................................................................................... 4-20
+   4.1.12    High-Voltage Lead Wrap: ................................................................... 4-20
+ 4.2    Turret and Straight Pin Terminals ............................................................... 4-21
+   4.2.1 Side Route:....................................................................................... 4-21
+   4.2.2 Bottom Route: ................................................................................... 4-22
+   4.2.3 Continuous Run Wrapping:..................................................................... 4-22
+ 4.3    Bifurcated Terminals .............................................................................. 4-23
+   4.3.1 Bottom Route: ................................................................................... 4-23
+   4.3.2 Side Route:....................................................................................... 4-23
+   4.3.3 Side and Bottom Route:........................................................................ 4-24
+   4.3.4 Continuous Run Connections: ................................................................. 4-25
+ 4.4    Hook Terminals..................................................................................... 4-26
+ 4.5    Pierced Terminals.................................................................................. 4-27
+ 4.6    Solder Cups (Connector Type) ................................................................... 4-27
+ 4.7    Solder Cups (Swaged Type)....................................................................... 4-28
+   4.7.1 Insulation Sleeving Application ............................................................... 4-29
+ 4.8    SOLDERING TO TERMINALS........................................................................ 4-30
+   4.8.1 Securing Conductors: ........................................................................... 4-30
+   4.8.2 Thermal Shunts:................................................................................. 4-30
+   4.8.3 Cooling:........................................................................................... 4-30
+ 4.9    Solder Application: ................................................................................ 4-30
+   4.9.1 Solder Coverage: ................................................................................ 4-30
+   4.9.2 Terminals:........................................................................................ 4-30
+
+
+
+Ver. 1.0                                                                                                         ii
+
+=== page 13 ===
+                                                                                    AM 5-503 – Basic Soldering
+
+
+
+   4.9.3 Cup Terminals: .................................................................................. 4-30
+   4.9.4 Wicking: .......................................................................................... 4-30
+   4.9.5 High Temperature Soldering: ................................................................. 4-30
+   4.9.6 High Voltage Termination:..................................................................... 4-30
+5 SOLDER CLEANING........................................................................................ 5-33
+   5.1.1 Interim Cleaning: ............................................................................... 5-33
+   5.1.2 Final Cleaning: .................................................................................. 5-33
+   5.1.3 Cleaning of Conformal Coated Assemblies: ................................................. 5-33
+   5.1.4 HAND SOLDERING OF PRINTED WIRING ASSEMBLIES ........................................ 5-34
+   5.1.5 Securing Conductors: ........................................................................... 5-34
+   5.1.6 Thermal Shunts:................................................................................. 5-34
+   5.1.7 Dip Soldering:.................................................................................... 5-34
+   5.1.8 Pattern Repair:.................................................................................. 5-34
+   5.1.9 Solder Rework: .................................................................................. 5-34
+   5.1.10    Cooling:........................................................................................ 5-34
+   5.1.11    High-Voltage Connections:.................................................................. 5-34
+ 5.2    Solder Application ................................................................................. 5-34
+   5.2.1 Solder Coverage: ................................................................................ 5-34
+   5.2.2 Non-Plated Through Hole, Soldering: ........................................................ 5-34
+   5.2.3 Plated-Through Hole, Soldering:.............................................................. 5-35
+   5.2.4 Interfacial Connections: ....................................................................... 5-35
+   5.2.5 Lap Terminations: .............................................................................. 5-35
+   5.2.6 Solder Cleaning:................................................................................. 5-36
+
+
+
+
+Ver. 1.0                                                                                                       iii
+
+=== page 14 ===
+                                                AM 5-503 – Basic Soldering
+
+
+
+
+           This Page Intentionally Left Blank
+
+
+
+
+Ver. 1.0                                                                iv
+
+=== page 15 ===
+                                                                           AM 5-503 – Basic Soldering
+
+
+
+
+1          SCOPE
+1.1        PURPOSE
+This publication sets forth requirements for hand to obtain reliable electrical connections. The
+prime consideration is the physical integrity of solder connections.
+
+Special requirements may exist that are not covered by or are not in conformance with the
+requirements of this publication. Engineering documentation should contain the designtail for such
+requirements.
+
+1.2        RELIABLE SOLDERED CONNECTIONS
+Reliable soldered connections result from proper design; control of tools, materials, processes, and
+work environments; use of properly trained and skilled personnel; and careful workmanship.
+
+The following design objectives should be used to ensure reliable soldered connections:
+
+    a. Stress relief should be inherent part of the design to avoid detrimental thermal and
+       mechanical stresses on solder connections.
+
+    b. Where stress relief is not used, a plated-through hole (PTH) is needed.
+
+    c. Materials selection should provide minimal thermal expansion coefficient mismatch at the
+       constraint points of the parts mounting configuration.
+
+    d. Parts mounting design requirements should allow full visual or nondestructive inspection of
+       all soldered connections.
+
+
+
+                                          CAUTION
+           •   WHEN SOLDERING ALWAYS USE EYE PROTECTION. SAFETY
+               GLASSE WILL PROFECT YOUR EYES FROM POSSIBLE
+               SPLATTERS OF MOLTEN SOLDER.
+           •   ALWAYS SOLDER WITH PLENTY OF VENTELATION. SOME
+               GASSES GIVEN OFF DURING THE SOLDERING PROCESS MAY BE
+               TOXIC.
+           •   PERSONAL PROTECTIVE EQUIPMENT SHOULD BE USED AS
+               APPROPRIATE FOR WORK BEING PERFORMED AND SHOULD
+               COMPLY WITH REQUIREMENTS OF OSHA, 29CFR.
+
+
+
+
+Ver. 1.0                                                                                           1-1
+
+=== page 16 ===
+                                                AM 5-503 – Basic Soldering
+
+
+
+
+           This Page Intentionally Left Blank
+
+
+
+
+Ver. 1.0                                                              1-2
+
+=== page 17 ===
+                                                                          AM 5-503 – Basic Soldering
+
+
+
+
+2          FACILITIES, EQUIPMENT, MATERIALS, AND PARTS
+2.1        FACILITY CLEANLINESS
+The work area should be maintained in a clean and orderly condition. Smoking, eating, and drinking
+in soldering areas and at individual work stations should not be permitted. Nonessential tools and
+materials should not be permitted either.
+Environmental Conditions
+
+2.1.1      Controlled Environment:
+The soldering area should have a controlled environment limiting entry of contamination.
+Temperature and humidity should be monitored and maintained within limits defined as shone in
+Figure 2-1. The area should also be well ventilated.
+
+
+
+
+                                         Figure 2-1
+                  Comfort Zone -- Temperature Versus Humidity Requirements
+
+
+2.1.2      Ventilation System:
+Areas used for cleaning parts, and areas where toxic or volatile vapors are generated, should have a
+ventilation system for removing air contaminants
+
+This ventilation system should comply with recommendations and guidelines of Occupational Safety
+and Health Administration (OSHA) requirements, 29CFR.
+
+
+
+
+Ver. 1.0                                                                                        2-1
+
+=== page 18 ===
+                                                                         AM 5-503 – Basic Soldering
+
+
+
+
+2.1.3      Field Operations:
+In field operations where required controlled environment conditions cannot be effectively
+achieved, special precautions should be taken to maximize quality of solder connections and
+minimize effects of uncontrolled environment on the operation being performed on the hardware.
+
+2.1.4      Lighting:
+Light intensity should be a minimum of 1077 lumens per square meter (lm/m2) (100 foot-candles)
+on the surface where soldered electrical connections are being performed, inspected, or tested.
+Supplemental lighting may be used to achieve the required lighting levels.
+
+2.2        ELECTROSTATIC DISCHARGE REQUIREMENTS
+Anyone doing soldering should implement an electrostatic discharge (ESD) Control Program in
+accordance with ANSI/ESD S20.20, Protection of Electrical and Electronic Parts, Assemblies and
+Equipment (Excluding Electrically Initiated Explosive Devices) or other approved ESD control
+procedures. All personnel who handle static-sensitive parts and assemblies should be knowledgeable
+in proper procedures and use of appropriate protective equipment to prevent ESD damage.
+Tool and Equipment Control
+
+   a. Select tools to be used in soldering and in work preparation areas appropriate to intended
+      function.
+
+   b. Clean and properly maintain all tools and equipment.
+
+   c. Prohibit unauthorized, defective, or uncelebrated tools in work area.
+
+   d. Document detailed operating procedures and maintenance schedules for tools and
+      equipment requiring calibration or set-ups. Maintain records of tool and equipment
+      calibration and functional testing.
+
+   e. Maintain records of tool calibration.
+
+Power tools used during soldering process should comply with tool requirements herein and have a
+three-wire grounded power cord. The area making contact with workspace should be grounded.
+When measured from work piece contact point to ground, resistance should not exceed 2.0 ohms
+and potential difference should not exceed 2 millivolts root mean squared (RMS) using verifiable
+methods.
+
+
+
+
+Ver. 1.0                                                                                       2-2
+
+=== page 19 ===
+                                                                          AM 5-503 – Basic Soldering
+
+
+
+
+3          Soldering Tools and Equipment
+Select tools and equipment providing a means of applying and controlling amount of heat to metals
+to be joined that is compatible with their size, shape, and thermal conductivity.
+
+                                         CAUTION
+            DO NOT USE SOLDERING GUNS ON PRINTED CIRCUIT BOARDS.
+
+3.1.1      Resistance-Type Soldering:
+Resistance-type soldering electrodes of tweezers or clamp design, with surfaces that contact items
+to be soldered, should be maintained parallel with each other and free of pits, burn marks,
+corrosion, and contamination.
+
+3.1.2      Conductive-Type Irons:
+Soldering irons should be temperature controlled type, controllable within ±5.5°C (±10°F) of
+preselected idling temperature.
+
+                                         CAUTION
+         HEAT SHOULD NOT BE APPLIED TO A SOLDERED CONNECTION, OR
+         ANY ADJACENT AREA, IN SUFFICIENT INTENSITY TO DEGRADE THE
+         PART, CONNECTION, PLATED THROUGH HOLE, OR ANY ASSOCIATED
+         INTERNAL CONNECTIONS, OR DAMAGE ADJACENT PARTS OR AREAS.
+
+
+3.1.3      Solder Pots:
+Solder pots should be capable of maintaining solder temperature at ±5.5°C (±10°F) of preselected
+temperature. Solder pots should be grounded.
+
+                                         CAUTION
+         PRETINNING AND GOLD REMOVAL OPERATIONS SHOULD BE
+         PERFORMED IN SUCH A WAY THAT IMMERSION OF PART LEADS INTO
+         THE LIQUID SOLDER DOES NOT CAUSE PART LEAD AND PACKAGE TO
+         BECOME HEATED BEYOND MAXIMUM TEMPERATURE AND TIME
+         PERMITTED BY COMPONENT SPECIFICATION.
+
+
+3.1.4      Conductor Preparation Tools
+Conductor preparation tools should be selected as follows: Insulation strippers and lead bending
+tools should not nick, ring, gouge, or scrape conductors or otherwise damage parts. In addition,
+they should not contaminate conductors or hinder solder wetting.
+
+3.1.5      Insulation Stripping Tools:
+    a.     Mechanical Strippers: Hand operated strippers should be fixed die configuration. Dies,
+           whether adjustable or fixed, should be properly maintained to assure consistently sharp
+           and even cuts without damage to wires or unstripped insulation.
+
+
+
+Ver. 1.0                                                                                           3-1
+
+=== page 20 ===
+                                                                            AM 5-503 – Basic Soldering
+
+
+
+
+   b.      Thermal Strippers: Thermal strippers used to remove insulation from stranded and solid
+           conductor wires should provide a regulated temperature required for insulation type.
+           Temperature controls should be sufficient to prevent damage to the wire or unstripped
+           insulation.
+
+3.1.6      Holding Devices:
+Tools, fixtures, and materials used to hold or restrain conductors and parts should be of a design
+that will not damage or deform the conductors, conductor insulation, or parts.
+
+3.1.7      Bending Tools:
+Tools used for conductor bending should be of a material that will not cut, nick, or otherwise
+damage solid or stranded conductors or insulation during the bending operation. Bending tools
+should be of a type that imparts no damage to the part bodies or seals. Smooth impression marks
+(base metal not exposed) resulting from bending tool holding forces should not be cause for
+rejection.
+
+3.1.8      Conductor Cutting Tools:
+Tools used to cut part leads should not cause damage to printed wiring boards (PWB's), printed
+circuitry, or part leads or bodies. Shear type cutters should be used for cutting shock-sensitive part
+leads to prevent damage.
+
+3.1.9      Antiwicking Tools:
+Antiwicking tools should be of a design that fits only a specific conductor gage size and should be
+marked with that conductor gage size.
+
+3.1.10     Cleaning Tools:
+Cleaning tools should be selected based on their ability to minimize generation of static charge.
+Typical cleaning tools include natural bristle brushes, lint-free tissue, cotton swabs, etc. Steel-wire
+brushes, knives, erasers, emery cloth, sandpaper, and other devices that produce an abrasive action
+or cause contamination should not be used.
+
+3.1.11     Thermal Shunts:
+Thermal shunts should be used to absorb heat from part leads as necessary to protect parts,
+insulating materials, and/or previously completed connections from damage during soldering
+operations.
+
+3.2        INSPECTION
+Visual inspection should be performed using magnification aids conforming to the following:
+
+   a. Magnification aids should be capable of rendering true colors, proportional dimensions, and
+      adequate resolution at the chosen magnification to perform the specified inspection.
+
+   b. The light source should provide shadow less illumination of the area being viewed.
+
+
+
+
+Ver. 1.0                                                                                             3-2
+
+=== page 21 ===
+                                                                              AM 5-503 – Basic Soldering
+
+
+
+
+3.3        STORAGE AND HANDLING
+Contact with bare hands should be avoided. When handling metal surfaces that are to be soldered
+is unavoidable, clean, lint-free gloves or finger cots should be used. Gloves and finger cots used
+should not generate electrostatic charges.
+
+Electrostatic discharge sensitive (ESDS) parts or assemblies should be stored, handled, or otherwise
+processed in accordance with stated requirements.
+
+3.4        MATERIAL SOLDERABILITY
+3.4.1      Solderability:
+All materials to be soldered should be verified as solderable prior to use.
+
+3.5        SOLDER
+3.5.1      Types and Usage:
+All solder used for tinning and connections should conform to ANSI/J-STD-006. Flux-cored solder
+should be either composition SN60 or SN63 containing flux types R or RMA, or equivalent. For all
+soldering applications where adequate subsequent cleaning is not practical, only solder containing
+flux type R should be used. Solid solders (no flux) for use in solder pots should be of the same
+composition.
+
+3.5.2      High Temperature:
+For soldering operations where connections are to be subsequently reheated, the use of high
+temperature solder alloy is permitted (e.g., SN96AG04A). Liquid Flux
+
+3.5.3      Rosin Flux:
+Flux types R, RMA, or equivalent should be used for all fluxing applications where adequate
+subsequent cleaning is not practical, only type R, or equivalent, flux should be used. Liquid flux
+used with flux-cored solder should be chemically compatible with the solder core flux and with the
+materials with which it will come in contact.
+
+3.6        SOLVENTS AND CLEANERS
+Solvents or aqueous cleaners used to remove grease, oil, dirt, flux, or other debris, should be
+selected for their ability to remove both ionic and nonionic contamination. Solvents or cleaners
+used should not degrade materials or parts being cleaned. A list of approved solvents and cleaners
+is provided in Table 2-1. Mixtures of approved solvents may be used. Solvent containers shall be
+properly labeled.
+
+                                              NOTE
+        Reference Material Safety Data Sheets (MSDS) for proper handling of solvents or
+        cleaners.
+
+
+
+
+Ver. 1.0                                                                                            3-3
+
+=== page 22 ===
+                                                                       AM 5-503 – Basic Soldering
+
+
+
+                                          Table 2-1
+                             Solvents and Cleaners Specification
+
+                        SOLVENT                           SPECIFICATION
+                    ETHYL ALCOHOL                   O-E-760, TYPES III, IV, OR V
+                  ISOPROPYL ALCOHOL                          TT-I-735
+                    METHYL ALCOHOL                      O-M-232, GRADE A
+               BUTYL ALCOHOL, SECONDARY                    ASTM-D1007
+                       CLEANERS                        SPECIFICATION/NOTE
+                         WATER                       1 MEGOHM-CM, MINIMUM
+                                                           RESISTIVITY
+
+
+
+
+                                       CAUTION:
+       CLEANERS AND SOLVENTS SHOULD NOT CARRY TO, OR DEPOSIT
+       RESIDUE ON, ELECTRICAL CONTACT SURFACES SUCH AS THOSE IN
+       SWITCHES, POTENTIOMETERS, OR CONNECTORS.
+
+
+   1. Methyl alcohol should be used only when purchased as a constituent of an already blended
+      solvent. Pure methyl alcohol should not be used alone as a solvent.
+   2. When deionized water is used, care should be exercised to ensure that proper drying is
+      accomplished immediately after its use.
+   3. Solvent and cleaning systems have the potential of removing marking information from
+      parts. Appropriate marking permanency tests should be performed as part of the evaluation
+      procedure for any solvent or cleaning system.
+
+
+
+                                       WARNING:
+       SOLVENTS USED IN SOLDERING PROCESSES CAN BE HAZARDOUS
+       AND VOLATILE. THESE MATERIALS SHOULD BE USED IN ACCORDANCE
+       WITH THE RECOMMENDATIONS AND GUIDELINES OF MANUFACTURER,
+       THE INDUSTRIAL VENTILATION MANUAL OF RECOMMENDED
+       PRACTICES, AND OSHA, 29CFR.
+
+
+
+3.7        PERSONNEL PROTECTION
+Personal protective equipment should be used as appropriate for work being performed and should
+comply with requirements of OSHA, 29CFR.
+
+
+
+
+Ver. 1.0                                                                                     3-4
+
+=== page 23 ===
+                                                                             AM 5-503 – Basic Soldering
+
+
+
+
+3.8        PREPARATION FOR SOLDERING
+Check tools daily for proper condition, operation, performance, and cleanliness.
+
+3.8.1      Insulation Removal:
+Stripping tools, used to remove conductor insulation, should be of the correct size and in correct
+adjustment and/or calibration.
+
+3.8.2      Damage to Insulation:
+After insulation removal, remaining conductor insulation should not exhibit any damage such as
+nicks, cuts, or charring. Conductors with damaged insulation should not be used. Scuffing from
+mechanical stripping or slight discoloration from thermal stripping is acceptable.
+
+3.8.3      Damage to Conductors:
+After removal of conductor insulation, conductor should not be nicked, cut, or scraped to the point
+that base metal is exposed. Part leads and other conductors that have been reduced in cross-
+section area should not be used. Smooth impression marks (base metal not exposed) resulting from
+tool holding forces should not be cause for rejection.
+
+3.8.4      Wire Lay:
+If disturbed, lay of wire strands should be restored as nearly as possible to original lay. The
+conductor should be cleaned following restoration to the original lay.
+
+3.8.5      Tinning of Conductors:
+The portion of stranded, solid conductors, or part leads that will eventually become a part of
+finished solder connection should be tinned with solder and cleaned prior to attachment. Immersion
+of conductors in a solder bath should not exceed 5 seconds. Liquid flux may be used. The flux
+should be applied so that it does not flow under the insulation except for traces carried by wicking.
+Precautions should be taken when removing flux with a cleaning solvent to prevent excess solvent
+from flowing under the conductor insulation.
+
+   a.      Hot tinning of solid conductors and part leads should not extend closer than 0.5mm
+           (0.020 inch) to part bodies, end seals, or insulation unless the part configuration and
+           mounting configuration dictate. If closer tinning is required, the part body, end seals, or
+           insulation should be inspected for damage after tinning and the results recorded.
+
+   b.      Solder pots or hand tinning with a soldering iron is the best method.
+
+   c.      Tinning solder pots should be analyzed on an established schedule, based on usage, to
+           ensure that they meet the requirements. When the solder produces a dull, frosty, or
+           granular appearance on the work, the pot should be immediately removed from use.
+
+
+
+
+Ver. 1.0                                                                                             3-5
+
+=== page 24 ===
+                                                                          AM 5-503 – Basic Soldering
+
+
+
+                                         Table 7-1
+        Solder Contaminant Levels Maximum Allowable Percent by Weight of Contaminant
+
+                               Contaminant          Percent Allowed
+                               Gold (Au)            0.20
+                               Zinc (Zn)            0.005
+                               Antimony (Sb)        0.5
+                               Arsenic (As)         0.03
+                               Silver (Ag)          0.10
+                               Gold & Copper.       0.30
+                               Copper (Cu)          0.25
+                               Cadmium (Cd).        0.005
+                               Aluminum (A1)        0.006
+                               Iron (Fe)            0.02
+                               Bismuth (Bi)         0.25
+                               Nickel (Ni)          0.01
+
+   d.      Solder pots used for tinning operations should be maintained at required temperatures
+           and monitored, as a minimum, before and after each tinning operation or 8-hour period
+           of operation.
+
+3.8.6      Conductor Tinning Product Control:
+Conductor tinning personnel should ensure that tinned surfaces exhibit 100 percent coverage. Wire
+strands should be distinguishable.
+
+3.9        PREPARATION OF PRINTED WIRING BOARDS, TERMINALS, AND
+           SOLDER CUPS
+Termination areas should have been "tinned" with hot-coated tin-lead solder or hot reflowed
+electrodeposited tin-lead solder prior to mounting parts. Final solder terminations should not be
+made to any PWB or solder cup that has not had the gold removed from the termination area.
+
+Terminals and solder cups should be examined for damage and cleaned prior to attachment of
+conductors. Terminals and solder cups should not be modified to accommodate improper conductor
+sizes.
+
+PWB's should be cleaned and demoisturized within 8 hours prior to their initial exposure to
+soldering temperatures. The PWB's may be stored for longer periods of time in a controlled
+moisture-free atmosphere. Demoisturizing may be accomplished by an oven bake at 93°C (200°F)
+±5.5°C (±10°F) for a minimum of 4 hours for a printed wiring assembly (PWA) or 2 hours for a bare
+PWB, or by a vacuum bake at a lower temperature.
+
+
+
+
+Ver. 1.0                                                                                            3-6
+
+=== page 25 ===
+                                                                             AM 5-503 – Basic Soldering
+
+
+
+
+3.10       PARTS MOUNTING
+3.10.1     General:
+Unusual environmental applications require special design measures to provide necessary
+environmental survival capability. Such measures can be established from use analysis. Engineering
+documentation should prescribe which alternative approach is selected, as well as staking
+compounds and conformal coating requirements.
+
+3.10.2     Stress Relief:
+Stress relief should be incorporated, wherever possible, into all leads and conductors terminating in
+solder connections to provide freedom of movement of part leads or conductors between points of
+constraint. Leads should not be temporarily constrained against spring-back force during solder
+solidification so that the joint is subject to residual stress. Parts should be positioned in compliance
+with best engineering documentation and mounted in accordance with requirements specified
+herein.
+            a.      Parts should be mounted so that terminations of other parts are not obscured.
+            b.      Parts having conductive cases mounted over printed conductors or which are in
+                    close proximity with other conductive materials should be separated by insulation
+                    of suitable thickness. Insulation should be accomplished so that part
+                    identification markings remain visible and legible.
+
+3.10.3     Visibility of Markings:
+Where possible, parts should be mounted in such a manner that markings pertaining to value, part
+type, etc., are visible. For parts marked in such a way that some of the marking will be hidden
+regardless of the orientation of the part, the following should be the order of precedence for which
+markings should be visible:
+
+           a.     Polarity.
+           b.     Traceability code (if applicable).
+           c.     Piece part value and type.
+
+3.10.4     Glass Encased Parts:
+Glass encased parts such as diodes, thermistors, or resistors should be covered with transparent
+resilient sleeving or other approved material when epoxy material is used for staking, conformal
+coating, or encapsulating or where damage from other sources is likely. The epoxy material should
+not be applied directly to glass.
+
+                                          CAUTION:
+         WHEN USING HEAT SHRINKABLE SLEEVING, EXTREME CARE SHOULD
+         BE TAKEN TO PREVENT PART DAMAGE DUE TO EXCESSIVE HEAT OR
+         SHRINKAGE OF THE SLEEVING.
+
+3.10.5     Hookup Wire:
+Hookup wire, solid or stranded, should be supported by a means other than solder connections or
+conformal coating if wire length exceeds 2.54cm (1 inch) . Attachment to a surface by staking with
+resin is considered adequate support.
+
+
+
+Ver. 1.0                                                                                            3-7
+
+=== page 26 ===
+                                                                           AM 5-503 – Basic Soldering
+
+
+
+3.10.6     Lead Bending and Cutting:
+   a.      During bending or cutting, part leads should be supported on body side to minimize axial
+           stress and avoid damage to seals or internal bonds. The distance from bend to end seal
+           should be approximately equal at each end of part. The minimum distance from part
+           body or seal to start of bend in a part lead should be 2 lead diameters for round leads
+           and 0.5mm (0.020 inch) for ribbon leads. The stress relief bend radius should not be less
+           than lead diameter or ribbon thickness. The direction of bend should not cause
+           identification markings on mounted part to be obscured.
+
+   b.      Part leads should be formed so that they may be installed into holes in the PWB without
+           excessive deformation that can stress the part body or end seals.
+
+   c.      All leads should be tinned and formed before mounting part.
+
+                                          CAUTION:
+         WHERE POSSIBLE, PART LEADS THAT ARE SUBJECT TO STRESS
+         CORROSION CRACKING (E.G. KOVAR LEADS), SHOULD BE PREFORMED
+         AND TRIMMED PRIOR TO TINNING.
+
+   d.      Whether formed manually or by machine, part leads should not be mounted if they show
+           evidence of nicks or deformations. Smooth impression marks (base metal not exposed)
+           resulting from tool holding forces should not be cause for rejection.
+
+   e.      Tempered leads (sometimes referred to as pins) should not be bent nor formed for
+           mounting purposes since body seals and connections internal to the part may be
+           damaged. Tempered leads or leads with a diameter of 1.27mm (0.05 inch) or more
+           should not be cut with diagonal cutters or other tools that impart shock to connections
+           internal to the part
+
+3.10.7     Coated Parts:
+Parts should be mounted so that insulating coating meniscus applied by the manufacturer on leads
+does not enter mounting hole, or soldered connection.
+
+3.10.8     Splices:
+Broken or damaged conductors, part leads, or printed wiring conductors should not be spliced.
+Part bodies should not be in contact with soldered terminations.
+
+3.10.9     Mounting of Terminals:
+3.10.9.1 General:
+Use of terminals should generally be restricted to situations where parts are expected to be
+removed and replaced, or where there are other compelling design requirements for their use.
+   1. Terminals should not be used as interface connections in non-plated through holes (PTH's).
+       Swaging of terminals should be performed in a way that does not damage the PWB.
+   2. After swaging or flaring, the rolled area or flange should be free of circumferential splits or
+       cracks, but may have a maximum of three radial splits or cracks provided that the splits or
+       cracks are separated by at least 90° and do not extend beyond the coiled or flared area of
+       the terminal
+
+
+
+Ver. 1.0                                                                                           3-8
+
+=== page 27 ===
+                                                                          AM 5-503 – Basic Soldering
+
+
+
+3.11       MOUNTING OF PARTS TO TERMINALS
+3.11.1     Parallel Mounting:
+Parts should be mounted parallel to, and in contact with, their mounting surface.
+
+3.11.2     Lead Lengths:
+The length of leads between parts and terminals should be approximately equal at both ends,
+except when special part shapes require staggering.
+
+3.11.3     Stress Relief:
+Where parts are mounted between bifurcated or any other terminal, without lead wrap, leads
+should have stress relief bends.
+
+
+                                          CAUTION
+         CARE SHOULD BE EXERCISED TO ASSURE THAT SWAGED SOLDER
+         CONNECTIONS ARE NOT MECHANICALLY STRESSED DURING PART
+         MOUNTING OPERATIONS.
+
+
+3.11.4     Axial Lead Mounting:
+Axial leaded parts should be mounted as follows:
+
+3.11.4.1 Horizontal Mount:
+Parts intended for horizontal mounting should be parallel to, and in contact with, the mounting
+surface (Reference Figure 3-2), or as specified in the engineering documentation. Slight angularity
+is permissible. When parts will be bonded, slight spacing will be acceptable.
+
+
+
+
+                                            Figure 3-2
+                                         Horizontal Mount
+
+
+
+
+Ver. 1.0                                                                                         3-9
+
+=== page 28 ===
+                                                                         AM 5-503 – Basic Soldering
+
+
+
+
+3.11.4.2 Vertical Mount:
+        a.    Plated-Through Hole: The end of the part body must be mounted with at least
+              0.5mm (0.020 inch) to a maximum of 1.27mm (0.050 inches) clearance above the PWB
+              surface or as specified on engineering documentation. The end of the part is defined
+              to include any extensions such as coating meniscus, solder seal, or weld bead
+              (reference Figure 3-3A).
+        b.    Non-Plated-Through Hole: The end of the part body may be mounted flush with the
+              PWB surface and should be terminated with an off-the-pad-lap solder joint. The part
+              should be staked on the part side of the PWB. The opposite lead should have two
+              approximate right angle bends (reference Figure 3-3B).
+
+
+
+
+                                           Figure 3-3
+                                          Vertical Mount
+
+3.11.5     Radial Lead Mounting:
+3.11.5.1 Plated-Through-Hole:
+The part body should be mounted with at least 0.5mm (0.020 inch) to a maximum of 1.27mm (0.050
+inch) and should allow inspection of the solder joint. The part body includes any extension such as
+coating meniscus, solder seal or weld bead (reference Figure 3-4A). Non-plated-through-hole: The
+part body may be mounted flush with the PWB surface and terminated with an off-the-pad lap
+solder joint.
+
+
+
+
+                                            Figure3-4
+                                       Radial Leaded Parts
+
+
+
+Ver. 1.0                                                                                      3-10
+
+=== page 29 ===
+                                                                          AM 5-503 – Basic Soldering
+
+
+
+3.11.5.2 Hole Obstruction:
+Parts should not be mounted such that they obstruct solder flow or prevent cleaning of the topside
+termination areas of PTH's (reference Figure 3-5).
+
+
+
+
+                                           Figure 3-5
+                                        Hole Obstruction
+
+3.11.6     Parts with Leads Terminating on Opposite Sides:
+Stress relief should be provided in the part lead between the part body and solder terminations.
+The lead may be terminated by clinch, straight-through, or lap configuration. (reference Figure 3-6)
+
+
+
+
+                                           Figure 3-6
+                                  Stress Relief Part Termination
+
+
+
+
+Ver. 1.0                                                                                       3-11
+
+=== page 30 ===
+                                                                         AM 5-503 – Basic Soldering
+
+
+
+
+3.11.7     Parts with Leads Terminating on the Same Side:
+Stress relief should be provided by forming the part leads at a bend angle to the PWB of not more
+than 95°nor less than 45°.
+
+
+
+
+                                            Figure 3-7
+                                           Bend Angle
+
+
+3.11.8     Conductors Terminating on Both Sides:
+Stress relief should always be provided in the part lead between the part body and solder
+termination. When a conductor is used to 2d min. 45° to 95° interconnect opposite sides of a PWB,
+stress relief or a PTH should be provided (Figure 3-8)
+
+
+
+
+                                          Figure 3-8
+                             Conductors Terminating on Both Sides
+
+
+
+
+Ver. 1.0                                                                                       3-12
+
+=== page 31 ===
+                                                                        AM 5-503 – Basic Soldering
+
+
+
+
+3.12       BOARDS LEAD TERMINATIONS, PRINTED WIRING
+3.12.1     Part Lead Terminations:
+Part leads should be of the lap, clinched, or straight-through configuration as defined by the
+engineering documentation and should be terminated in accordance with the following paragraphs.
+No more than one item, whether conductor or part lead, should be inserted in any one hole.
+
+   a. Lapped Terminations: Lapped terminations consist of both round and flat ribbon leads. It is
+      preferred that leads be seated in contact with termination area for full length of foot.
+      Separation between the foot of lead and surface of the termination area should not exceed
+      0.25mm (0.010 inches) (reference Figure 3-9).
+
+
+
+
+                                         Figure 3-9
+                               Lapped Lead Height above Board
+
+
+
+
+Ver. 1.0                                                                                     3-13
+
+=== page 32 ===
+                                                                        AM 5-503 – Basic Soldering
+
+
+
+   b. Lapped Round Leads: The round lead should overlap the solder pad a minimum of 3.5 times
+      the lead diameter to a maximum of 5.5 times the lead diameter, but in no case should the
+      length be less than 1.27mm (0.050 inch). The cut-off end of the lead should be no closer
+      than ½ the lead diameter to the edge of the solder pad. Only that portion of the lead
+      extending to the part body or to another soldered connection should be beyond the solder
+      pad (Figure 3-10A). For lapped terminations where the part body is on the same side of the
+      PWB as the termination area, a heel fillet is mandatory (Figure 3-10B).
+
+
+
+
+                                         Figure 3-10
+                                  Lapped Round Termination
+
+   c. Lapped Ribbon Leads: The ribbon lead should overlap the solder pad a minimum of 3 lead
+      widths to a maximum of 5.5 lead widths. Only that portion of the lead extending to the part
+      body or to another soldered connection should be beyond the pad. The cut-off end of the
+      lead should be a minimum of 0.25mm (0.010 inch) from the end of the pad.
+
+       One edge of the lead may be flush with the edge of the solder pad. There should be
+       sufficient area around two of the three lead edges to accommodate solder filleting
+       (reference Figure 8-11)
+
+       In instances where ribbon leads are less than 0.5mm (0.020 inch) in width, ribbon overlap
+       should be no less than 1.27mm (0.050 inch). For lapped terminations where the part body is
+       on the same side of the PWB as the termination area, a heel fillet is mandatory (Figure 3-
+       11).
+
+
+
+
+Ver. 1.0                                                                                     3-14
+
+=== page 33 ===
+                                 AM 5-503 – Basic Soldering
+
+
+
+
+               Figure 3-11
+           Lapped Ribbon Leads
+
+
+
+
+Ver. 1.0                                              3-15
+
+=== page 34 ===
+                                                                         AM 5-503 – Basic Soldering
+
+
+
+3.12.2     Clinched Lead Terminations:
+The length of the clinched portion of conductors and part leads should be at least ½ the largest
+dimension of the solder pad or 0.78mm (0.031 inch), whichever is greater. Lead overhang should
+not violate minimum electrical spacing requirements. The lead should be bent in the direction of
+the longest dimension of the solder pad. If the pad dimensions are not sufficient, the lead should
+be bent in the direction of the printed wire path (Figure 3-12). There should be sufficient solder
+pad area extending beyond the sides of the lead to accommodate solder filleting. Fully clinched
+leads are defined as leads bent between 75°and 90° from a vertical line perpendicular to the PWB
+(Figure 3-13). Non-bendable leads should not be clinched.
+
+
+
+
+                                           Figure 3-12
+                                      Clinched Termination
+
+
+
+
+                                            Figure 3-13
+                                            Lead Bend
+
+
+
+
+Ver. 1.0                                                                                       3-16
+
+=== page 35 ===
+                                                                        AM 5-503 – Basic Soldering
+
+
+
+
+3.12.3     Straight-Through Lead Terminations:
+ Part leads terminated straight through the PWB should extend a minimum of 0.5mm (0.020 inch)
+and a maximum of 2.29mm (0.090 inch) (Figure 3-14). The minimum lead length should be
+determined prior to soldering (actual measurement is not required except for referee purposes).
+Straight-through leads may be bent up to 30° from a vertical plane to retain parts during the
+soldering operation (Figure 3-15). Non-bendable leads should not be bent.
+
+
+
+
+                                          Figure 3-14
+                                 Straight-Through Termination
+
+
+
+
+                                           Figure 3-15
+                                Straight-Through Lead Retention
+
+
+
+
+Ver. 1.0                                                                                     3-17
+
+=== page 36 ===
+                                                AM 5-503 – Basic Soldering
+
+
+
+
+           This Page Intentionally Left Blank
+
+
+
+
+Ver. 1.0                                                             3-18
+
+=== page 37 ===
+                                                                          AM 5-503 – Basic Soldering
+
+
+
+
+4          ATTACHMENT OF CONDUCTORS TO TERMINALS
+4.1        GENERAL
+4.1.1      Minimum Insulation Clearance:
+Insulation should not be imbedded in the solder joint. Contour of the conductor should not be
+obscured at termination end of insulation.
+
+4.1.2      Maximum Insulation Clearance:
+Insulation clearance should be less than two wire diameters, including insulation, but in no case
+should shorting between adjacent conductors be permitted. Insulation clearance should be
+referenced from the first point of contact of the conductor to the terminal.
+
+4.1.3      Multiple Parallel Entries:
+For multiple parallel entries of conductors to a terminal, insulation clearances need not be equal.
+
+4.1.4      Variations:
+When characteristic impedance or other circuit parameters are affected, as in high-voltage circuits
+or coaxial line terminations, the insulation clearance requirements may be modified. All variations
+should be documented.
+
+4.1.5      Breakouts from Wire Bundles:
+For multiple conductors routed from a common wire bundle to equally spaced soldered terminals,
+the length of conductor ends, including bend allowance, should be uniform to prevent stress
+concentration on any one conductor.
+
+4.1.6      Mechanical Support:
+Wire bundles should be supported so solder connections are not subjected to mechanical loads.
+
+4.1.7      Stress Relief:
+Conductors should be provided with sufficient slack to preclude tension on the solder termination
+or conductor.
+
+4.1.8      Wrap Orientation:
+Conductors may be wrapped clockwise or counterclockwise on the terminal and should continue the
+curvature of the dress. The conductor should not interfere with the wrapping of other conductors
+on the terminal. The curvature of the dress should not exceed 20° from a perpendicular line from
+the last point of contact between the conductor and terminal (Figure 4-1).
+
+
+
+
+Ver. 1.0                                                                                        4-19
+
+=== page 38 ===
+                                                                           AM 5-503 – Basic Soldering
+
+
+
+
+                                             Figure 4-1
+                                          Wrap Orientation
+
+4.1.9      Terminal Fill:
+Conductors and part leads should be in full contact with the terminal. They should not be wrapped
+onto each other or extend beyond the top of the terminal.
+
+4.1.10     Part Leads:
+Part leads should not be used as terminals unless part is designed for lead to function as a terminal.
+
+4.1.11     Terminals:
+Hot dipped, tin-lead coated or hot reflowed, electrodeposited tin-lead solder terminals should be
+used. Terminals with uneven or excessive coatings on mounting surfaces should not be used as they
+may loosen in subsequent soldering operations. Terminals should be of proper size to accommodate
+the conductors. Terminals and conductors should not be modified except for high voltage
+applications.
+
+4.1.12     High-Voltage Lead Wrap:
+High-voltage lead wraps should be used.
+
+
+
+
+Ver. 1.0                                                                                         4-20
+
+=== page 39 ===
+                                                                         AM 5-503 – Basic Soldering
+
+
+
+
+4.2        TURRET AND STRAIGHT PIN TERMINALS
+4.2.1      Side Route:
+The side route should be connected as follows:
+   a. Conductor sizes larger than American Wire Gage (AWG) 26 should be wrapped a minimum of
+       1/2 (180°) to a maximum of 3/4 turn (270°) around the post (reference Figure 4-2A).
+
+   b. Conductor sizes AWG 26 and smaller should be wrapped a minimum of 1/2 turn (180°) but
+      less than one full turn (360°) around the post (reference Figure 4-2B).
+
+
+
+
+                                          Figure 4-2
+                                        Conductor Wrap
+
+   c. For turret terminals, all conductors should be confined to the guide slots (reference Figure
+      4-3A)
+
+   d. Conductors should be maintained in contact with the post for the full curvature of the wrap
+      and the conductor ends should not extend beyond the base of the terminal.
+
+   e. More than one conductor may be installed in a single slot of sufficient height, provided each
+      conductor is wrapped on the terminal post and not on another conductor.
+
+
+
+
+Ver. 1.0                                                                                       4-21
+
+=== page 40 ===
+                                                                         AM 5-503 – Basic Soldering
+
+
+
+
+4.2.2      Bottom Route:
+The conductor should enter a turret terminal from the bottom, be brought through the side slot at
+the top, and wrapped as required for side route (Figure 4-3B)
+
+
+
+
+                                           Figure 4-3
+                                         Turret Terminal
+
+4.2.3      Continuous Run Wrapping:
+If three or more terminals in a row are to be connected, a solid bus wire jumper may be continued
+from terminal to terminal as shown in Figure 4-4. The wrap to the first and last terminal of the
+series should conform to paragraph 4.2-1A or paragraph 4.2-1B depending on the conductor size.
+
+
+
+
+                                         Figure 4-4
+                          Continuous Run Wrapping--Turret Terminals
+
+
+
+
+Ver. 1.0                                                                                      4-22
+
+=== page 41 ===
+                                                                         AM 5-503 – Basic Soldering
+
+
+
+
+4.3        BIFURCATED TERMINALS
+4.3.1      Bottom Route:
+Bottom route should be connected as shown in Figure 9-5. Conductors should not extend beyond the
+diameter of the base of the terminal except where physical clearance is adequate for the intended
+environment or electrical characteristics. When more than one conductor is to be attached, it
+should be inserted at the same time but should be wrapped separately around alternate posts.
+
+
+
+
+                                        Figure 4-5
+                      Bottom Route Connections to Bifurcated Terminals
+
+4.3.2      Side Route:
+Side route should be connected as follows (Figure 4-6)
+    a. Conductor should enter the mounting slot perpendicular to posts.
+    b. A conductor may lay straight through a terminal slot provided conductor surface remains in
+       contact with terminal surface (Figure 4-6A). Where conductors are wrapped on a terminal
+       post, they should wrap a minimum of 90° and a maximum of 180° (1/4 to 1/2
+       turn).(reference Figure 4-7)
+    c. More than one conductor may be installed on a single post provided each conductor is
+       wrapped on the terminal post and not on another conductor.
+    d. When more than one conductor is connected to a terminal, the direction of bend of each
+       additional conductor should alternate (Figures 4 -6B and D).
+    e. Conductors should not extend beyond the diameter of the base of the terminal except
+       where physical clearance will not adversely affect environmental or electrical
+       characteristics
+
+
+
+
+Ver. 1.0                                                                                      4-23
+
+=== page 42 ===
+                                                                          AM 5-503 – Basic Soldering
+
+
+
+
+4.3.3      Side and Bottom Route:
+The bottom route should be installed first as shown in Figure 4-5, then the side route as shown in
+Figure 4-6, methods B, C, or D.
+
+
+
+
+                                         Figure 4-6
+                        Side Route Connections to Bifurcated Terminals
+
+
+
+
+                                            Figure4-7
+                                            Lead Wrap
+
+
+
+Ver. 1.0                                                                                        4-24
+
+=== page 43 ===
+                                                                         AM 5-503 – Basic Soldering
+
+
+
+
+4.3.4      Continuous Run Connections:
+When a series of terminals are to be connected to each other, such interconnections should be
+made with a solid wire in accordance with Figure 4-8 or Figure 4-9. The wire should be attached to
+the first and last terminal in accordance with paragraph 4.3-2.
+
+
+
+
+                                        Figure 4-8.
+                        Continuous Run Wrapping--Bifurcated Terminals
+
+
+
+
+                                       Figure 4-9.
+             Continuous Run Wrapping--Bifurcated Terminals Alternate Procedure
+
+
+
+
+Ver. 1.0                                                                                      4-25
+
+=== page 44 ===
+                                                                        AM 5-503 – Basic Soldering
+
+
+
+
+4.4        HOOK TERMINALS
+Connections to hook terminals should be as shown in Figure 4-10. The bend to attach conductors to
+hook terminals should be a minimum of 1/2 turn (180°) to a maximum of ¾ turn (270°). Protrusion
+of the conductor ends should be controlled to avoid damage to the insulation sleeving. Conductors
+should be wrapped directly to the terminal and not on other conductors. When more than one
+conductor is connected to the terminal, direction of bend of each additional conductor should
+alternate (Figure 4-10)
+
+
+
+
+                                         Figure 4-10.
+                                Connections to Hook Terminals
+
+
+
+
+Ver. 1.0                                                                                     4-26
+
+=== page 45 ===
+                                                                           AM 5-503 – Basic Soldering
+
+
+
+
+4.5        PIERCED TERMINALS
+Connections to pierced terminals should be as shown in Figure 4-11. The bend to attach conductors
+to pierced terminals should be a minimum of 1/4 turn (90°) to a maximum of ½ turn (180°).
+Protrusion of conductor ends should be controlled to avoid damage to insulation sleeving.
+
+
+
+
+                                          Figure 4-11.
+                                Connections to Pierced Terminals
+
+
+4.6        SOLDER CUPS (CONNECTOR TYPE)
+Conductors should enter the solder cup as shown in Figure 4-12. Conductors shall be bottomed in
+the cup and should be in contact with the inner wall of the cup. The maximum number of
+conductors should be limited to those that can be in contact with the full height of the inner wall
+of the cup.
+
+
+
+
+                                          Figure 4-12.
+                          Connections to Solder Cups (Connector Type)
+
+
+
+
+Ver. 1.0                                                                                         4-27
+
+=== page 46 ===
+                                                                        AM 5-503 – Basic Soldering
+
+
+
+4.7        SOLDER CUPS (SWAGED TYPE)
+Connections should be as shown in Figure 4-13. Conductors entering from the top should be in
+contact with the inner wall of the cup and should bottom in the cup or on the bottom conductor.
+
+
+
+
+                                        Figure 4-13.
+                           Connections to Swaged Type Solder Cup
+
+
+
+
+Ver. 1.0                                                                                      4-28
+
+=== page 47 ===
+                                                                         AM 5-503 – Basic Soldering
+
+
+
+
+4.7.1      Insulation Sleeving Application
+All joints needed to be covered by insulation sleeving should be inspected prior to and after
+sleeving. Heat shrinkable insulation sleeving should be used for electrical insulation, as
+appropriate. Where a part covered by insulating sleeving requires mechanical support, measures
+should be taken to ensure that the part is not free to move within sleeving. Material selection
+should be specified on the engineering documentation.
+
+Sleeving should not be pierced, split, charred, or otherwise damaged.
+
+                                         CAUTION
+        EXTREME CARE SHOULD BE TAKEN TO PREVENT DAMAGE TO THE
+        ASSEMBLY DUE TO EXCESSIVE HEAT WHILE SHRINKING THE
+        SLEEVING.
+
+
+
+
+Ver. 1.0                                                                                      4-29
+
+=== page 48 ===
+                                                                          AM 5-503 – Basic Soldering
+
+
+
+
+4.8        SOLDERING TO TERMINALS
+4.8.1      Securing Conductors:
+There should be no motion between conductors and the terminal during soldering or while solder is
+solidifying.
+
+4.8.2      Thermal Shunts:
+Thermal shunts should be used where heat during the soldering operations may degrade conductors,
+insulation, parts, or previously soldered connections.
+
+4.8.3      Cooling:
+Pressurized air should not be used to cool solder joints. Connections should be cooled at room
+temperature only.
+
+4.9        SOLDER APPLICATION:
+4.9.1      Solder Coverage:
+The molten solder should flow around the conductor and over the termination area. Solder quantity
+and filleting should be as shown in Appendix A except for high voltage connections.
+
+4.9.2      Terminals:
+A fillet of solder should be formed between the terminal and each side of the conductor except for
+cup terminals.
+
+4.9.3      Cup Terminals:
+The solder should form a fillet between conductor and cup entry slot.
+   a. The fillet should follow the contour of cup opening within limits illustrated in Appendix A
+   b. Solder along the outside surface of solder cup is permissible to the extent that it
+       approximates tinning and does not interfere with the assembly or function of the connector.
+
+4.9.4      Wicking:
+Flow (wicking) of solder along conductor is permitted. Solder should not make presence of
+individual wire strands indistinguishable.
+
+4.9.5      High Temperature Soldering:
+For soldering operations where terminals are to be subsequently reheated, the use of high
+temperature solder is permitted. High Voltage Terminations:
+
+4.9.6      High Voltage Termination:
+High-voltage connections where corona suppression is necessary all elements of connection should
+be covered by a smooth fillet and free of discontinuity or severe change in contour. This prevents
+sharp edges or other places where corona like to form.
+
+
+
+
+Ver. 1.0                                                                                         4-30
+
+=== page 49 ===
+                                     AM 5-503 – Basic Soldering
+
+
+
+
+                 Figure 4-14
+           Solder-Ball Termination
+
+
+
+
+Ver. 1.0                                                  4-31
+
+=== page 50 ===
+                                                AM 5-503 – Basic Soldering
+
+
+
+
+           This Page Intentionally Left Blank
+
+
+
+
+Ver. 1.0                                                             4-32
+
+=== page 51 ===
+                                                                           AM 5-503 – Basic Soldering
+
+
+
+
+5          Solder Cleaning
+5.1.1      Interim Cleaning:
+Residues should be removed during interim cleaning within 1/2 hour after soldering by applying an
+approved solvent as specified.
+
+Solvents should be applied in a manner that will minimize wicking of solvent under conductor
+insulation and prevent its entry into interior of parts.
+
+5.1.2      Final Cleaning:
+Mechanical means such as agitation or brushing may be used in conjunction with the solvents.
+Cleaning solvents and methods used should have no deleterious affect on the parts, connections, or
+materials being cleaned. Ultrasonic cleaning should not be used for cleaning assemblies that
+contain electronic parts. After cleaning, there should be no visible evidence of flux residue or other
+contamination when examined.
+
+5.1.3      Cleaning of Conformal Coated Assemblies:
+Conformal coated assemblies that require rework should not be submerged in cleaning solvents.
+Cleaning should be limited to the area of rework.
+
+
+
+
+Ver. 1.0                                                                                         5-33
+
+=== page 52 ===
+                                                                            AM 5-503 – Basic Soldering
+
+
+
+
+5.1.4      HAND SOLDERING OF PRINTED WIRING ASSEMBLIES
+
+5.1.5      Securing Conductors:
+There should be no relative motion between conductors, terminals, and PWB termination areas
+during solder application and solidification. Conductors should not be temporarily constrained
+against spring-back force during solder solidification that may produce residual stress in the joint.
+
+5.1.6      Thermal Shunts:
+Thermal shunts should be used when heat applied during the soldering operation may degrade
+conductors, insulation, parts, or previously soldered connections.
+
+5.1.7      Dip Soldering:
+Dip soldering of PWA's is not advised.
+
+5.1.8      Pattern Repair:
+Repair of damaged or broken conductor patterns on PWB's can be accomplished when necessary.
+Small hairline cracks can often be repaired by flowing solder over the area. Care must be taken not
+to overheat and make the circuit area delaminate from the board.
+
+For larger breaks a short piece of bare wire can be soldered over the break. When repair crosses
+other circuits or close to another trace where the repair could cause a short, utilize insulated wire
+or use shrink tubing insulation
+
+5.1.9      Solder Rework:
+Rework of soldered connections should be performed in accordance with the soldering requirements
+of this Standard.
+
+5.1.10     Cooling:
+Pressurized air should not be used to cool solder joints. Connections should be cooled at room
+temperature only.
+
+5.1.11     High-Voltage Connections:
+Where soldering of high voltage connections is required, all elements of the connection should be
+covered by a smooth fillet and free of discontinuity or severe change in contour. The use of corona
+dope can be an advantage at some points.
+
+5.2        SOLDER APPLICATION
+5.2.1      Solder Coverage:
+Molten solder should flow around the conductor and over the termination areas. Solder quantity
+and filleting should be as shown in Appendix A.
+
+5.2.2      Non-Plated Through Hole, Soldering:
+Solder fillets should be complete and as shown in Appendix A.
+
+
+
+
+Ver. 1.0                                                                                          5-34
+
+=== page 53 ===
+                                                                          AM 5-503 – Basic Soldering
+
+
+
+5.2.3      Plated-Through Hole, Soldering:
+In soldering a conductor into a PTH, heat may be applied to either or both sides of the PTH, but
+solder should only be applied to one side (all board types).
+
+On the solder application side of the PTH, the quantity of solder should meet all requirements
+established by this publication.
+
+For the connection on the PTH side opposite from the solder application, the solder quantity shall,
+as a minimum, exhibit flow-through and bonding of the lead or conductor to the solder pad; but not
+necessarily wetting out to or around the entire periphery of the solder pad. A slight recessing or
+shrinkback of the solder into the PTH below the solder pad should be acceptable, providing the
+solder has obviously wetted the lead and solder pad and the shrinkback is slight enough that it
+cannot be construed to be a solder void or blow hole
+.
+                                             NOTE:
+        When soldering pth's that have large ground plane attachments and/or large traces
+        terminating at the path, special solder procedures may be required.
+
+
+5.2.4      Interfacial Connections:
+   a. Double-Sided PWB's: Functional PTH's on double-sided PWB's require the use of filler wire for
+      support if the PWB coupon has not been evaluated by construction analysis. No dedicated
+      effort need be expended to remove solder in unused holes.
+   a. Multilayer PWB's: Multilayer PWB PTH's used as vias do not require the use of filler wire nor
+      should they be solder filled. No dedicated effort need be expended to remove solder in
+      unused holes.
+
+                                         CAUTION:
+        WHEN SOLDERING TO PTH's ON MULTILAYER PWB's, CARE SHOULD
+        BE EXERCISED TO PREVENT HEAT DAMAGE TO THE PTH AND THE
+        JUNCTION OF INTERNAL TRACES CONNECTED TO THE PTH.
+
+
+5.2.5      Lap Terminations:
+   a. A heel fillet is HIGHLY RECOMMENDED for all single surface lapped solder joints. Heel fillet
+      should be continuous between heel of lead and termination pad. Heel fillet should extend
+      beyond lower bend radius but should not extend into upper bend radius (reference Figure 5-
+      1).
+   b. Round lead lap terminations require a complete solder fillet around all sides of the lead
+      (reference Figure 5-2).
+   c. On ribbon lead lap terminations where one side of a lead is flush with edge of termination
+      pad, a fillet of solder should be present along at least two of the other three sides of the
+      lead.
+
+
+
+
+Ver. 1.0                                                                                         5-35
+
+=== page 54 ===
+                                                                         AM 5-503 – Basic Soldering
+
+
+
+
+                                            Figure 5-1,
+                                            Heel Fillet
+
+
+
+
+                                          Figure 5-2,
+                                    Round Lead Termination
+
+
+5.2.6      Solder Cleaning:
+Cleaning solder connections during and after soldering will improve conditions and also improve the
+looks of the pc board.
+
+
+
+
+Ver. 1.0                                                                                       5-36
+

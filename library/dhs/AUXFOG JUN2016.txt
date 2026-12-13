@@ -1,0 +1,3827 @@
+=== page 1 ===
+              Auxiliary
+           Communications
+ Field Operations Guide (AUXFOG)
+US Department of Homeland Security
+Office of Emergency Communications
+             Version 1.1
+
+
+
+
+ Homeland
+  Security
+             June 2016
+
+=== page 2 ===
+     DEFINITION: “Interoperability: The ability of emergency
+     responders to communicate among jurisdictions,
+     disciplines, frequency bands, and levels of government as
+     needed and as authorized. System operability is required
+     for system interoperability.” 1 Volunteer organizations such
+     as community emergency response teams and auxiliary
+     communications volunteers (e.g., amateur radio operators;
+     also called Hams) play key roles in emergency
+     communications and preparedness. Volunteer emergency
+     communications operators and groups using amateur radio
+     have been providing backup communications to event
+     planners, public safety officials, and emergency managers
+     at all levels of government for nearly 100 years. Often,
+     amateur radio services have been used when other forms
+     of communications have failed or have been disrupted.
+     Today, nearly all the States and territories have
+     incorporated some level of participation by amateur radio
+     auxiliary communication operators into their Tactical
+     Interoperable Communications Plans and Statewide
+     Communication Interoperability Plans; this allows them to
+     quickly integrate the operators into response efforts, which
+     can strengthen communications and operations during
+     incidents of any scale.
+
+
+
+
+1 National Emergency Communications Plan, 2014, pg. A-39.
+
+
+
+AUXFOG                                                              ii
+
+=== page 3 ===
+Introduction
+
+The Auxiliary Communications Field Operations Guide
+(AUXFOG) is a collection of technical reference and training
+information to aid trained volunteer Auxiliary Communications
+(AuxComm) personnel, and the agencies they serve, to
+supplement local emergency communications when AuxComm
+support is requested.
+AuxComm is an all-inclusive term used to describe the many
+organizations and personnel that provide various types of
+communications support to emergency management, public
+safety, and other government agencies.
+Auxiliary Communicators have been assisting the public safety
+community for over 100 years. These uniquely qualified
+communicators give their time and resources freely, without
+hesitation, providing auxiliary communications to NIMS/ICS
+personnel and public safety partners. Additionally, Auxiliary
+Communicators frequently provide communications support
+during planned events, community functions, and training
+exercises.
+The contents of this guide are for training and reference, and
+should support the goals of your local, county, region or state
+government officials. It should not be used in any way to
+circumvent or override those established goals. Direction for the
+use of auxiliary communications, under NIMS/ICS, will come from
+either a Communications Leader (COML) or a member of the
+public safety agency being supported.
+
+
+
+AUXFOG                                                          iii
+
+=== page 4 ===
+Auxiliary Communications (AuxComm) covers a broad range of
+systems that could potentially be used during an incident to
+include: High Frequency (HF), Very High Frequency (VHF), Ultra
+High Frequency (UHF), satellite communications (SATCOM),
+microwave, Wi-Fi, digital, video, photos, Voice over Internet
+Protocol (VoIP), and other modes.
+Trained Auxiliary Communicators are a valuable communications
+resource tool that can be used by local, county, regional, tribal or
+state agencies/organizations. We hope you will find this
+document a useful guide as you provide communications support
+to these various groups. To download copies of the AUXFOG,
+and other OEC related documents, please visit
+www.publicsafetytools.info. Please send comments, updates,
+suggestions, or corrections regarding the AUXFOG to the
+following point of contact:
+
+
+John E. Peterson
+DHS/Office of Emergency Communications
+Telecommunications Specialist
+comu@hq.dhs.gov
+
+
+
+
+AUXFOG                                                             iv
+
+=== page 5 ===
+Record of Change
+
+Change                Pages      Change       Change
+           Date
+Number               Changed       Date      Made By
+  1         2014         ii      4/8/2016   J. Peterson
+  2       4/8/2016   C5 – C11    4/8/2016   J. Peterson
+  3      5/17/2016     D-2      5/17/2016   J. Peterson
+
+
+
+
+AUXFOG                                                v
+
+=== page 6 ===
+About this Guide
+
+The purpose of the Auxiliary Communications Field Operations
+Guide (AUXFOG) is to increase efficiency in establishing
+communications during incidents, create a consistent knowledge
+base of communications channels and networks, and provide a
+helpful tool for pre-planning and communications training and
+exercises.
+This AUXFOG is the property of:
+
+  Name:
+
+  Primary Contact Phone:
+
+  Alternate Contact Phone:
+
+  E-Mail:
+
+  Call Sign:
+
+  Other
+
+
+Users adding information to this AUXFOG (e.g., telephone
+numbers for government officials, or other potentially sensitive
+information) should review their state’s public records
+requirements. If the nature of information added to the AUXFOG
+changes the handling instructions or sensitivity level of the
+document (such as “For Official Use Only”), then the appropriate
+classification should be added prior to printing or publishing.
+
+
+AUXFOG                                                             vi
+
+=== page 7 ===
+NOTES:
+
+
+
+
+AUXFOG   vii
+
+=== page 8 ===
+INTRODUCTION ....................................................................... III
+RECORD OF CHANGE ............................................................. V
+ABOUT THIS GUIDE ................................................................ VI
+1 SAFETY ............................................................................ 1-1
+   1.1 Family Safety ............................................................... 1-1
+   1.2 Personal Safety ........................................................... 1-2
+   1.3 Situational Awareness ................................................. 1-3
+   1.4 Local hazards .............................................................. 1-3
+   1.5 Power Safety ............................................................... 1-3
+   1.6 RF Safety..................................................................... 1-4
+   1.7 Equipment Safety ........................................................ 1-4
+2 AUXILIARY COMMUNICATIONS .................................... 2-1
+   2.1 Radio Service Rules and Regulations ......................... 2-1
+3 DEPLOYMENT, MOBILIZATION, AND
+  DEMOBILIZATION ........................................................... 3-1
+   3.1 Definitions .................................................................... 3-1
+   3.2 Activation Etiquette ...................................................... 3-1
+   3.3 Pre-deployment ........................................................... 3-5
+     3.3.1 Go Kit ...................................................................... 3-5
+   3.4 Mobilization .................................................................. 3-7
+   3.5 Deployment ................................................................. 3-8
+   3.6 Demobilization ............................................................. 3-8
+Appendix A Auxiliary Communications (AuxComm)
+           Point of Contact (POC) Information ............ B-1
+
+AUXFOG                                                                                    viii
+
+=== page 9 ===
+ A.1 AuxComm Contact List ................................................. B-1
+ A.2 Communications Unit Contact List ................................ B-3
+ A.3 Local EMA Contact List................................................. B-5
+ A.4 State EMA Contact List ................................................. B-7
+Appendix B Telephone Network Communications ........ B-1
+ B.1 Priority Services ............................................................ B-1
+    B.1.1 Government Emergency Telecommunications
+            Service (GETS).................................................... B-1
+    B.1.2 Wireless Priority Service (WPS) .......................... B-2
+ B.2 Text Messaging............................................................. B-3
+ B.3 NOAA Weather Radio “All Hazards” Broadcasts .......... B-7
+ B.4 Standard Time and Frequency Broadcasts .................. B-8
+Appendix C US Amateur Radio Band Plan ...................... C-1
+ C.1 Amateur Radio Emergency Frequencies ..................... C-2
+ C.2 Amateur Radio Calling Frequencies ............................ C-4
+ C.3 Amateur Radio Bands (US) ......................................... C-5
+ C.4 Band Recommendations Based on Time of Day ....... C-12
+ C.5 Amateur Radio Frequencies ...................................... C-12
+    C.5.1 VHF Amateur Radio Frequencies ..................... C-13
+    C.5.2 UHF Amateur Radio Frequencies..................... C-16
+    C.5.3 HF Amateur Radio Frequencies ....................... C-17
+    C.5.4 GMRS, MURS, FRS, Industrial/Business, etc. . C-19
+ C.6 Other Reference Frequencies.................................... C-20
+    C.6.1 VHF Low Band ................................................. C-20
+    C.6.2 VHF High Band ................................................. C-21
+    C.6.3 UHF Band ......................................................... C-22
+    C.6.4 700 MHz Band .................................................. C-23
+    C.6.5 800 MHz Band .................................................. C-32
+    C.6.6 NOAA All-Hazards Alert Radio – Event Codes. C-33
+
+AUXFOG                                                                                    ix
+
+=== page 10 ===
+      C.6.7 Aviation Frequencies (AM) ............................... C-36
+      C.6.8 Marine Frequencies .......................................... C-38
+      C.6.9 MULTI-USE RADIO SERVICE (MURS) ........... C-44
+      C.6.10 Citizens Band (CB) Frequencies ...................... C-44
+      C.6.11 Common Business Frequency Table................ C-45
+      C.6.12 Railroad Frequencies ....................................... C-46
+      C.6.13 Search and Rescue (SAR) Frequencies .......... C-47
+      C.6.14 Emergency Support Functions ......................... C-48
+Appendix D Field Expedient Antennas ............................ D-1
+  D.1 Field Expedient Antennas ............................................ D-1
+     D.1.1 Ground Plane Antennas (VHF/UHF) .................. D-1
+     D.1.2 Coaxial Sleeve Antennas (VHF) ......................... D-4
+     D.1.3 Dipole Antennas (HF) ......................................... D-6
+  D.2 Emergency Center of Activity Frequencies for
+      Amateur Radio ............................................................. D-8
+Appendix E Connectors ..................................................... E-1
+  E.1 RJ-45 Wiring ................................................................. E-1
+  E.2 RS-232 Connectors (DB9 and DB25) ........................... E-2
+  E.3 RF Connectors .............................................................. E-3
+Appendix F Cable Properties ............................................ F-1
+Appendix G Coded Squelch Systems .............................. G-1
+  G.1 Continuous Tone Coded Squelch System (CTCSS)
+      Tones and Codes ........................................................ G-1
+  G.2 Digital Coded Squelch (DCS) Codes ........................... G-3
+  G.3 Network Access Codes (NAC) ..................................... G-4
+Appendix H GMRS/FRS ..................................................... H-1
+  H.1 General Mobile Radio Service (GMRS) ....................... H-1
+
+AUXFOG                                                                                     x
+
+=== page 11 ===
+      H.1.1 Licensing ............................................................ H-1
+      H.1.2 Channels ............................................................ H-2
+Appendix I          Incident Command System (ICS) .................. I-1
+  I.1 Basic ICS Organization .................................................. I-1
+     I.1.1 ICS Organizational Chart ...................................... I-1
+     I.1.2 Incident Command System – Basic Organization I-3
+     I.1.3 Expanded ICS Organization ................................. I-4
+     I.1.4 Logistics Section Communications Unit ............... I-5
+     I.1.5 Communications Unit Organizational Structure .... I-6
+     I.1.6 ICS Position Titles ................................................ I-7
+  I.2 Communications Unit Position Descriptions .................. I-8
+     I.2.1 Auxiliary Communications .................................... I-8
+     I.2.2 Communications Unit Leader (COML).................. I-8
+     I.2.3 Incident Communications Center Manager (INCM)I-9
+     I.2.4 Radio Operator (RADO) ....................................... I-9
+     I.2.5 Incident Communications Technician (COMT) ..... I-9
+     I.2.6 Technical Specialist (THSP) ................................. I-9
+  I.3 External Support to the Communications Unit ............. I-10
+     I.3.1 Communications Coordinator (COMC) ............... I-10
+  I.4 ICS Roles and Responsibilities .................................... I-11
+  I.5 ICS Forms .................................................................... I-13
+     I.5.1 ICS Form 205 ..................................................... I-17
+     I.5.2 ICS Form 205A ................................................... I-18
+     I.5.3 ICS Form 213 ..................................................... I-19
+     I.5.4 ICS Form 214 ..................................................... I-20
+     I.5.5 ICS Form 217A ................................................... I-21
+Appendix J Standard Phonetic Alphabet and its
+           Equivalents..................................................... J-1
+Appendix K AUXFOG URL/Website Listing .................... K-1
+
+AUXFOG                                                                                   xi
+
+=== page 12 ===
+Appendix L Glossary and Terms ...................................... L-1
+
+NOTES:
+
+
+
+
+AUXFOG                                                                 xii
+
+=== page 13 ===
+1     Safety
+1.1       Family Safety
+Your number one concern in safety is the protection of you,
+your family and your property. Taking action on this just after
+being activated is too late. Depending on the nature of the
+incident or your deployment schedule, you may be required
+to respond directly to your assignment and not have an
+opportunity to go home first. You need to plan for your family
+and property’s safety now, before an event occurs. A basic
+checklist of items is listed below, but you should add
+additional items based on your personal circumstances:
+           Does your entire family have at least three days of
+            non-refrigerated food and bottled water to sustain
+            them?
+           Do you have a medical kit that is easily accessible
+            to your family?
+           Do you have fully functioning fire extinguishers in
+            the house?
+           Does your family have a method of escape out of
+            the immediate area?
+           Does your family have maps indicating their
+            primary and alternate escape routes?
+           Does your family have an alternate place to go if
+            necessary? This may be another family member’s
+            house or a designated meeting point. Are alternate
+            phone numbers written down and in your
+            wallet/purse? (Note: cell phones/texting and
+            regular phones may be down. Do you have an
+            alternate way of communicating?)
+           Designate a family member or other person outside
+            the affected area to serve as the primary point of
+            contact for all family members to call. Consider
+            using the Red Cross “Safe and Well” resource
+            located at www.redcross.org/safeandwell
+
+AUXFOG                                                       1-1
+
+=== page 14 ===
+           Do you have copies of your valuable documents
+            packaged and ready to quickly take with you?
+            Items such as marriage license, mortgage
+            paperwork, deeds, insurance paperwork, any wills,
+            a listing of bank and credit card contacts along with
+            account numbers?
+           Do you have access to additional cash? ATMs will
+            likely be down, and banks closed, during a major
+            event.
+           Do you have sufficient fuel?
+1.2       Personal Safety
+Upon arrival at your assigned deployment location, go to the
+designated check-in point and report to the COML, EOC
+Manager, or other point of contact. If deploying as a single
+resource, identify the Safety Officer or Medical Unit Leader,
+and obtain location of emergency medical support resources.
+If deploying as part of a team, ask your leader for details on
+emergency medical support. Also consider these items:
+           Prepare for health issues
+           Have sufficient supply of medications
+           Environmental concerns
+           Best routes for access, departure, or rapid
+            evacuation/escape to/from your deployment
+            location
+           Bring plenty of water and drink it
+           Fatigue leads to inattention and accidents. Take
+            short breaks
+           If Fire/EMS are on-scene, note their locations
+Include your medications in your “Go Kit” along with a list of
+your medical conditions and required medications. Make your
+Team Leader/Safety Officer aware of these along with any
+limitations in the ability to carry out assignments.
+
+
+
+AUXFOG                                                         1-2
+
+=== page 15 ===
+1.3       Situational Awareness
+           Be sure that you know exactly where you are going
+            for your assignment.
+           If you are going to an unfamiliar site, be sure you
+            can locate it on your map, GPS, or other resource
+            prior to departure. Field operations often occur at
+            sites with esoteric names that do not appear on a
+            map.
+           During a deployment, if you encounter a problem or
+            emergency situation, it may be necessary to
+            request assistance from public safety via your radio
+            network. Know where you are located.
+           Locate exits and escape routes and mark them.
+1.4       Local hazards
+           Survey the local area
+           Locate any existing power or overhead wires
+           Identify potential hazardous materials (HAZMAT)
+           Wildlife (snakes, scorpions, etc.)
+           Make sure wires/cables are secured/taped-down
+            either underfoot or above 8 ft. elevation, use
+            flagging/caution tape or cones to clearly mark
+            hazards
+           Guy wires marked with tape and glow-sticks
+           Look for trip and fall hazards
+           Ad-hoc power distribution.
+           Water hazards
+           Vehicle traffic
+1.5       Power Safety
+           Inspect everything
+           Isolate/mark generators and power sources with
+            hazard tape
+           Use GFI protected circuits
+           Verify safety ground connections
+
+AUXFOG                                                        1-3
+
+=== page 16 ===
+           Check/test before you touch or attach anything
+           Verify every connection before you energize the
+            circuit
+1.6       RF Safety
+           HF – Antenna should be at least 50 feet away from
+            humans and radio equipment. More separation
+            may be required to reduce Radio Frequency
+            Interference (RFI)
+           Use minimum necessary RF power for effective
+            communications
+           Keep antenna elements away from personnel and
+            elevated beyond finger/touch range
+           Mark/flag antennas and feedlines
+1.7       Equipment Safety
+           Generators should always be used outside, in well-
+            ventilated areas away from all doors, windows, and
+            vent openings
+           Locate fuel away from personnel, tents/buildings
+            and vehicles
+           Place fire extinguisher at a location between the
+            area of operations and the primary power source
+           DO NOT refuel a running or hot generator
+           Have a second person standing-by during refueling
+            operations
+           Route all power cables/cords safely and away from
+            pathways, identify with visible markers, flags, etc.
+           DO NOT locate antennas near overhead wires
+           When installing HF antennas watch for people,
+            animals, vehicles
+           If using ballistic means (slingshot, bow,
+            compressed air gun, etc.) for installing HF
+            antennas, consider any hazards that you might
+            create
+
+
+AUXFOG                                                        1-4
+
+=== page 17 ===
+2     Auxiliary Communications
+2.1        Radio Service Rules and Regulations
+Auxiliary communicators are required to obtain and maintain
+current licenses to operate on frequencies in the applicable radio
+services (e.g., Amateur Radio Service, Personal Radio Services,
+Private Land Mobile Radio Service, etc.). Auxiliary
+communicators must comply with the rules and regulations
+applicable to the specific radio service where they will be
+operating. An exception that allows operating outside of normal
+licensing requirements in cases of imminent threat to life or
+property is clearly defined in the rules and regulations.
+Some forms of auxiliary communications require licensing from
+the FCC (or, for U.S. Government stations, authorization from the
+NTIA), others are licensed by rule, and some are unlicensed.
+Auxiliary communications personnel are expected to be familiar
+and comply with the applicable rules, regulations, and restrictions
+pertaining to the use of various forms of auxiliary
+communications.
+This AUXFOG contains listings of frequencies used by several
+different radio service users and agencies. These listings are for
+reference purposes only. Prior to operating on any radio
+frequency, proper licensing and/or authorization must first be
+obtained. The FCC and NTIA documents described in this
+section contain all relevant rules, policies, and procedures for
+operating on any radio frequency
+Rules and regulations can be found in the following documents:
+      1.     Non-Federal Users:
+             a. Title 47 of the Code of Federal Regulations (CFR)
+                 which contains the Federal Communications
+                 Commission (FCC) rules and regulations
+
+
+
+AUXFOG                                                           2-1
+
+=== page 18 ===
+          b.  http://www.ecfr.gov/cgi-bin/text-
+              idx?c=ecfr&tpl=/ecfrbrowse/Title47/47cfrv5_02.tpl
+     2.   Federal Users:
+          a. National Telecommunications and Information
+              Administration (NTIA) Manual of Regulations and
+              Procedures for Federal Radio Frequency
+              Management
+          b. http://www.ntia.doc.gov/files/ntia/publications/redb
+              ook/2012-05/Manual_2012.pdf
+For reference purposes, the following parts of Title 47 CFR
+contain all rules and regulations for the listed radio services:
+     Part 80: Maritime Services
+     Part 87: Aviation Services
+     Part 90: Private Land Mobile Radio Services
+     Part 95: Personal Radio Services (includes GMRS, FRS,
+              CB, and MURS)
+     Part 97: Amateur Radio Service
+Due to the size and extensive volume of information contained in
+these documents, the websites above are also provided for your
+reference in the appendices of this field operations guide. As an
+auxiliary communicator, it is your responsibility to become
+knowledgeable of these documents, and to adhere to the
+requirements they contain.
+NOTES:
+
+
+
+
+AUXFOG                                                             2-2
+
+=== page 19 ===
+3      Deployment, Mobilization, and Demobilization
+3.1      Definitions
+      Demobilization    The orderly, safe, and efficient return of
+                        an incident resource to its original
+                        location and status.
+      Deployment        To move strategically into a position
+                        ready for use.
+      Mobilization      The process and procedures used by all
+                        organizations (local, state, and federal)
+                        for activating, assembling, and
+                        transporting resources that have been
+                        requested to respond to or support an
+                        incident
+3.2      Activation Etiquette
+Over the years, emergency managers have sometimes been
+reluctant to use volunteers within their area of operations for a
+variety of reasons. It may stem from a situation that happened
+years, or maybe decades prior, and they haven’t forgotten about
+it. It is important to be sensitive to the needs of the organizations
+and personnel you hope to support. It can take a very long time
+to develop an effective working relationship with emergency
+management or other public safety officials. The items below are
+listed in no particular order, and are provided to assist with
+relationship building efforts.
+        1. Activation and deployment of AuxComm resources
+             must be requested and authorized by public safety,
+             emergency management, or other government
+             organizations. When activated, AuxComm personnel
+             will be tasked with specific responsibilities provided
+             through an established chain of command for the
+             incident or event. This AUXFOG does not provide any
+             form of direction or policy, but is solely intended to
+
+AUXFOG                                                               3-1
+
+=== page 20 ===
+          serve as resource guide that may be used for reference
+          when executing assigned tasks
+     2.   In a NIMS/ICS environment you may be asked to do
+          things that have nothing to do with AuxComm. Since
+          you will be part of the NIMS/ICS team, do what you are
+          asked. Seek out other opportunities, via the COML, to
+          assist in any way possible.
+     3.   When you have told people that you, and/or, your
+          group will support them in case of an emergency, be
+          prepared to do just that. One missed event may give
+          the impression that you were not really serious about
+          your commitment.
+     4.   Make sure your family is well prepared prior to your
+          activation, which may not allow you to come home right
+          away. Your family is your first priority, and needs to
+          be taken care of prior to an event occurring.
+     5.   Professional appearances are important. Before
+          responding to your assigned location ensure that you
+          know what the expected dress code or uniform (shirts,
+          badges, vest, etc.) requirements are and ensure your
+          attire falls within those guidelines when reporting for
+          duty.
+     6.   Never take your own personal equipment or tools into
+          an EOC, or other emergency operations area without
+          first receiving approval from the local manager of that
+          area. Government agencies often have equipment and
+          resources needed to perform the requested tasks and
+          functions. Adding to or changing existing equipment
+          configurations and installations can result in a multitude
+          of complications. Mixing personal equipment with
+          government owned equipment without proper
+          authorization and accountability may lead to additional
+          issues.
+
+
+AUXFOG                                                            3-2
+
+=== page 21 ===
+     7.  Before setting up any equipment or deciding on a
+         workspace location, you must first find out exactly
+         where the emergency manager or COML wants you to
+         set up. The person responsible for the facilities and/or
+         your tasking must coordinate among multiple functions
+         which are occurring in the same area, and there may
+         be specific locations designated for certain functions.
+     8. Once activated, arrive at or shortly before the specified
+         reporting time. By arriving too early, you may be in the
+         way of setup or other operations that must be
+         completed before you can safely and effectively work at
+         that location. Arriving late may negatively impact the
+         ability to effectively provide the requested support, and
+         will damage future relationships or opportunities. If the
+         assignment is for a pre-planned event, arrive early
+         enough to complete the necessary equipment set up
+         and testing. You must be ready to go at the designated
+         start time. When the event is over or your shift has
+         ended, do not leave until you are released, and have
+         completed the specified demobilization process with
+         your incident supervisor, COML, or other designee.
+     9. If there are any requirements, such as badges, ID or
+         other verification type paperwork, needed to get into an
+         area, make sure you coordinate with the COML or the
+         emergency manager prior to the event to obtain the
+         necessary access instructions and authorization.
+     10. Have a minimum three day supply of food, water,
+         medications, sleeping needs and cash available to you
+         either at the site you will be supporting or readily
+         available to you, such as in your vehicle or other
+         approved storage location. If you feel additional items
+         are needed, make sure they are readily available to
+         you as well.
+
+
+AUXFOG                                                          3-3
+
+=== page 22 ===
+     11. Always have separate headphones / headsets readily
+         accessible for every radio you will be responsible for
+         operating. Without headphones, the noise level in an
+         EOC, or other similar location, increases over time. If
+         your radios are too loud, you may be asked to turn
+         them down or off. Your radios are a low priority when
+         normal communications are working, so take every
+         step to be considerate of other personnel in the same
+         room by using headphones to minimize unnecessary
+         distraction to others.
+     12. As an Auxiliary Communications resource, your
+         primary mission is to provide support to the COML or
+         the Emergency Manager. These positions are in your
+         supervisory chain of command for the incident or event.
+         Failure to follow their direction may prevent you or your
+         organization from being utilized in the future for
+         emergency communications support.
+     13. AuxComm personnel are often viewed as general
+         communications resources. AuxComm personnel may
+         be asked to perform tasks or use equipment other than
+         radios, e.g., assisting with telephone calls, monitoring
+         scanners, serve as message runners, review various
+         websites, enter/track data using emergency
+         management software applications, or other
+         information sources that are providing situational
+         awareness data to an Emergency Manager.
+
+
+   Prior to activating for an event, make sure you have already
+    taken care of your family with regard to planning, sufficient
+        supplies, and alternate methods of contact should
+   phones/internet fail. You may not have an opportunity to go
+                  home once an activation occurs.
+
+
+
+AUXFOG                                                              3-4
+
+=== page 23 ===
+3.3       Pre-deployment
+Never self-deploy. Any deployment should be at the direction of
+an agency/organization of competent authority and jurisdiction.
+Prior to deployment, you should request and be given the
+following basic Information by the requesting
+agency/organization:
+          Name and any subdivision of the requesting agency
+           and POC
+          Name of the Incident/Event
+          Nature of the Incident/Event
+          Deployment destination, contact information for POC at
+           that location or alternate staging area
+          Expected duration of the deployment (hours, days)
+          Expected weather conditions
+          Local resources and conditions (equipment on-hand,
+           power, etc.)
+          Availability of transportation and type
+          Fuel type and availability for vehicles and generators
+          Specific known equipment needs (VHF/UHF radios,
+           antennas, HF radio/antenna, generator set)
+          Food, sleeping, hygiene accommodations available
+          Special personal needs (food, water, etc.)
+          Suggested route of travel
+          Frequencies/call signs for travel and destination
+3.3.1      Go Kit
+Personal Care
+           Cash (potentially no working ATMs in the area)
+           Alarm Clock (manual or battery powered)
+           Appropriate clothing with 3 or more changes
+           Personal items, toiletries, toilet paper
+           Insect repellant, sunscreen, moisturizer, and hand
+            wipes/gel
+           First aid kit, medications/prescriptions
+
+AUXFOG                                                           3-5
+
+=== page 24 ===
+        Flashlight and extra batteries
+        Keys (including site access cards/keys)
+        Foul weather gear
+Sustenance and Shelter
+        Beverages (water) and food for 9 meals minimum
+        Snack items
+        Candles/electric lantern
+        Waterproof matches
+        Mess kit with cleaning materials
+        Portable stove with extra fuel
+        Shelter (mattress, pillow, sleeping bag, tent)
+Communications Equipment
+        Pads of paper, pencils, pens, tape, sticky-notes
+        ICS Forms (201, 205, 213, 214, 217A, and 309)
+        24-hour clock
+        Hand-held GPS
+        Mobile and portable radio(s) as appropriate for the
+         assignment, radio manuals, batteries, headset
+        AuxComm radio programming equipment (adapters,
+         cloning cable and/or computer, software, manuals for
+         front panel radio programming)
+        Patch cords
+        Power supplies, chargers
+        Standing Wave Ratio (SWR) bridge(s), antenna
+         analyzer
+        Safety glasses
+        Multi-purpose knife
+        Volt-Ohm Milliammeter (VOM/Multi-meter)
+        Climbing harness, if applicable and appropriate
+        Communications tool kit including soldering iron &
+         solder (other than 110 volt)
+        Electrical, duct, and flagging tape
+        Antennas, coax, RF connectors, and proper tools
+
+AUXFOG                                                          3-6
+
+=== page 25 ===
+           AuxComm Mobilization Guide
+           National Interoperability Field Operations Guide
+            (NIFOG)
+           Local or State Field Operation Guides
+           Current Repeater Directory
+           Local system coverage maps
+
+Specifically added “Go Kit” items for the AuxComm Manager are:
+           Availability, capability and contact information for local
+            and regional AuxComm personnel
+           Current SCIP and TICP for area(s) being served
+           ICS Forms 211, 221 and 225
+3.4       Mobilization
+           Prepare your family and pets for safety and comfort
+           Advise family members of your planned route and
+            destination and emergency contact
+            numbers/information
+           Employ your checklist
+           Gather the items on your checklist and verify that all
+            are complete
+           Inspect your transport vehicle for safety
+           Load your Go Kit and other items into your transport
+            vehicle
+           Gather your credentials, ID, licenses, ICS forms, maps,
+            money, and medications into a secure container and
+            load that in plain sight
+           Review your checklist again.
+           Retain your checklist for demobilization checkout.
+           Review weather conditions
+           Make one last walk-through and review
+
+
+
+
+AUXFOG                                                               3-7
+
+=== page 26 ===
+3.5       Deployment
+           Follow any instructions regarding route and travel
+            conditions
+           Remain aware of your situation, weather, road
+            conditions, etc.
+           Contact stations along the route, as appropriate, for
+            situation updates and changes
+           Maintain adequate vehicle fuel levels
+           Upon arrival, contact your POC and begin your
+            assignment
+           Maintain situational awareness at all times
+           Remain aware of any safety and health issues that
+            exist or arise
+           Follow the safety guidelines in this guide book
+3.6       Demobilization
+           Follow any event/incident-specific procedures for
+            demobilization as directed
+           Notify your designated supervisor that you are
+            beginning demobilization
+           Participate in debriefings and hot-wash sessions
+           Complete and submit demobilization forms
+           Return any equipment that was issued and get a
+            receipt
+           Account for all equipment using your checklist
+           If you are leaving any personal equipment behind, get
+            a receipt noting the condition
+           Inspect your vehicle for any damage and
+            roadworthiness
+           Load your equipment and check off each item as you
+            load it
+           Make a final walk-through of the site to be sure that
+            your demobilization is complete
+           Obtain current weather and road conditions
+
+AUXFOG                                                              3-8
+
+=== page 27 ===
+        Advise your POC of your intended route and ETA at
+         your stated destination
+        Depart
+        If you change your route or ETA, advise your
+         designated contacts
+        Upon arrival, notify the appropriate parties
+        Begin inspection and rehab of equipment and make-
+         ready for future use
+        Replace consumables (batteries, glow-sticks, etc.)
+        Re-inventory according to your checklist
+        Make note of equipment and procedural changes,
+         additions or deletions that will satisfy future
+         deployments
+        Prepare and submit relevant information to be included
+         in an After Action Report and participate in reviews
+        Submit any applicable expense reimbursement
+         documents
+NOTES:
+
+
+
+
+AUXFOG                                                       3-9
+
+=== page 28 ===
+NOTES:
+
+
+
+
+AUXFOG   3-10
+
+=== page 29 ===
+ Appendix A          Auxiliary Communications (AuxComm)
+                                Point of Contact (POC)
+                                Information
+
+A.1             AuxComm Contact List
+
+       Name/Position
+                                          Contact Method
+        Organization
+Name/Position:                Contact Method 1:
+
+Organization:                 Contact Method 2:
+
+
+Name/Position:                Contact Method 1:
+
+Organization:                 Contact Method 2:
+
+
+Name/Position:                Contact Method 1:
+
+Organization:                 Contact Method 2:
+
+
+Name/Position:                Contact Method 1:
+
+Organization:                 Contact Method 2:
+
+
+Name/Position:                Contact Method 1:
+
+Organization:                 Contact Method 2:
+
+
+Name/Position:                Contact Method 1:
+
+Organization:                 Contact Method 2:
+
+
+
+AUXFOG                                                     B-1
+
+=== page 30 ===
+         Name/Position
+                                   Contact Method
+          Organization
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+
+
+AUXFOG                                              B-2
+
+=== page 31 ===
+A.2          Communications Unit Contact List
+
+         Name/Position
+                                      Contact Method
+          Organization
+Name/Position:              Contact Method 1:
+
+Organization:               Contact Method 2:
+
+
+Name/Position:              Contact Method 1:
+
+Organization:               Contact Method 2:
+
+
+Name/Position:              Contact Method 1:
+
+Organization:               Contact Method 2:
+
+
+Name/Position:              Contact Method 1:
+
+Organization:               Contact Method 2:
+
+
+Name/Position:              Contact Method 1:
+
+Organization:               Contact Method 2:
+
+
+Name/Position:              Contact Method 1:
+
+Organization:               Contact Method 2:
+
+
+Name/Position:              Contact Method 1:
+
+Organization:               Contact Method 2:
+
+
+
+AUXFOG                                                 B-3
+
+=== page 32 ===
+         Name/Position
+                                   Contact Method
+          Organization
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+
+
+AUXFOG                                              B-4
+
+=== page 33 ===
+A.3          Local EMA Contact List
+
+         Name/Position
+                                       Contact Method
+          Organization
+Name/Position:               Contact Method 1:
+
+Organization:                Contact Method 2:
+
+
+Name/Position:               Contact Method 1:
+
+Organization:                Contact Method 2:
+
+
+Name/Position:               Contact Method 1:
+
+Organization:                Contact Method 2:
+
+
+Name/Position:               Contact Method 1:
+
+Organization:                Contact Method 2:
+
+
+Name/Position:               Contact Method 1:
+
+Organization:                Contact Method 2:
+
+
+Name/Position:               Contact Method 1:
+
+Organization:                Contact Method 2:
+
+
+Name/Position:               Contact Method 1:
+
+Organization:                Contact Method 2:
+
+
+
+AUXFOG                                                  B-5
+
+=== page 34 ===
+         Name/Position
+                                   Contact Method
+          Organization
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+
+
+AUXFOG                                              B-6
+
+=== page 35 ===
+A.4          State EMA Contact List
+
+         Name/Position
+                                       Contact Method
+          Organization
+Name/Position:               Contact Method 1:
+
+Organization:                Contact Method 2:
+
+
+Name/Position:               Contact Method 1:
+
+Organization:                Contact Method 2:
+
+
+Name/Position:               Contact Method 1:
+
+Organization:                Contact Method 2:
+
+
+Name/Position:               Contact Method 1:
+
+Organization:                Contact Method 2:
+
+
+Name/Position:               Contact Method 1:
+
+Organization:                Contact Method 2:
+
+
+Name/Position:               Contact Method 1:
+
+Organization:                Contact Method 2:
+
+
+Name/Position:               Contact Method 1:
+
+Organization:                Contact Method 2:
+
+
+
+AUXFOG                                                  B-7
+
+=== page 36 ===
+         Name/Position
+                                   Contact Method
+          Organization
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+Name/Position:           Contact Method 1:
+
+Organization:            Contact Method 2:
+
+
+
+
+AUXFOG                                              B-8
+
+=== page 37 ===
+ Appendix B        Telephone Network Communications
+
+B.1         Priority Services
+
+Government Emergency Telecommunications Service (GETS)
+and Wireless Priority Service (WPS) are priority services
+available to authorized government and industry personnel and
+critical infrastructure / key resources providers. Being an
+AuxComm volunteer does not qualify one to have a GETS or
+WPS account. AuxComm volunteers may be assigned tasks that
+require using another individual’s or agency’s GETS account, or
+may be expected to use WPS on an authorized cellular
+telephone to make emergency or high-priority telephone calls.
+B.1.1       Government Emergency Telecommunications
+            Service (GETS)
+         GETS features are available on approximately 87% of
+          the access lines in the U.S.
+         GETS provides priority features, such as alternate
+          carrier routing, High Probability of Completion, and call
+          queuing on the local and long distance networks
+         During an emergency the telephone network reserves
+          capacity for outbound public calls from the affected
+          area
+         GETS gives authorized callers access to the reserved
+          capacity for inbound and outbound calls
+         GETS calls are exempt from long-distance restrictive
+          network management controls
+         To use GETS:
+               – Dial 1-710-NCS-GETS (627-4387)
+               – After the tone prompt, enter your PIN (GETS
+                     card number)
+               – After the voice prompt, enter ten-digit
+                     destination number, or international number
+
+AUXFOG                                                           B-1
+
+=== page 38 ===
+          If GETS call fails, use alternate access numbers on
+          back of GETS card:
+                – AT&T: 1-888-288-4387
+                                1-877-646-4387 (NGN-GETS)
+                – Verizon: 1-800-900-4387
+                – Sprint: 1-800-257-8373
+     Refer to the GETS website http://www.dhs.gov/gets for
+     additional details.
+B.1.2      Wireless Priority Service (WPS)
+        WPS provides priority access to wireless channels in
+         the cellular network where the call originates, placing
+         WPS calls in queue for the next available channel if a
+         radio channel is not immediately available
+        WPS is available on all the major nationwide carriers
+         and selected regional carriers
+        WPS calls receive priority processing across the
+         cellular network (“High Probability of Completion”
+         special handling and routing), similar to GETS call
+         handling
+        At the destination network, WPS calls receive priority to
+         both wireless or landline circuits. The phone receiving
+         the call does not need WPS or GETS to receive the
+         prioritized call
+        WPS is an add-on feature subscribed on a per
+         cellphone basis; there are per-minute usage charges
+         and there may be a monthly subscription charge
+        To use WPS on an authorized cellphone
+               – Dial *272 + destination number + send
+
+     Refer to the WPS website http://www.dhs.gov/wps for
+     additional details.
+
+
+
+
+AUXFOG                                                          B-2
+
+=== page 39 ===
+B.2         Text Messaging
+
+It is possible to send an e-mail to a cellular phone which will
+appear as a text message. This is an alternate method which can
+be used if a text-capable cellular phone is not available to send a
+text message directly, or when the sender’s cellular network is
+disrupted for any reason. Text messages are sent via
+control/data channels and may have a higher probability of
+reaching the desired recipient(s) when voice channels are at
+capacity or congested.
+Using this method is a one-way format, and the sender may have
+no confirmation that the message was received on the desired
+cellular phone(s). Not all cellular phones are capable of receiving
+text messages. Additionally, cellular phones receiving text
+messages via e-mail may behave differently if the number of
+characters sent exceeds designated lengths. In some cases, part
+of the message may be stripped away, or in other cases, it may
+result in the message being broken into multiple text messages.
+The best practice is to keep the message as short as possible
+and include only essential information.
+To send an e-mail to a cellular phone and have it appear as a
+text message, the sender must know the recipient’s wireless
+carrier and cell phone number, and the recipient must be capable
+of receiving a text message. To send an e-mail, address the
+message using the list below. Substitute “number” with the
+recipient’s 10-digit wireless telephone number. If there is more
+than one option for a particular wireless carrier, it is advisable to
+send the message to each of them.
+
+
+
+
+AUXFOG                                                             B-3
+
+=== page 40 ===
+                               Text Messaging
+
+          Selected US & Canadian Cellular Text Messaging Carriers
+
+                  “number” is the 10-digit telephone number
+
+                Alltel                      number@ alltelmessage.com
+                                           or number@message.alltel.com
+
+               AT&T                              number@txt.att.net
+                                              or number@mms.att.net
+
+   Bell Canada (Mobility) - phone               number@txt.bell.ca
+                          - blackberry       number@txt.bellmobility.ca
+
+         Centennial Wireless                   number@cwemail.com
+
+           Cellular South                      number@csouth1.com
+
+           Cincinnati Bell                      number@gocbw.com
+
+             Metro PCS                       number@mymetropcs.com
+                                            or number@metropcs.sms.us
+
+               Nextel                      number@messaging.nextel.com
+
+             Omnipoint                       number@omnipointpcs.com
+
+               Qwest                           number@qwestmp.com
+
+            Southernlinc                  number @page.southernlinc.com
+
+               Sprint                    number@messaging.sprintpcs.com
+
+              Suncom                         number@tms.suncom.com
+
+              T-Mobile                          number@tmomail.net
+
+             TracFone                      number@mmst5.tracfone.com
+
+               Telus                          number@msg.telus.com
+
+            U.S. Cellular                     number@email.uscc.net
+
+
+AUXFOG                                                                    B-4
+
+=== page 41 ===
+                 Verizon                               number@vtext.com
+
+              Virgin Mobile                  number@messaging.sprintpcs.com
+
+
+                                       Alaska
+
+         Alaska Communications                  number@msg.acsalaska.com
+             Systems (ACS)
+
+         General Communications                    number@mobile.gci.net
+                Inc. (GCI)
+
+
+                                    Puerto Rico
+
+           Centennial Wireless                     number@cwemail.com
+
+                  Claro                                number@vtexto.com
+
+                TracFone                        number@mmst5.tracfone.com
+
+
+                                 U.S. Virgin Islands
+
+           Centennial Wireless                     number@cwemail.com
+
+                TracFone                        number@mmst5.tracfone.com
+
+          See http://en.wikipedia.org/wiki/List_of_SMS_gateways for more.
+NOTES:
+
+
+
+
+AUXFOG                                                                      B-5
+
+=== page 42 ===
+NOTES:
+
+
+
+
+AUXFOG   B-6
+
+=== page 43 ===
+B.3         NOAA Weather Radio “All Hazards” Broadcasts
+
+NWR broadcasts National Weather Service (NWS) warnings,
+watches, forecasts and other non-weather related hazard
+information 24 hours a day. Channels WX1-WX7 are used in the
+US & Canada; channels WX8-WX9 are used for Canada Marine
+Weather broadcasts in some areas. These channels should be
+programmed as wideband FM (16K0F3E) receive only. Some
+radio manufacturers number the US weather channels in the
+order they came into use, others number them in frequency
+order. For programming in land-mobile radios, frequency order is
+recommended.
+
+         Weather Radio Broadcasts – Receive Only
+  (WX1-WX7 US & Canada; WX8-WX9 Canada Marine Weather)
+
+ WX1       WX2       WX3     WX4       WX5       WX6       WX7
+
+162.400   162.425 162.450   162.475   162.500   162.525   162.550
+
+
+          Marine 21B                       Marine 83B
+
+             WX8                                WX9
+
+           161.650                           161.775
+
+
+  To protect equipment during a lightning storm, disconnect the
+   coax, power, ground, and any other connections. Move the
+     coax and other cables safely away from the equipment.
+
+
+
+
+AUXFOG                                                            B-7
+
+=== page 44 ===
+B.4         Standard Time and Frequency Broadcasts
+
+The National Institute of Standards and Technology (NIST)
+operates radio stations WWV from Ft. Collins, Colorado and
+WWVH from Kauai, Hawaii. WWV and WWVH broadcast time
+and frequency information on a 24/7 basis. Broadcast information
+includes time announcements, standard time intervals, standard
+frequencies, UT1 time corrections, a BCD time code, geophysical
+alerts, and marine storm warnings.
+Each frequency carries the same information. Multiple
+frequencies are used because the quality of HF reception
+depends on many factors. WWV and WWVH broadcast on the
+frequencies listed in the table below, using double sideband,
+amplitude modulation.
+The National Research Institute of Canada operates radio station
+CHU to disseminate the official time on a 24/7 basis. Each
+minute, CHU broadcasts time data on the frequencies listed
+below and includes: time of day (UTC), day of year (1-366),
+Gregorian year (4 digits), and additional time details. CHU
+broadcasts time codes using full-carrier upper-sideband
+modulation that can be read by a computer with a Bell 103
+compatible modem.
+
+
+            WWV / WWVH                CHU Frequencies
+          Frequencies (MHz)               (MHz)
+                2.5000                    3.3300
+                5.0000                    7.8500
+               10.0000                   14.6700
+               15.0000            ------------------------------
+         20.0000 (WWV only)       ------------------------------
+
+
+AUXFOG                                                             B-8
+
+=== page 45 ===
+ Appendix C        US Amateur Radio Band Plan
+The frequency allocations for the different bands in the Amateur
+Radio Service are determined by the FCC. The FCC does not
+determine specific uses for frequencies within the frequency
+bands. Specific frequency uses may be determined based on
+generally agreed-upon practices, or band plans.
+Band plans designate various frequencies for specific uses or
+purposes and include extensive listings of frequencies along with
+their intended use. AUXCOMM personnel should be familiar with
+established band plans for the applicable radio services where
+they are operating. It is important to recognize that band plans
+are generally agreed-upon practices and not a formal
+government designation, and therefore may be assigned
+differently when activated in support of an emergency incident or
+event.
+There are frequencies agreed upon for use as nationwide
+simplex or calling channels as well as many other purposes.
+These frequencies are not consistently monitored; however
+monitoring responsibility may be assigned when AuxComm
+resources are activated during an incident or event. For
+coordination purposes, AuxComm personnel should refer to the
+desired band plan for a complete listing of frequency uses within
+the applicable radio service.
+AuxComm personnel should use AUXFOG Appendix C.2,
+Amateur Radio Frequencies, to list the desired frequencies that
+correspond to local, regional, statewide, or interstate use.
+NOTES:
+
+
+
+
+AUXFOG                                                            C-1
+
+=== page 46 ===
+C.1         Amateur Radio Emergency Frequencies
+
+These frequencies (except 5167.5 kHz) are not available for
+licensing to Public Safety agencies. An Amateur Radio
+Operator License of the appropriate class is required in
+order to transmit on these frequencies.
+Emergency Center of Activity Frequencies - emergency
+communications networks in North/Central/South America and
+the Caribbean are encouraged to establish their operations within
+20 kHz +/- of these frequencies (kHz):
+             3750 or 3985 LSB 7060, 7240, or 7290
+            14300              LSB
+                           18160           21360
+             USB            USB             USB
+US Government stations and RACES stations may exchange
+emergency communications on any Amateur frequency. DHS
+(including FEMA) and USCG stations, among others, have
+frequency authorizations aligned with the five Amateur Service
+secondary channels at 5 MHz:
+          Carrier Frequency         Center Frequency
+                 (kHz)
+                5330.5                    (kHz)
+                                         5332.0
+                5346.5                   5348.0
+                5357.0                   5358.5
+                5371.5                   5373.0
+                5403.5                   5405.0
+Alaska Emergency Frequency - 5167.5 kHz USB carrier
+frequency, 5168.9 kHz assigned (center) frequency – may be
+used in or within 50 nautical miles of Alaska for emergency
+communications, including exercises. Interoperability with Part
+90 Private Land Mobile Radio Service stations is authorized.
+
+
+
+AUXFOG                                                            C-2
+
+=== page 47 ===
+ Automatic Link Establishment (ALE) http://HFLink.net
+ Emergency/Disaster Relief Interoperation Voice Channels
+ (kHz, USB*):
+                          Netcall: HFL
+                 3791.0                  14346.0
+                 3996.0                  18117.5
+                 5371.5                  21432.5
+                 7185.5                  24932.0
+                 7296.0                  28312.5
+Text Message Channels (kHz, USB*):
+
+                          Netcall: HFL
+                 3596.0                  18106.0
+                 7102.0                  21096.0
+                10145.5                  24926.0
+                14109.0                  28146.0
+* Carrier reference frequency (center of ALE signal is
+offset +1625 Hz) Maritime Mobile Service Net (and
+others): 14300 kHz USB http://14300.net Hurricane
+Watch Net: 14325 kHz USB http://www.hwn.org
+National Hurricane Center, during hurricanes
+(kHz):
+
+         14325 USB - primary              7268 LSB - alternate
+   3815 LSB -         3950 LSB - North    3940 LSB - South
+   Caribbean          Florida             Florida
+http://www.wx4nhc.org IRLP Node: 9219, EchoLink Conference:
+Wx-Talk
+
+
+
+
+AUXFOG                                                           C-3
+
+=== page 48 ===
+C.2         Amateur Radio Calling Frequencies
+
+         Frequency (MHz)                      Mode
+             28.400                            USB
+             29.600                             FM
+             50.125                            USB
+             52.525                             FM
+              144.2                            USB
+             144.39                         FM-APRS
+             146.52                             FM
+              223.5                             FM
+              432.1                            USB
+              446.0                             FM
+              927.5                             FM
+             1294.5                             FM
+ These are not Public Safety frequencies – an Amateur
+ Radio Operator license is required to use them.
+
+            Amateur Radio Repeater Coordinators
+            http://nfcc.us/index.php/nfcc-coordinators
+
+
+
+
+AUXFOG                                                   C-4
+
+=== page 49 ===
+C.3      Amateur Radio Bands (US)
+
+The following charts have been extracted from
+NIFOG, May 2015, v1.6.
+
+
+
+
+AUXFOG                                          C-5
+
+=== page 50 ===
+         Amateur Radio Bands (US) - continued
+
+
+
+
+AUXFOG                                          C-6
+
+=== page 51 ===
+         Amateur Radio Bands (US) - continued
+
+
+
+
+AUXFOG                                          C-7
+
+=== page 52 ===
+         Amateur Radio Bands (US) - continued
+
+
+
+
+AUXFOG                                          C-8
+
+=== page 53 ===
+         Amateur Radio Bands (US) - continued
+
+
+
+
+AUXFOG                                          C-9
+
+=== page 54 ===
+            Amateur Radio Bands (US) - continued
+
+
+
+
+In addition to the automatically controlled digital sub-bands
+shown in this chart, in which the emission may occupy a
+bandwidth greater than 500 Hz below 50 MHz, except for the
+Amateur secondary channels at 5 MHz a station may be
+automatically controlled while transmitting a RTTY or data
+emission on any other frequency authorized for such emission
+types provided that:
+1) The station is responding to interrogation by a station under
+local or remote control; and
+2) No transmission from the automatically controlled station
+occupies a bandwidth of more than 500 Hz.
+(FCC rule 97.221)
+
+
+
+
+AUXFOG                                                          C-10
+
+=== page 55 ===
+           Amateur Radio Bands (US) - continued
+
+     All licensees except Novice are authorized all
+                           modes on the following
+           2300-2310 MHz frequencies: 47.0-47.2 GHz
+         2390-2450 MHz                    76.0-81.0 GHz
+         3300-3500 MHz                  122.25-123.0 GHz
+         5650-5925 MHz                     134-141 GHz
+          10.0-10.5 GHz                   241-250 GHz
+         24.0-24.25 GHz                All above 275 GHz
+
+
+
+ Amateur Radio Power Limits (US)
+
+ FCC Rule 97.313
+ (a) An amateur station must use the minimum transmitter
+ power necessary to carry out the desired communications.
+ (b) No station may transmit with a transmitter power
+ exceeding 1.5 kW PEP.
+ [60 meters: 100W PEP ERP; 30 meters: 200W PEP;
+ additional restrictions apply under certain conditions,
+ and to Novice and Technician licensees.]
+
+
+                           73 de
+                           WA2WDT
+
+
+
+
+AUXFOG                                                      C-11
+
+=== page 56 ===
+C.4          Band Recommendations Based on Time of Day
+
+      1.8000-2.0000          DX Night, Late Night
+      3.4000-4.0000          DX Night, Local Day
+      5.0600-5.4500          DX Night, Regional Day
+      7.0000-7.3500          DX Night, Regional Day, DX Day
+      10.1000-10.1500        DX Night, DX Day
+      14.0000-14.3500        DX Day
+      18.0680-29.7000        DX Mid-Day
+
+C.5          Amateur Radio Frequencies
+
+Document the AuxComm frequencies for your region using ICS
+Form 217A Communications Resource Availability Worksheet(s).
+
+The following tables beginning on page C-13 are abbreviated for
+AUXFOG formatting, and are designed for write-in and quick
+reference purposes.
+
+NOTES:
+
+
+
+
+AUXFOG                                                        C-12
+
+=== page 57 ===
+C.5.1    VHF Amateur Radio Frequencies
+
+
+
+
+AUXFOG                                   C-13
+
+=== page 58 ===
+AUXFOG   C-14
+
+=== page 59 ===
+AUXFOG   C-15
+
+=== page 60 ===
+C.5.2    UHF Amateur Radio Frequencies
+
+
+
+
+AUXFOG                                   C-16
+
+=== page 61 ===
+C.5.3    HF Amateur Radio Frequencies
+
+
+
+
+AUXFOG                                  C-17
+
+=== page 62 ===
+AUXFOG   C-18
+
+=== page 63 ===
+C.5.4    GMRS, MURS, FRS, Industrial/Business, etc.
+
+
+
+
+AUXFOG                                                C-19
+
+=== page 64 ===
+C.6      Other Reference Frequencies
+
+C.6.1    VHF Low Band
+
+
+
+
+AUXFOG                                 C-20
+
+=== page 65 ===
+C.6.2    VHF High Band
+
+
+
+
+NOTES:
+
+
+
+
+AUXFOG                   C-21
+
+=== page 66 ===
+C.6.3    UHF Band
+
+
+
+
+AUXFOG              C-22
+
+=== page 67 ===
+C.6.4    700 MHz Band
+
+
+
+
+NOTES:
+
+
+
+
+AUXFOG                  C-23
+
+=== page 68 ===
+NOTES:
+
+
+
+
+AUXFOG   C-24
+
+=== page 69 ===
+NOTES:
+
+
+
+
+AUXFOG   C-25
+
+=== page 70 ===
+NOTES:
+
+
+
+
+AUXFOG   C-26
+
+=== page 71 ===
+NOTES:
+
+
+
+
+AUXFOG   C-27
+
+=== page 72 ===
+NOTES:
+
+
+
+
+AUXFOG   C-28
+
+=== page 73 ===
+NOTES:
+
+
+
+
+AUXFOG   C-29
+
+=== page 74 ===
+NOTES:
+
+
+
+
+AUXFOG   C-30
+
+=== page 75 ===
+NOTES:
+
+
+
+
+AUXFOG   C-31
+
+=== page 76 ===
+C.6.5    800 MHz Band
+
+
+
+
+NOTES:
+
+
+
+
+AUXFOG                  C-32
+
+=== page 77 ===
+C.6.6         NOAA All-Hazards Alert Radio – Event Codes
+                    EAS Event (NWR-SAME) Codes
+                               NWR-SAME
+Weather-Related Events                             Status
+                                 Code
+Blizzard Warning                  BZW            Operational
+                                           NWS implementation
+Coastal Flood Watch               CFA
+                                               Fall 2003
+                                           NWS implementation
+Coastal Flood Warning             CFW
+                                               Fall 2003
+                                           NWS implementation
+Dust Storm Warning                DSW
+                                              Fall 20003
+Flash Flood Watch                 FFA            Operational
+Flash Flood Warning               FFW            Operational
+Flash Flood Statement             FFS            Operational
+Flood Watch                       FLA            Operational
+Flood Warning                     FLW            Operational
+Flood Statement                   FLS            Operational
+High Wind Watch                   HWA            Operational
+High Wind Warning                 HWW            Operational
+Hurricane Watch                   HUA            Operational
+Hurricane Warning                 HUW            Operational
+Hurricane Statement               HLS            Operational
+Severe Thunderstorm Watch         SVA            Operational
+Severe Thunderstorm Warning       SVR            Operational
+Severe Weather Statement          SVS            Operational
+Special Marine Warning            SMW      NWS implementation
+
+
+AUXFOG                                                         C-33
+
+=== page 78 ===
+                                                 Fall 2003
+
+Special Weather Statement          SPS          Operational
+Tornado Watch                      TOA          Operational
+Tornado Warning                    TOR          Operational
+                                            NWS implementation
+Tropical Storm Watch               TRA
+                                                Fall 2003
+                                            NWS implementation
+Tropical Storm Warning             TRW
+                                                Fall 2003
+Tsunami Watch                      TSA          Operational
+Tsunami Warning                    TSW          Operational
+Winter Storm Watch                 WSA          Operational
+Winter Storm Warning               WSW          Operational
+                                 NWR-SAME
+Non-Weather-Related Events                        Status
+                                   Code
+National Codes-required
+Emergency Action Notification      EAN          Operational
+Emergency Action Termination       EAT          Operational
+National Information Center        NIC          Operational
+State and Local Codes-optional
+                                            NWS implementation
+Avalanche Watch                    AVA
+                                                Fall 2003
+                                            NWS implementation
+Avalanche Warning                  AVW
+                                                Fall 2003
+                                            NWS implementation
+Child Abduction Emergency          CAE
+                                                Fall 2003
+                                            NWS implementation
+Civil Danger Warning               CDW
+                                                Fall 2003
+Civil Emergency Message            CEM          Operational
+
+
+AUXFOG                                                        C-34
+
+=== page 79 ===
+                                          NWS implementation
+Earthquake Warning               EQW
+                                              Fall 2003
+Evacuation Immediate             EVI          Operational
+                                          NWS implementation
+Fire Warning                     FRW
+                                              Fall 2003
+                                          NWS implementation
+Hazardous Materials Warning      HMW
+                                              Fall 2003
+                                          NWS implementation
+Law Enforcement Warning          LEW
+                                              Fall 2003
+                                          NWS implementation
+Local Area Emergency             LAE
+                                              Fall 2003
+911 Telephone Outage                      NWS implementation
+                                 TOE
+Emergency                                     Fall 2003
+                                          NWS implementation
+Nuclear Power Plant Warning      NUW
+                                              Fall 2003
+                                          NWS implementation
+Radiological Hazard Warning      RHW
+                                              Fall 2003
+                                          NWS implementation
+Shelter in Place Warning         SPW
+                                              Fall 2003
+                                          NWS implementation
+Volcano Warning                  VOW
+                                              Fall 2003
+                               NWR-SAME
+Administrative Events                           Status
+                                 Code
+Administrative Message           ADR          Operational
+National Periodic Test           NPT          Operational
+                                          NWS implementation
+Network Message Notification     NMN
+                                              Fall 2003
+Practice/Demo Warning            DMO          Operational
+Required Monthly Test            RMT          Operational
+Required Weekly Test             RWT          Operational
+
+AUXFOG                                                      C-35
+
+=== page 80 ===
+C.6.7    Aviation Frequencies (AM)
+                         121
+
+
+
+
+NOTES:
+
+
+
+
+AUXFOG                               C-36
+
+=== page 81 ===
+AUXFOG   C-37
+
+=== page 82 ===
+C.6.8          Marine Frequencies
+                       VHF Marine Channel Listing
+
+This chart summarizes a portion of the FCC rules –47CFR 80.371(c) and 80.373(f)
+                                                                     Appropriate
+                       Type of Message
+                                                                      Channels *
+DISTRESS SAFETY AND CALLING - Use this channel to get
+the attention of another station (calling) or in emergencies              16
+(distress and safety).
+INTERSHIP SAFETY - Use this channel for ship-to-ship safety
+messages and for search and rescue messages to ships and                   6
+aircraft of the Coast Guard.
+COAST GUARD LIAISON - Use this channel to talk to the
+                                                                         22A
+Coast Guard (but first make contact on Channel 16).
+COAST GUARD - These channels are Coast Guard working
+                                                                      21A, 23A,
+channels, not available to commercial or non-commercial
+                                                                      81A, 83A
+vessels for normal use.
+U.S. Government - Environmental protection operations.                   81A
+U.S. Government - This channel is a working channel for U.S.
+                                                                         82A
+Government vessels and U.S. Government coast stations only.
+NONCOMMERCIAL - Working channels for voluntary boats.
+Messages must be about the needs of the ship. Typical uses          96, 679,68, 69,
+include fishing reports, rendezvous, scheduling repairs and         718, 72, 78A,
+berthing information. Use Channels 67 and 72 only for ship-to-         79A4, 804
+ship messages.
+COMMERCIAL - Working channels for working ships only.                15, 7A, 8, 9,
+Messages must be about business or the needs of the ship.            10, 11, 18A,
+Use channels 8, 67, 72 and 88A only for ship-to-ship                19A, 635, 677,
+messages.                                                             79A, 80A,
+                                                                         88A1
+PUBLIC CORRESPONDENCE (MARINE OPERATOR) - Use
+these channels to call the marine operator at a public coast          24, 25, 26,
+station. By contacting a public coast station, you can make and       27, 28, 84,
+receive calls from telephones on shore. Except for distress             85, 86
+calls, public coast stations usually charge for this service.
+
+
+AUXFOG                                                                         C-38
+
+=== page 83 ===
+                                                                      Appropriate
+                       Type of Message
+                                                                      Channels *
+PORT OPERATIONS - These channels are used in directing
+the movement of ships in or near ports, locks or waterways.
+                                                                    15, 53, 12, 14,
+Messages must be about the operational handling movement
+                                                                     20, 635, 65,
+and safety of ships. In certain major ports, Channels 11, 12
+                                                                      66, 73, 74,
+and 14 are not available for general port operations messages.
+                                                                     7510,7610, 77
+Use channel 20 only for ship-to-coast messages. Channel 77
+is limited to intership communications to and from pilots.
+NAVIGATIONAL - (Also known as the bridge-to-bridge
+channel.) This channel is available to all ships. Messages must
+be about ship navigation, for example, passing or meeting
+                                                                        13, 67
+other ships. You must keep your messages short. Your power
+output must not be more than one watt. This is also the main
+working channel at most locks and drawbridges.
+MARITIME CONTROL - This channel may be used to talk to
+ships and coast stations operated by state or local
+                                                                          17
+governments. Messages must pertain to regulation and control,
+boating activities, or assistance to ships.
+DIGITAL SELECTIVE CALLING - Use this channel for distress
+and safety calling and for general purpose calling using only             70
+digital selective calling techniques.
+WEATHER - On these channels you may receive weather
+                                                                        WX-1
+broadcasts of the National Oceanic and Atmospheric
+                                                                       through
+Administration. These channels are only for receiving. You
+                                                                        WX-7
+cannot transmit on them.
+                                      Footnotes
+1. Not available in the Great Lakes, St. Lawrence Seaway, or the Puget Sound
+      and the Strait of Juan de Fuca and its approaches.
+2. Only for use in the Great Lakes, St Lawrence Seaway, and Puget Sound
+      and the Strait of Juan de Fuca and its approaches.
+3. Available only in the Houston and New Orleans areas.
+4. Available only in the Great Lakes.
+5. Available only in the New Orleans area.
+6. Available for intership, ship, and coast general purpose calling by
+      noncommercial ships.
+7. Available only In the Puget Sound and the Strait of Juan de Fuca.
+
+AUXFOG                                                                          C-39
+
+=== page 84 ===
+                                                                      Appropriate
+                       Type of Message
+                                                                      Channels *
+8. Available for port operations communications only within the U.S. Coast
+     Guard designated VTS radio protection area of Seattle (Puget Sound).
+     Normal output must not exceed 1 watt.
+9. Available for navigational communications only in the Mississippi River/
+     Southwest Pass/Gulf outlet area.
+10. Available for navigation-related port operations or ship movement only.
+     Output power limited to 1 watt.
+“A” indicates simplex use of the ship station transmit frequency of an international
+                    duplex channel. Used in U.S. waters only.
+                           December 21, 2010 Adapted from
+  http://wireless.fcc.gov/services/index.htm?job=service_bandplan&id=ship_stations
+
+
+Shipboard repeaters: 457.525 457.550 457.575 457.600 MHz
+Inputs are +10.225 MHz (foreign vessels may use +10.0 MHz
+offset – not permitted in U.S. waters).
+Maritime freqs. assignable to aircraft:
+     (HF) 2.738 2.830 3.023 4.125 5.680 MHz
+     (VHF) channels 6 8 9 16 18A 22A 67 68 72 & 88A
+     See 47CFR80.379 for restrictions.
+Maritime Distress Frequencies - Radiotelephone
+(HF, USB - 2K80J3E) 2182, 4125, 6215, 8291, 12290, 16420
+kHz (VHF, FM wideband - 16K00F3E) 156.800 MHz (Channel
+16)
+
+NOTES:
+
+
+
+
+AUXFOG                                                                          C-40
+
+=== page 85 ===
+                 VHF Marine Channels & Frequencies
+
+             Source: http://www.navcen.uscg.gov/?pageName-mtVhf
+Channel        Ship        Ship
+Number       Transmit     Receive                         Use
+      *        MHz         MHz
+                                      Port Operations and Commercial, VTS.
+01A          156.050      156.050     Available only in New Orleans/Lower
+                                      Mississippi area
+                                      Port Operations or VTS in the Houston,
+05A          156.250      156.250
+                                      New Orleans and Seattle areas
+6            156.300      156.300     Intership Safety
+07A          156.350      156.350     Commercial
+8            156.400      156.400     Commercial (Intership only)
+                                      Boater Calling. Commercial and Non-
+9            156.450      156.450
+                                      Commercial
+10           156.500      156.500     Commercial
+11           156.550      156.550     Commercial. VTS in selected areas
+12           156.600      156.600     Port Operations. VTS in selected areas
+13           156.650      156.650     Intership Navigation Safety (Bridge-to-
+                                      bridge). Ships >20m length maintain a
+                                      listening watch on this channel in US
+                                      waters
+14           156.700      156.700     Port Operations. VTS in selected
+                                      areas
+15               --       156.750     Environmental (Receive only). Used by
+                                      Class C EPIRBs
+16           156.800      156.800     International Distress, Safety and Calling.
+                                      Ships required to carry radio, USCG, and
+                                      most coast stations maintain a listening
+                                      watch on this channel
+
+  “A” indicates simplex use of the ship station transmit frequency of an
+international duplex channel. Used in U.S. waters only.
+
+AUXFOG                                                                        C-41
+
+=== page 86 ===
+Channel     Ship      Ship
+Number    Transmit   Receive                       Use
+      *     MHz       MHz
+17        156.850    156.850   State & Local Government Maritime
+                               Control
+18A       156.900    156.900   Commercial
+19A       156.950    156.950   Commercial
+20        157.000    161.600   Port Operations (duplex)
+20A       157.000    157.000   Port Operations
+21A       157.050    157.050   U.S. Coast Guard only
+22A       157.100    157.100   Coast Guard Liaison and Maritime Safety
+                               Information Broadcasts. Broadcasts
+                               announced on channel 16.
+23A       157.150    157.150   U.S. Coast Guard only
+24        157.200    161.800   Public Correspondence (Marine Operator)
+25        157.250    161.850   Public Correspondence (Marine Operator)
+26        157.300    161.900   Public Correspondence (Marine Operator)
+27        157.350    161.950   Public Correspondence (Marine Operator)
+28        157.400    162.000   Public Correspondence (Marine Operator)
+63A       156.175    156.175   Port Operations and Commercial, VTS.
+                               Available only in New Orleans/Lower
+                               Mississippi area
+65A       156.275    156.275   Port Operations
+66A       156.325    156.325   Port Operations
+67        156.375    156.375   Commercial. Used for bridge-to-bridge
+                               communications in lower Mississippi
+                               River. Intership only
+68        156.425    156.425   Non-Commercial
+69        156.475    156.475   Non-Commercial
+70        156.525    156.525   Digital Selective Calling (voice
+                               communications not allowed)
+71        156.575    156.575   Non-Commercial
+72        156.625    156.625   Non-Commercial (intership only)
+
+
+
+AUXFOG                                                                 C-42
+
+=== page 87 ===
+Channel     Ship      Ship
+Number    Transmit   Receive                      Use
+      *     MHz       MHz
+73        156.675    156.675   Port Operations
+74        156.725    156.725   Port Operations
+77        156.875    156.875   Port Operations (intership only)
+78A       156.925    156.925   Non-Commercial
+79A       156.975    156.975   Commercial. Non Commercial in Great
+                               Lakes only
+80A       157.025    157.025   Commercial. Non-Commercial in Great
+                               Lakes only
+81A       157.075    157.075   U.S. Government only - Environmental
+                               protection operations
+82A       157.125    157.125   U.S. Government only
+83A       157.175    157.175   U.S. Coast Guard only
+84        157.225    161.825   Public Correspondence (Marine Operator)
+85        157.275    161.875   Public Correspondence (Marine Operator)
+86        157.325    161.925   Public Correspondence (Marine Operator)
+87A       157.375    157.375   Public Correspondence (Marine Operator)
+88A       157.425    157.425   Commercial, intership only
+AIS1      161.975    161.975   Automatic Identification System (AIS)
+AIS2      162.025    162.025   Automatic Identification System (AIS)
+
+
+NOTES:
+
+
+
+
+AUXFOG                                                                 C-43
+
+=== page 88 ===
+C.6.9      MULTI-USE RADIO SERVICE (MURS)
+151.820 MHz
+151.880 MHz
+151.940 MHz
+154.570 MHz (shared with business band)
+154.600 MHz (shared with business band)
+        Maximum power output 2 watts.
+        Narrowband on 151 MHz frequencies, narrowband or
+         wideband on the 154 MHz frequencies.
+        External gain antennas may be used (must be no more than
+         60 feet above ground or 20 feet above the structure on which
+         it is mounted).
+        Voice or data (but not store-and-forward packet operation).
+        Personal or business use.
+        No license required.
+
+C.6.10     Citizens Band (CB) Frequencies
+
+
+
+
+AUXFOG                                                             C-44
+
+=== page 89 ===
+C.6.11   Common Business Frequency Table
+
+
+
+
+AUXFOG                                     C-45
+
+=== page 90 ===
+C.6.12      Railroad Frequencies
+
+160.215(ch.7)-161.565(ch.97), every 15 kHz
+   Interstitial narrowband channels between ch. 2-97 are offset
+   7.5 kHz.
+161.205 Railroad Police Mutual Aid
+   (Wideband: channel 73; narrowband: channel 073)
+Ch. 2-6 are used in Canada only:
+   159.810 159.930 160.050 160.185 160.200
+
+452.325 / 457.325
+452.375 / 457.375
+452.425 / 457.425
+452.475 / 457.475
+
+452.775 / 457.775
+452.825 / 457.825
+452.875 / 452.875
+452.900 / 457.900
+
+452.8500
+452.8375 - low power
+452.8625 - low power
+452.8875 - low power
+(telemetry / remote control / remote indicator frequencies
+omitted)
+
+
+
+AUXFOG                                                       C-46
+
+=== page 91 ===
+C.6.13      Search and Rescue (SAR) Frequencies
+Land SAR
+    Typical frequencies are: 155.160, .175, .205, .220, .235,
+    .265, .280, or .295
+    If CTCSS is required try 127.3 Hz (3A).
+Water SAR
+    156.300 (VHF Marine channel 06) Safety and SAR
+    156.450 (VHF Marine channel 09) Non-commercial
+    supplementary calling
+    156.800 (VHF Marine channel 16) DISTRESS and calling
+    156.850 (VHF Marine channel 17) State control
+    157.100 (VHF Marine channel 22A) Coast Guard Liaison
+USCG Auxiliary
+   138.475, 142.825, 143.475, 149.200, 150.700
+Air SAR
+     3023, 5680, 8364 kHz (lifeboat/survival craft),
+     4125 kHz (distress/safety with ships and coast stations)
+     121.5 MHz emergency and distress
+     122.9 MHz SAR secondary & training
+     123.1 MHz SAR primary
+USCG/DOD Joint SAR
+   345.0 MHz AM initial contact, 282.8 MHz AM working
+Military SAR
+     40.50 wideband FM US Army/USN SAR
+     138.450 AM 138.750 AM USAF SAR
+VHF Marine Channels
+    6, 9, 15, 16, 21A, 23A, 81A, 83A
+
+
+AUXFOG                                                          C-47
+
+=== page 92 ===
+C.6.14   Emergency Support Functions
+
+
+
+
+AUXFOG                                 C-48
+
+=== page 93 ===
+ Appendix D           Field Expedient Antennas
+
+D.1          Field Expedient Antennas
+
+There are many antenna designs that are suitable for field-
+expedient use and some may be constructed on-site. Several
+simple types are depicted. Note, as in all circumstances, care
+must be given to safety implications when constructing and
+deploying any antennas, including those shown.
+D.1.1        Ground Plane Antennas (VHF/UHF)
+Field expedient antennas for VHF/UHF use are typically quarter-
+wavelength vertically polarized and consist of a radiating element
+and a counterpoise. These include a simple VHF “ground plane”
+vertical, using 19.5 inches of the center conductor of the coaxial
+cable as the radiator and four 19 inch wires attached to the
+coaxial cable shield as the counterpoise (ground plane) (see
+Figure 1 and Figure 2). The counterpoise wires can be fitted to
+an SO-239 connector if available, or may be simply wrapped
+around the braid and soldered. Form a loop or hook at the top of
+the center conductor for hanging the antenna. Counterpoise
+wires should be bent downward such that they form a 45 degree
+angle with respect to the horizontal plane.
+A similar UHF antenna can be constructed by cutting the vertical
+element to 9 inches, making the counterpoise wires 8.5 inches in
+length and also bent downward at a 45 degree angle.
+
+
+    When installing dipole antennas between two trees, ensure that
+    you leave enough slack to account for the trees moving in windy
+   conditions. If the dipole is too tight, the trees will not be forgiving.
+
+
+
+
+AUXFOG                                                                        D-1
+
+=== page 94 ===
+                                           Courtesy of
+                                       Tom Brown / N4TAB
+
+
+
+
+         Figure 1. VHF and UHF Ground Plane Design
+
+
+
+AUXFOG                                                     D-2
+
+=== page 95 ===
+                             Courtesy of Tom Brown / N4TAB
+
+
+         Figure 2. Example of VHF Ground Plane Antenna
+
+AUXFOG                                                       D-3
+
+=== page 96 ===
+D.1.2       Coaxial Sleeve Antennas (VHF)
+Another useful and simple antenna for VHF operation is a coaxial
+sleeve antenna that uses the center conductor of the coaxial
+cable as the radiating element and the shield braid of the coaxial
+cable as the counterpoise. In this example, the outer jacket is
+removed to expose 19.5 inches of the shield braid. The braid is
+compressed to expand its diameter and rolled inside-out over the
+outer jacket, forming a coaxial sleeve. This sleeve is stretched
+tightly downward and secured to the outer jacket with tape or a
+cable tie, The insulation surrounding the center conductor is
+trimmed away to expose the bare center conductor wire. Make a
+loop or hook at the top of the center conductor for hanging the
+antenna.
+A similar UHF antenna can be constructed by cutting the vertical
+element to 9 inches and making the coaxial sleeve 8.5 inches in
+length.
+
+
+
+
+            Figure 3. Coaxial Sleeve Antenna Design
+
+
+AUXFOG                                                          D-4
+
+=== page 97 ===
+         Figure 4. Example of VHF Coaxial Sleeve Antenna
+
+                                   Courtesy of Tom Brown / N4TAB
+
+
+AUXFOG                                                      D-5
+
+=== page 98 ===
+D.1.3       Dipole Antennas (HF)
+Field expedient HF antennas are often simple dipoles or inverted-
+V dipoles. Dipoles are typically made from 2 equal lengths of
+wire attached to a center insulator where the coaxial cable or
+ladder line is attached and the outer ends hung between 2
+anchor points using insulators and cord or heavy nylon string-
+trimmer line which serves both as an end insulator and a support
+line. If available, a center support line can be used to relieve
+strain on the other support lines. Center and end insulators can
+be commercial items or made from any non-conducting material
+such as the plastic cap from a water bottle or from plastic strips
+cut from a disposable water bottle.
+Single-band dipoles are among the easiest antennas to build. All
+you need is some stranded, copper wire (insulated or non-
+insulated) and three plastic or ceramic insulators. A 1/2-
+wavelength dipole is made up of two pieces of wire, each 1/4-
+wavelength long.
+Calculating the lengths of the 1/2-wavelength wires is simple.
+Just grab a calculator and perform the following bit of division:
+Length (feet) = 468/frequency (MHz)
+Note: The functional difference between insulated and non-
+insulated wire is that the insulation adds dielectric loading. This
+results in the radial being electrically longer by roughly 4%.
+You should add about six inches to the results of your
+calculations. You’ll need that length margin to trim and tune for
+the lowest SWR. (SWR stands for Standing Wave Ratio). It is
+measured with a device known as an SWR meter. Many modern
+transceivers include SWR meters, or you can purchase them
+separately. An ideal SWR is 1:1.
+Join the two wires in the center with an insulator, then place
+insulators at both ends. Solder the center conductor of your
+
+
+AUXFOG                                                         D-6
+
+=== page 99 ===
+coaxial cable feed line to one side of the center insulator. (It
+doesn’t matter which side.) Solder the shield braid of your cable
+to the other side. Connect ropes, nylon string or whatever to the
+end insulators and haul your antenna skyward. Get it as high as
+you can and as straight as possible. Don’t hesitate to bend your
+dipole if that’s what it takes to make it fit.
+Once your dipole is safely airborne, power up your transmitter
+and check the SWR at many points throughout the band. (It helps
+if you can plot the results on graph paper.) If you see that the
+SWR is getting lower as you move lower in frequency, your
+antenna is too long. Trim a couple of inches from each end and
+try again. On the other hand, if you see that the SWR is getting
+higher as you go lower in frequency, your antenna is too short.
+You’ll need to add wire to both ends and make another series of
+measurements.
+When you’ve finished trimming your dipole, you’ll probably end
+up with an SWR of 1.5:1 or less at the center frequency, rising to
+2:1 or somewhat higher at either end of the band. Don’t expect a
+1:1 SWR across the entire band. By carefully trimming the
+antenna you can move the low-SWR portion to cover your
+favorite frequencies.
+         Suggested Dipole Wire Length (Based on 14 AWG Wire)2
+     Frequency         Non-Insulated Wire (ft)       Insulated Wire (ft)
+    1.900 MHz                  246.4                       236.4
+    3.800 MHz                  123.2                       118.2
+    3.900 MHz                  120.0                       114.0
+    5.370 MHz                  87.2                         42.8
+    7.200 MHz                  65.0                         61.8
+    14.200 MHz                 33.0                         31.4
+
+
+2
+ The lengths shown are the overall length. Each leg of the dipole is one
+half (1/2) of the length shown.
+
+
+
+AUXFOG                                                                 D-7
+
+=== page 100 ===
+D.2         Emergency Center of Activity Frequencies for
+                  Amateur Radio
+
+The IARU (International Amateur Radio Union) Region 2
+(American Continent) has adopted band plans for various
+activities within the Amateur Radio frequency allocations. The
+plan adopted October 8, 2008 suggests the following frequencies
+as the Center-of-Activity for Emergency communications in
+Region 2.
+               BAND                       DIAL FREQUENCY (kHz)
+               80M                               3750, 3985
+               40M                               7240, 7275
+               *60M3                       5330.5, 5346.5, 5357.0,
+                                              5371.5, 5403.5
+               20M                             14300 (Global)
+               17M                             18160 (Global)
+               15M                             21360 (Global)
+
+
+The International Amateur Radio Union (IARU) published a list of
+“Emergency Center of Activity Frequencies” within the 15, 17, 20,
+40, and 80 meter amateur radio frequency bands. The
+Emergency Center of Activity Frequency list is based on
+recommendations and agreements following Global Amateur
+Radio Emergency Communications conferences.
+
+
+
+
+3
+  Note that the 60M frequencies are not part of the IARU
+recommendations; those are US frequencies as allocated by the FCC
+under Part 97 of their Rules and regulations
+
+
+
+AUXFOG                                                               D-8
+
+=== page 101 ===
+Emergency Center of Activity frequencies are generally known
+frequencies agreed upon across multiple IARU regions. These
+frequencies are points of activity where operators may be
+expected to congregate and/or operate in times of emergency.
+There is no guarantee the frequencies will be monitored or
+active.
+Best practices relating to the use of Emergency Center of Activity
+frequencies includes the following:
+         Establish contact on the desired frequency as
+          appropriate, then move to, or near, the Center of
+          Activity frequencies to pass traffic or conduct
+          operations
+         Tune to or near Center of Activity frequencies for
+          emergency operations
+
+NOTES:
+
+
+
+
+AUXFOG                                                          D-9
+
+=== page 102 ===
+NOTES:
+
+=== page 103 ===
+ Appendix E            Connectors
+
+E.1            RJ-45 Wiring
+
+                  T568A (less common)           T568B (more common)
+Pin     Pair       Color          Name            Color           Name
+1        2      white/ green    RecvData+     white/orange       TxData +
+2        2         green        RecvData-        orange          TxData -
+3        3     white/orange      TxData +      white/green      RecvData+
+4        1          blue                           blue
+5        1       white/blue                     white/blue
+6        3        orange         TxData -         green         RecvData-
+7        4      white/brown                    white/brown
+8        4         brown                          brown
+    Note that the odd pin numbers are always the white-with-stripe color.
+
+
+
+
+A straight cable has both ends the same – both T568A (older
+standard) or both T568B (newer Standard). A crossover cable
+has one end wired as T568A, the other as T568B.
+
+
+AUXFOG                                                                 E-1
+
+=== page 104 ===
+E.2            RS-232 Connectors (DB9 and DB25)
+
+“Front” refers to the ends with the pins; “rear” refers to the end
+with the cable. The following is a view of the pins. Looking at the
+
+
+
+
+front of the female connector (rear of male):
+
+Same for DB25, except top pins 13-1, bottom 25-14 (left to right)
+
+         DB9          DB25                        Signal
+         1             8         Carrier Detect
+         2             3         Receive Data
+         3             2         Transmit Data*
+         4            20         Data Terminal Ready*
+         5            1,7        Ground **
+         6             6         Data Set Ready
+         7             4         Request to Send*
+         8             5         Clear to Send
+         9            22         Ring Indicator
+
+      * An output from the computer to the outside world.
+      ** On the DB25, 1 is the protective ground, 7 is the signal
+         ground.
+
+
+
+
+AUXFOG                                                              E-2
+
+=== page 105 ===
+E.3           RF Connectors
+
+ BNC
+                                      PL 259
+ Banana
+                                      Male
+ Male
+
+
+ BNC                                  SO
+ Barrel                               239
+ Female                               Barrel
+
+
+                                      SO-
+ BNC
+                                      239
+ Male
+                                      Female
+
+
+                                      Type
+ BNC T                                “N”
+                                      Male
+
+
+ Lightning
+                                      Type
+ Protection
+                                      “N”
+ Type “N”
+                                      Barrel
+ Female
+
+ Lightning
+ Protecting
+ Type “N”
+ Female
+
+                                   Courtesy of Dave Jordan / WA3GIN
+* Corporate and product names are used for illustration, no endorsement
+  is implied.
+
+
+AUXFOG                                                              E-3
+
+=== page 106 ===
+NOTES:
+
+
+
+
+AUXFOG   E-4
+
+=== page 107 ===
+ Appendix F         Cable Properties
+
+
+
+                   Attenuation (dB per 100 feet)
+
+           MHz            1      30       150      500      1000
+
+   RG-174                 .77    4.46    10.76      21.8    33.64
+
+   LMR-100A®              .70    3.91      8.9     16.68    24.12
+
+   RG-58                  .36    2.12     5.10     10.30    15.86
+
+   LMR-200®               .32    1.76     3.98      7.33    10.47
+
+   RG-59                  .29    1.66     3.85      7.36    10.84
+
+   RG-8X                  .28    1.64     4.15      8.87    14.22
+
+   LMR-240®               .24    1.34     3.02      5.59     8.00
+
+   RG-8                   .12     .68     1.58      3.02     4.47
+
+   9913                  .02      .08      1.7       2.9      4.4
+
+   RG-213                .19     1.11     2.65      5.23     8.17
+
+   LMR-400®              .12      .66     1.52      2.84     4.10
+
+   BURY-FLEX™            .14      .78     1.77      3.30     4.76
+
+   Values indicated are approximate and for comparison purposes
+   only.
+   LMR® is a registered trademark of Times Microwave Systems.
+
+
+                                   Compiled by Tom Brown / N4TAB
+
+
+
+
+AUXFOG                                                             F-1
+
+=== page 108 ===
+NOTES:
+
+
+
+
+AUXFOG   F-2
+
+=== page 109 ===
+ Appendix G         Coded Squelch Systems
+
+G.1          Continuous Tone Coded Squelch System
+                    (CTCSS) Tones and Codes
+
+     CTCSS Sorted By PL Code          CTCSS Sorted By Frequency
+PL    Frequency PL Frequency      Frequency PL Frequency PL
+1A       103.5   9Z      229.1       67.0    XZ      136.5     4Z
+1B       107.2   M1      203.5       69.3    WZ      141.3     4A
+1Z       100.0   M2      210.7       71.9    XA      146.2     4B
+2A       114.8   M3      218.1       74.4    WA      151.4     5Z
+2B       118.8   M4      225.7       77.0    XB      156.7     5A
+2Z       110.9   M5      223.6       79.7    WB      162.2     5B
+3A       127.3   M6      241.8       82.5    YZ      167.9     6Z
+3B       131.8   M7      250.3       85.4    YA      173.8     6A
+3Z       123.0   WA       74.4       88.5    YB      179.9     6B
+4A       141.3   WB       79.7       91.5    ZZ      186.2     7Z
+4B       146.2   WZ       69.3       94.8    ZA      192.8     7A
+4Z       136.5   XA       71.9       97.4    ZB      203.5    M1
+5A       156.7   XB       77.0       100.0   1Z      206.5     8Z
+5B       162.2   XZ       67.0       103.5   1A      210.7    M2
+5Z       151.4   YA       85.4       107.2   1B      218.1    M3
+6A       173.8   YB       88.5       110.9   2Z      223.6    M5
+6B       179.9   YZ       82.5       114.8   2A      225.7    M4
+6Z       167.9   ZA       94.8       118.8   2B      229.1     9Z
+7A       192.8   ZB       97.4       123.0   3Z      241.8    M6
+7Z       186.2   ZZ       91.5       127.3   3A      250.3    M7
+8Z       206.5                       131.8   3B
+
+
+CTCSS refers to subaudible tones which are used to access a
+repeater or open the squelch on a receiver. The term “PL Code”
+is a registered trademark of Motorola. These may be used when
+programming transmit and receive frequencies into a transceiver.
+CTCSS tones are used in order to minimize co-channel
+
+AUXFOG                                                         G-1
+
+=== page 110 ===
+interference and/or to “mask” unwanted transmissions. A
+repeater configured to require a CTCSS tone will remain silent
+until it receives a transmission from a radio sending the correct
+CTCSS tone. Likewise, a radio configured with a CTCSS tone on
+the receive side will not open squelch unless the transmitting
+station sends the correct tone. Communications Plans (ICS Form
+205) should list any required CTCSS tones. Use the tables below
+when searching for the complete CTCSS tone frequency, or to
+determine a CTCSS tone frequency when provided with a PL
+Code.
+NOTES:
+
+
+
+
+AUXFOG                                                     G-2
+
+=== page 111 ===
+G.2         Digital Coded Squelch (DCS) Codes
+
+
+
+
+DCS codes are a newer form of coded squelch that was added to offer
+additional options beyond the CTCSS tones. Some older radios do not
+have the ability to utilize DCS codes. DCS codes function the same and
+are utilized in a similar manner to CTCSS tones. Communications Plans
+documented on an ICS Form 205 should list any required DCS codes
+needed when programming radios. Use the tables below when
+searching for valid DCS codes.
+
+
+AUXFOG                                                              G-3
+
+=== page 112 ===
+G.3        Network Access Codes (NAC)
+
+P25 Digital Codes
+
+NAC – Network Access Codes
+         $293     default NAC
+         $F7E     receiver will unsquelch with any incoming
+                  NAC
+         $F7F     a repeater with this NAC will allow incoming
+                  signals to be repeated with the NAC intact
+TGID – Talkgroup ID
+         $0001 default
+         $0000 no-one, talkgroup with no users – used for
+                  individual call
+         $FFFF talkgroup which includes everyone
+Unit ID
+         $000000 no-one – never associated with a radio unit
+         $000001-$98767F for general use
+         $989689-$FFFFFE for talkgroup use or other special
+                              purposes
+         $FFFFFF designates everyone – used when
+                  implementing a group call with a TGID3
+
+NOTES:
+
+
+
+
+AUXFOG                                                       G-4
+
+=== page 113 ===
+ Appendix H         GMRS/FRS
+
+H.1         General Mobile Radio Service (GMRS)
+
+The General Mobile Radio Service (GMRS) is in the 462 - 467 MHz
+spectrum range, and is covered under Part 95 of Title 47 CFR. The
+most common use of GMRS spectrum is short-distance, two-way
+personal/family communications using small, portable hand-held
+devices that function similar to walkie-talkies.
+Similar services include the Family Radio Service (FRS) and the
+Multi-Use Radio Service (MURS). Some GMRS channels are shared
+with FRS, however FRS is narrowband and GMRS is usually
+wideband, and therefore interoperability between the two may not be
+reliable.
+H.1.1       Licensing
+GMRS licensing requirements are contained in Part 95 of Title 47
+CFR. An individual FCC license is required to operate on a General
+Mobile Radio Service (GMRS) system. Licenses are issued for a
+five-year term and can be renewed between 90 days prior to the
+expiration date and up to the actual expiration date of the license.
+A GMRS system licensed to a non-individual prior to July 31, 1987 is
+also eligible for renewal, but the licensee may not make any major
+modification to the system.
+You can apply for a GMRS license if you are 18 years or older and
+not a representative of a foreign government. If you receive a
+license, any family member, regardless of age, can operate GMRS
+stations and units within the licensed system.
+You can find information about GMRS licenses in the Universal
+Licensing System (ULS). The ULS radio service code and
+description for GMRS is ZA – General Mobile Radio Service.
+
+
+
+
+AUXFOG                                                             H-1
+
+=== page 114 ===
+H.1.2      Channels
+GMRS Repeater Outputs: (25 KHz)
+        Inputs are + 5 MHz
+        Simplex prohibited on repeater inputs
+        If CTCSS is required, try 141.3
+        * Nationwide traveler’s assistance
+
+                       Frequency
+                       462.5500
+                       462.5750
+                       462.6000
+                       462.6250
+                       462.6500
+                        462.6750 *
+                       462.7000
+                       462.7250
+
+GMRS Interstitial Frequencies:
+        Simplex, not more than 5 watts
+        ** Shared with FRS
+
+                      Frequency **
+                        462.5625
+                        462.5875
+                        462.6125
+                        462.6375
+                        462.6625
+                        462.6875
+                        462.7125
+
+
+AUXFOG                                           H-2
+
+=== page 115 ===
+FRS Frequencies:
+     Channels 1-7 shared with GMRS
+                 Channel   Frequency
+                    1      462.5625
+                    2      462.5875
+                    3      462.6125
+                    4      462.6375
+                    5      462.6625
+                    6      462.6875
+                    7      462.7125
+                    8      467.5625
+                    9      467.5875
+                   10      467.6125
+                   11      467.6375
+                   12      467.6625
+                   13      467.6875
+                   14      467.7125
+NOTES:
+
+
+
+
+AUXFOG                                 H-3
+
+=== page 116 ===
+NOTES:
+
+
+
+
+AUXFOG   H-4
+
+=== page 117 ===
+ Appendix I          Incident Command System (ICS)
+
+I.1          Basic ICS Organization
+
+I.1.1        ICS Organizational Chart
+The ICS organizational chart is a graphic representation of
+the incident, including:
+           Positions and functions activated
+           Chain of command
+           Reporting relationships
+           Responsibilities delegated
+           Information flow
+By principle, NIMS is a framework for interoperability and
+compatibility. ICS is modular and scalable system suitable for
+incidents and events of all types and sizes. Common
+terminology, which covers organizational functions, resource
+descriptions, and incident facilities, is a central part of NIMS
+that is particularly important for good communications.
+Therefore, appropriate and consistent use of these terms and
+organizational elements is important when creating ICS
+organizations.
+
+
+NOTES:
+
+
+
+
+AUXFOG                                                        I-1
+
+=== page 118 ===
+NOTES:
+
+
+
+
+AUXFOG   I-2
+
+=== page 119 ===
+                                                                                                                      I-3
+                                                       Incident
+                                                      Command
+Incident Command System – Basic
+
+
+
+
+                                                                                          Command Staff:
+                                                                  Public Information
+                                                                        Officer           Provide information,
+                                                                                          safety, and liaison
+                                                                       Safety
+                                                                       Officer            services for the
+                                                                                          entire organization.
+                                                                       Liaison
+                                                                       Officer
+Organization
+
+
+
+
+                                                                                                  General Staff:
+                                  Operations   Planning           Logistics       Finance/Admin   Delegated
+                                   Section     Section             Section            Section
+                                                                                                  functional
+                                                                                                  responsibilities.
+
+
+
+
+                                                                                                                      AUXFOG
+I.1.2
+
+=== page 120 ===
+I.1.3    Expanded ICS Organization
+
+
+
+
+AUXFOG                               I-4
+
+=== page 121 ===
+                                                                                       I-5
+Logistics Section Communications Unit
+
+
+
+
+                                                      Logistics Section
+                                           Service Branch          Support Branch
+                                        Communications                     Supply
+                                            Unit                            Unit
+                                           Medical                        Facilities
+                                            Unit                            Unit
+                                             Food                    Ground Support
+                                             Unit                         Unit
+
+
+
+
+                                                                                       AUXFOG
+I.1.4
+
+=== page 122 ===
+I.1.5    Communications Unit Organizational
+         Structure
+
+
+
+
+AUXFOG                                        I-6
+
+=== page 123 ===
+I.1.6    ICS Position Titles
+
+
+
+
+AUXFOG                         I-7
+
+=== page 124 ===
+I.2           Communications Unit Position Descriptions
+
+I.2.1         Auxiliary Communications
+Auxiliary Communications, or “AuxComm”, refers to
+organizations and personnel which provide various types of
+emergency communications support to emergency management,
+public safety, and other government agencies. AuxComm
+services are typically voluntary, and are commonly provided by
+amateur radio communicators, but may also include other
+volunteer organizations which have established relationships with
+the government organizations they support.
+
+AuxComm services include emergency, backup, or supplemental
+communications support to government or non-government
+agencies during unexpected emergencies, planned events, or
+training exercises. AuxComm resources include a wide array of
+communications technology and personnel expertise which may
+be activated or deployed within the Communications Unit of the
+ICS organization. Auxiliary Communications personnel are
+considered Technical Specialists (THSPs) within the
+Communications Unit organizational structure.
+
+I.2.2         Communications Unit Leader (COML)
+        1.   Plans and manages the technical and operational
+             functions of the Communications Unit during an
+             incident or event
+        2.   Supervises the Communications Unit. Manages
+             Communications Unit personnel (INCM, RADO, COMT,
+             THSP)
+        3.   Participates in incident action planning.
+        4.   Prepares the Incident Radio Communications Plan
+             (ICS Form 205)
+
+
+
+AUXFOG                                                         I-8
+
+=== page 125 ===
+I.2.3          Incident Communications Center Manager (INCM)
+        1.   Establishes and manages an Incident Communications
+             Center (ICC)
+        2.   Supervises RADO positions
+        3.   Assists the COML
+
+I.2.4          Radio Operator (RADO)
+        1.   Staff positions in the ICC
+        2.   Responsible for documenting radio and telephone
+             messages
+        3.   Incident Dispatchers, Tactical Dispatchers, and
+             Telecommunicator Emergency Response Taskforce
+             (TERT) team members may be assigned to RADO
+             positions by a COML
+        4.   RADOs, Incident Dispatchers, Tactical Dispatchers,
+             and TERT team members typically receive specialized
+             training to operate in an incident-based environment
+
+I.2.5          Incident Communications Technician (COMT)
+        1.   Responsible for supporting the technical functions of
+             the Communications Unit
+        2.   Install, test, troubleshoot communications systems
+        3.   Identify requirements for radio system coverage
+        4.   Support battery needs
+        5.   Resolve interference issues
+        6.   Program radios
+        7.   Maintain/repair equipment
+
+I.2.6          Technical Specialist (THSP)
+        1.   Possesses expertise in specific types of
+             communications technology (e.g., audio gateways,
+             radio caches, telephone, data, mobile communications
+             assets, auxiliary communications)
+
+AUXFOG                                                         I-9
+
+=== page 126 ===
+        2.   Possess a particular skill or qualification involving
+             communications technology, e.g., geographic
+             information systems (GIS), Amateur Radio, information
+             technology (IT), radio programming
+
+I.3           External Support to the Communications Unit
+
+I.3.1         Communications Coordinator (COMC)
+        1.   The COMC is not technically part of the
+             Communications Unit, but serves as an interface to
+             COMLs in the field
+        2.   Provides support to the Communications Unit and
+             COML
+        3.   Responsibilities frequently performed by ESF #2
+             representative in an EOC, or a Public Safety
+             Communications Center supervisor. May operate at the
+             local, regional, state, or federal levels
+        4.   Performs frequency coordination responsibilities within
+             a region or a state during an incident or event
+        5.   Reviews Incident Radio Communications Plans to
+             ensure communications channels / talkgroups are
+             allocated and used effectively. Works with the COML to
+             assign channel/talkgroup resources in support of the
+             Incident Radio Communications Plan
+        6.   Coordinates among multiple incident sites, dispatch
+             centers, incident command personnel, etc., to prevent
+             or resolve interference issues
+
+NOTES:
+
+
+
+
+AUXFOG                                                        I-10
+
+=== page 127 ===
+I.4         ICS Roles and Responsibilities
+
+Incident Command - sets the incident objectives, strategies, and
+priorities, and has overall responsibility at the incident or event.
+Command Staff Positions - assigned to carry out staff functions
+needed to support the Incident Commander.
+Public Information Officer - the conduit for information to
+internal and external stakeholders, including the media.
+Safety Officer - monitors safety conditions and develops
+measures for assuring the safety of all assigned personnel.
+Liaison Officer - the primary contact for supporting
+organizations that are assisting at an incident, but are not
+participating within the ICS structure.
+General Staff Positions - responsible for the functional aspects
+of the incident command structure.
+Operations - conducts tactical operations to carry out the plan.
+Develops the defined objectives and organization, and directs all
+tactical resources.
+Planning - prepares and documents the Incident Action Plan to
+accomplish the objectives, collects and evaluates information,
+maintains resource status, and maintains documentation for
+incident records.
+Logistics - provides support, resources, and all other services
+needed to meet the operational objectives.
+Finance/Administration - monitors costs related to the incident.
+Provides accounting, procurement, time recording, and cost
+analyses.
+Section - the organizational level having functional responsibility
+for primary segments of incident management (Operations,
+Planning, Logistics, Finance/Administration). The Section level is
+organizationally between Branch and Incident Commander.
+
+
+AUXFOG                                                           I-11
+
+=== page 128 ===
+Branch - the organizational level having functional, geographical,
+or jurisdictional responsibility for major parts of the incident
+operations. The Branch level is organizationally between Section
+and Division/Group in the Operations Section, and between
+Section and Units in the Logistics Section. Branches are
+identified by the use of Roman Numerals, by function, or by
+jurisdiction name.
+Division - the organizational level having responsibility for
+operations within a defined geographic area. The Division level is
+organizationally between Branches and Strike Teams.
+Group - groups are established to divide the incident into
+functional areas of operation. Groups are located between
+Branches and Resources.
+Unit - the organizational element having functional responsibility
+for a specific incident planning, logistics, or finance/administration
+activity.
+Task Force - a group of resources with common
+communications and a leader that may be pre-established and
+sent to an incident, or formed at an incident.
+Strike Team - specified combinations of the same kind and type
+of resources, with common communications and a leader.
+Single Resource - an individual piece of equipment and its
+personnel complement, or an established crew or team of
+individuals with a defined work supervisor that can be used on an
+incident.
+
+
+NOTES:
+
+
+
+
+AUXFOG                                                         I-12
+
+=== page 129 ===
+I.5          ICS Forms
+
+The ICS uses a series of standard forms and supporting
+documents that convey directions for the accomplishment of the
+objectives and distributing information. Listed below are the
+standard ICS form titles and descriptions of each form:
+
+
+
+ Standard Form
+                                        Description
+      Title
+Incident Briefing   Provides the Incident Command/Unified Command
+ICS 201             and General Staffs with basic information regarding
+                    the incident situation and the resources allocated to
+                    the incident. This form also serves as a permanent
+                    record of the initial response to the incident.
+Incident            Describes the basic strategy and objectives for use
+Objectives          during each operational period.
+ICS 202
+Organization        Provides information on the response organization
+Assignment List     and personnel staffing.
+ICS 203
+Assignment List     Used to inform personnel of assignments. After
+ICS 204             Incident Command/Unified Command approve the
+                    objectives, staff members receive the assignment
+                    information contained in this form.
+Incident Radio      Provides, in one location, information on the
+Communications      assignments for all communications equipment for
+Plan ICS 205        each operational period. The plan is a summary of
+                    information. Information from the Incident
+                    Communications Plan on frequency assignments
+                    can be placed on the appropriate Assignment form
+                    (ICS Form 204).
+
+
+
+
+AUXFOG                                                            I-13
+
+=== page 130 ===
+ Standard Form
+                                        Description
+      Title
+Incident Radio      The Communications List (ICS 205A) records
+Communications      methods of contact for incident personnel. While
+Plan ICS 205A       the Incident Radio Communications Plan (ICS 205)
+                    is used to provide information on all radio
+                    frequencies down to the Division/Group level, the
+                    ICS 205A indicates all methods of contact for
+                    personnel assigned to the incident (radio
+                    frequencies, phone numbers, pager numbers, etc.),
+                    and functions as an incident directory.
+Medical Plan        Provides information on incident medical aid
+ICS 206             stations, transportation services, hospitals, and
+                    medical emergency procedures.
+Incident Status     Summarizes incident information for staff members
+Summary             and external parties, and provides information to
+ICS 209             the Public Information Officer for preparation of
+                    media releases.
+Incident Check-In   Used to check in personnel and equipment arriving
+List ICS 211        at or departing from the incident. Check-in/out
+                    consists of reporting specific information that is
+                    recorded on the form.
+General             Used by:
+Message                Incident dispatchers to record incoming
+ICS 213                 messages that cannot be orally transmitted to
+                        the intended recipients.
+                       EOC and other incident personnel to transmit
+                        messages via radio or telephone to the
+                        addressee.
+                       Incident personnel to send any message or
+                        notification that requires hard-copy delivery to
+                        other incident personnel.
+Activity Log ICS    Provides a record of unit activities. Unit Logs can
+214                 provide a basic reference from which to extract
+                    information for inclusion in any after-action report.
+
+
+
+AUXFOG                                                                I-14
+
+=== page 131 ===
+ Standard Form
+                                      Description
+      Title
+Operational        Documents decisions made concerning resource
+Planning           needs for the next operational period. The Planning
+Worksheet ICS      Section uses this Worksheet to complete
+215                Assignment Lists, and the Logistics Section uses it
+                   for ordering resources for the incident. This form
+                   may be used as a source document for updating
+                   resource information on other ICS forms such as
+                   the ICS 209.
+Incident Action    Communicates to the Operations and Planning
+Plan Safety        Section Chiefs safety and health issues identified
+Analysis           by the Safety Officer.
+ICS 215A
+Communications     This worksheet is prepared prior to an incident with
+Resource           complete details of available channels/talkgroups in
+Availability       a given area. This document should include all
+Worksheet 217A     public safety frequencies/talkgroups available (with
+                   established use agreements), regardless of
+                   agency, discipline or ownership, with the
+                   understanding that authorization may be required to
+                   use them.
+Air Operations     Provides information on air operations including the
+Summary            number, type, location, and specific assignments of
+ICS 220            helicopters and fixed-wing aircraft.
+General Plan ICS   Addresses long-term objectives approved by
+226                Incident Command/ Unified Command. These
+                   objectives are often expressed as milestones (i.e.,
+                   timeframes for the completion of all and/or portions
+                   of incident response operations). A General Plan
+                   should identify the major tasks to be carried out
+                   through to the end of emergency response
+                   operations, the duration of the tasks, and the major
+                   equipment and personnel resources needed to
+                   accomplish the tasks within the specified duration.
+
+
+
+AUXFOG                                                          I-15
+
+=== page 132 ===
+ Standard Form
+                                    Description
+      Title
+ICS 309          The Communications Log may be used to record
+                 telephone or radio traffic when other means are not
+                 available. It may serve as the only record of
+                 communication or tactical actions.
+
+
+NOTES:
+
+
+
+
+AUXFOG                                                       I-16
+
+=== page 133 ===
+I.5.1    ICS Form 205
+
+
+
+
+AUXFOG                  I-17
+
+=== page 134 ===
+I.5.2    ICS Form 205A
+
+
+
+
+AUXFOG                   I-18
+
+=== page 135 ===
+I.5.3    ICS Form 213
+
+
+
+
+AUXFOG                  I-19
+
+=== page 136 ===
+I.5.4    ICS Form 214
+
+
+
+
+AUXFOG                  I-20
+
+=== page 137 ===
+I.5.5    ICS Form 217A
+
+
+
+
+AUXFOG                   I-21
+
+=== page 138 ===
+NOTES:
+
+
+
+
+AUXFOG   I-22
+
+=== page 139 ===
+ Appendix J       Standard Phonetic Alphabet and its
+                            Equivalents
+                       International
+         Character                   Morse Code
+                         Phonetic
+              A            Alpha        ▬
+              B            Bravo      ▬
+              C           Charlie     ▬▬
+              D            Delta       ▬
+              E            Echo           
+              F           Foxtrot     ▬
+              G              Golf     ▬▬
+              H            Hotel       
+              I             India        
+              J            Juliet    ▬▬▬
+              K              Kilo     ▬▬
+              L             Lima      ▬
+              M             Mike       ▬▬
+              N          November       ▬
+              O            Oscar      ▬▬▬
+              P            Papa       ▬▬
+              Q           Quebec     ▬▬▬
+              R           Romeo        ▬
+              S            Sierra       
+              T            Tango         ▬
+              U           Uniform      ▬
+              V            Victor     ▬
+              W           Whiskey     ▬▬
+              X            X-ray      ▬▬
+              Y           Yankee     ▬▬▬
+              Z             Zulu      ▬▬
+
+
+AUXFOG                                                 J-1
+
+=== page 140 ===
+NOTES:
+
+
+
+
+AUXFOG   J-2
+
+=== page 141 ===
+Appendix K    AUXFOG URL/Website Listing
+American Radio Relay League (ARRL): www.arrl.org
+APCO International: www.apcointl.org
+CASM: publicsafetytools.info
+Civil Air Patrol: www.gocivilairpatrol.com
+COML-COMT Yahoo Group: groups.yahoo.com/group/OEC-
+COML
+DHS OEC:
+www.dhs.gov/xabout/structure/gc_1189774174005.shtm
+EMAC: www.emacweb.org
+FCC Enforcement Bureau: www.fcc.gov/eb
+FCC Public Safety & Homeland Security Bureau:
+www.fcc.gov/pshs
+FCC Special Temporary Authority (STA):
+www.fcc.gov/pshs/services/sta.html
+FCC ULS: wireless.fcc.gov/uls
+FEMA: www.fema.gov
+FEMA Acronyms, Abbreviations, and Terms:
+www.fema.gov/fema-acronyms-abbreviations-and-terms
+FEMA Resource Typing:
+www.fema.gov/pdf/emergency/nims/incident_mgmt.pdf
+FEMA Training and Education: training.fema.gov
+First Responder Communities of Practice:
+https://communities.firstresponder.gov
+Geographic Area Coordination Centers: gacc.nifc.gov/
+Government Emergency Telecommunications Service (GETS):
+dhs.gov/government-emergency-telecommunications-service-
+gets
+Government Printing Office: www.gpo.gov
+ICS Interactive Forms:
+www.fema.gov/pdf/emergency/nims/ics_forms_2010.pdf
+
+
+AUXFOG                                                     K-1
+
+=== page 142 ===
+International Telecommunication Union (ITU): www.itu.int
+Lessons Learned Information Sharing: www.llis.gov
+National Emergency Number Association: www.nena.org
+National Geographic Area Coordination Center: gacc.nifc.gov
+National Institute of Standards and Technology (NIST):
+www.nist.gov
+National Interagency Fire Center (NIFC): www.nifc.gov
+National Interagency Incident Communications:
+www.nifc.gov/NIICD (case sensitive)
+National Interoperability Information Exchange (NIIX):
+www.niix.org
+National Oceanic and Atmospheric Administration (NOAA):
+www.noaa.gov
+National Public Safety Telecommunications Council:
+www.npstc.org
+National Regional Planning Council (NRPC) www.nrpc.us
+National Telecommunications & Information Admin (NTIA):
+www.ntia.doc.gov
+National Weather Service: weather.gov
+National Wildfire Coordinating Group (NWCG): www.nwcg.gov
+Naval Oceanography Weather Portal: www.usno.navy.mil
+NIMS Information: www.fema.gov/emergency/nims
+NPSTC: www.npstc.org
+NTIA Manual of Regulations and Procedures for Federal Radio
+Frequency Management: www.ntia.doc.gov/page/2011/manual-
+regulations-and-procedures-federal-radio-frequency-
+management-redbook
+OEC Public Safety Technical Assistance Tools:
+publicsafetytools.info
+Radio Reference: www.radioreference.com
+Red Cross Safe and Well: www.redcross.org/safeandwell
+SAFECOM: www.safecomprogram.gov
+Telecommunicator Emergency Response Taskforce: www.njti-
+tert.org
+
+
+AUXFOG                                                    K-2
+
+=== page 143 ===
+Title 47 Code of Federal Regulations: http://www.ecfr.gov/cgi-
+bin/text-idx?c=ecfr&tpl=/ecfrbrowse/Title47/47tab_02.tpl
+USGS: www.usgs.gov
+USGS Topo Maps: topomaps.usgs.gov
+Weather Underground: www.wunderground.com
+Wireless Priority Service (WPS): www.dhs.gov/wps
+
+
+NOTES:
+
+
+
+
+AUXFOG                                                           K-3
+
+=== page 144 ===
+NOTES:
+
+
+
+
+AUXFOG   K-4
+
+=== page 145 ===
+ Appendix L     Glossary and Terms
+
+ACS           Auxiliary Communications Service
+ARES          Amateur Radio Emergency Service
+ARRL          American Radio Relay League
+ATM           Automated Teller Machine
+AUXCOMM       Auxiliary Communications
+AUXFOG        Auxiliary Field Operations Guide
+AWG           American Wire Gauge
+CB            Citizens Band
+CERT          Community Emergency Response Team
+CFR           Code of Federal Regulations
+COML          Communications Unit Leader
+COMT          Incident Communications Technician
+CTCSS         Continuous Tone-Coded Squelch System
+DC            Direct Current
+DCS           Digital Coded Squelch
+DHS           Department of Homeland Security
+EMA           Emergency Management Agency
+EMCOMM        Emergency Communications
+EOC           Emergency Operations Center
+
+
+AUXFOG                                               L-1
+
+=== page 146 ===
+ETA      Estimated Time of Arrival
+FCC      Federal Communications Commission
+FOG      Field Operations Guide
+FRS      Family Radio Service
+         Government Emergency
+GETS
+         Telecommunications Service
+GIS      Geographic Information System
+GMRS     General Mobile Radio Service
+GPS      Global Positioning System
+HAZMAT   Hazardous Materials
+HF       High Frequency
+IARU     International Amateur Radio Union
+ICS      Incident Command System
+INCM     Incident Communications Center Manager
+MURS     Multi-Use Radio Service
+NAC      Network Access Code
+         National Interoperability Field Operations
+NIFOG
+         Guide
+NIMS     National Incident Management System
+         National Institute of Standards and
+NIST
+         Technology
+
+
+
+
+AUXFOG                                                L-2
+
+=== page 147 ===
+         National Oceanic and Atmospheric
+NOAA
+         Administration
+         National Telecommunications and
+NTIA
+         Information Administration
+NWS      National Weather Services
+OEC      Office of Emergency Communications
+OEM      Office of Emergency Management
+OES      Office of Emergency Services
+PSTN     Public Switched Telephone Network
+RACES    Radio Amateur Civil Emergency Service
+         Statewide Communications Interoperability
+SCIP
+         Plan
+RADO     Radio Operator
+RF       Radio Frequency
+SAR      Search and Rescue
+SEOC     State EOC
+SWR      Standing Wave Ratio
+         Telecommunicator Emergency Response
+TERT
+         Taskforce
+THSP     Technical Specialist
+         Tactical Interoperable Communications
+TICP
+         Plan
+UHF      Ultra high frequency
+ULS      Universal Licensing System
+
+AUXFOG                                               L-3
+
+=== page 148 ===
+VHF      Very high frequency
+VOM      Volt-Ohm Milliammeter
+WPS      Wireless Priority Service
+
+
+NOTES:
+
+
+
+
+AUXFOG                               L-4
+
+=== page 149 ===
+NOTES:
+
+
+
+
+AUXFOG   L-5
+
+=== page 150 ===
+NOTES:
+
+
+
+
+AUXFOG   L-6
+
+=== page 151 ===
+NOTES:
+
+
+
+
+AUXFOG   L-7
+
+=== page 152 ===
+NOTES:
+
+
+
+
+AUXFOG   L-8
+
+=== page 153 ===
+NOTES:
+
+
+
+
+AUXFOG   L-9
+
+=== page 154 ===
+NOTES
+
+
+
+
+AUXFOG   L-10
+
+=== page 155 ===
+                          Credits
+                      John E. Peterson*
+                      DHS/OEC/ICTAP
+                Telecommunications Specialist
+                      Tom Brown / N4TAB
+              North Carolina AuxComm Coordinator
+         North Carolina Communications Leader (COML)
+                       Ken Carpenter*
+                      DHS/OEC/ICTAP
+                Telecommunications Specialist
+                   Lee H. Cooper / W5LHC
+                  Senior IT Project Manager
+           Texas Department of State Health Services
+                     Mike Corey / KI1U
+              Emergency Preparedness Manager
+                American Radio Relay League
+                       Sandra K. Dooley
+                       DHS/OEC/ICTAP
+              Functional Area IPT Lead for COMU
+                    David Jordan / WA3GIN
+                   CISO / OEM ESF # 2 Lead
+            Arlington County Government (Virginia)
+                       Randy Kerr*
+                    DHS/OEC/ICTAP
+              AuxComm, COML, COMT Instructor
+                      Hank Koebler, Jr.*
+                      DHS/OEC/ICTAP
+                     AuxComm Instructor
+                         Ross Merlin*
+                       DHS/OEC/ICTAP
+             Senior Telecommunications Specialist
+           * Licensed Amateur Radio Operators with a
+                 General Class license or higher.
+
+
+AUXFOG                                                 L-11
+
+=== page 156 ===
+Homeland
+ Security
+

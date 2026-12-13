@@ -1,0 +1,95 @@
+=== page 1 ===
+Examples of infrastructure threatened by EMP
+
+What are the benefits of EMP hardening?                    Department of Homeland Security
+                                                           National Communications & Coordination Branch
+The major benefit that is derived from EMP                 (NCC)
+hardening can be summed-up in one word,
+                                                           SHARES HF Radio Program
+"survivability."
+                                                           (703) 235-5329
+EMP hardening significantly increases the                  nccshares@dhs.gov
+probability that equipment will survive an EMP
+                                                           www.dhs.gov/shares
+environment and continue to perform its mission
+both during and after exposure to an EMP.                  The mission of the SHAred RESources (SHARES)
+                                                           High Frequency (HF) Radio Program is to support
+Having electronic and communications                       interoperable emergency communications for
+equipment that is operational in a post-EMP                National Security and Emergency Preparedness
+environment is critical to mission                         (NS/EP) use.
+accomplishment and overall success in
+supporting interoperable emergency National
+                                                           NS/EP personnel need to transmit critical messages   SHAred RESources
+Security and Emergency Preparedness (NS/EP)
+                                                           to coordinate emergency operations even when
+                                                           traditional means of communicating via landlines
+                                                                                                                High Frequency Radio
+communications.
+                                                           and cellphones are damaged or destroyed. The         Program -
+The DHS "Electromagnetic Pulse (EMP) Protection
+                                                           SHARES HF Radio Program, administered by the
+                                                           Department of Homeland Security’s
+                                                                                                                Electromagnetic Pulse
+and Restoration Guidelines" is currently available
+for download. Please go to www.dhs.gov/shares,
+                                                           (DHS) National Coordinating Center for               (EMP) Information
+                                                           Communications (NCC), provides an additional
+click on “SHARES Documents” and then
+                                                           means for users with a NS/EP mission to
+“Electromagnetic Pulse (EMP) Protection and
+                                                           communicate when normal methods of
+Resilience Guidelines for Critical Infrastructure
+                                                           communications are unavailable.
+Equipment.
+https://www.dhs.gov/sites/default/files/publications/19_                                                            Revised 09 May 2019
+0307_CISA_EMP-Protection-Resilience-Guidelines.pdf
+
+=== page 2 ===
+                                                       How can I protect against EMP?                          For HF antennas, the protector voltage rating
+                                                   |                                                           needs to be greater than the transmitter peak
+                                                                                                               voltage, with a factor of two margin
+                                                       The easiest and quickest way to reduce equipment        preferable. As a function of power P in watts
+                                                       vulnerabilities to EMP is to turn off non-essential     for 50 Ω systems, this gives a protector
+                                                       equipment and then unplug this equipment from all       voltage rating V of: V=20√P, which is 200 V
+                                                       metallic lines, such as power cords, telephone lines,   for a 100 W system, 400 V for a 400 W system
+                                                       Ethernet cables, and antennas/coaxial cables.           and 630 V for a 1 kW system.
+
+Example of a Gas Discharge Tube used for EMP           Radio systems and electronics should be hardened        An Uninterruptible Power Supply (UPS) or
+Protection                                             and shielded against the effects of EMP.                emergency power generators can provide
+                                                                                                               transient-protection advantages by isolating
+                                                       High Frequency (HF) radios need protection in three
+What is Electromagnetic Pulse (EMP)?                                                                           radio equipment from the commercial AC
+                                                       areas: 1) protection for antennas, 2) protection for    power system, a major source of damaging
+                                                       power connections, and 3) protection for low voltage    transients.
+An electromagnetic pulse (EMP) is a release of         DC connections such as antenna rotators.
+energy caused by a nuclear detonation                                                                          Gas Discharge Tube protectors are
+(NUDET) or from naturally occurring solar              Protective devices must be well grounded using low
+                                                                                                               commercially available from Polyphaser,
+storms. It produces a radiated field that can be       inductance grounding cables as short as possible.       Huber+Suhner, Fischer Custom
+damaging to electronic equipment.                                                                              Communications, Amphenol EMI/EMP
+                                                       A proper ground system is a key factor in achieving
+                                                                                                               Protection Connectors, ETS-Lindgren, and
+Electronics are used to control,                       protection from EMP and lightning strikes.
+                                                                                                               Bourns.
+communicate, compute, store, manage, and
+                                                       A single point grounding system should be installed
+implement nearly every aspect of United
+                                                       to eliminate transient electrical paths through radio
+States civilian life. A catastrophic EMP event
+                                                       equipment and to provide a good physical ground for
+could cause the collapse of critical civilian
+                                                       surge suppression devices.
+infrastructures such as the power grid and
+telecommunications.                                    Electrical power-line protection can be provided with
+                                                       easy-to-install, plug-in transient protectors.
+When a NUDET occurs at high altitude, the
+EMP produced will cover a wide geographic              Coaxial cable is recommended for use as the
+region within the line of sight of the                 transmission line because it provides a certain
+detonation. This broad band, high amplitude            amount of transient surge protection for the attached
+EMP has the capability to produce widespread           equipment.
+and long lasting disruption and damage to the
+critical electronic infrastructure that supports       RF coaxial line protection devices such as a surge
+the fabric of our society.                             protector and gas discharge tubes should be installed
+                                                       on coaxial cables.
+                                                                                                               Example of a coax nuclear EMP protector
+
