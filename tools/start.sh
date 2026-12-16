@@ -113,11 +113,25 @@ fetch_brief() {
 }
 
 fork_and_clone() {
+  local login fork
+  login=$(gh api user --jq .login) || die "cannot read your GitHub login"
+  fork="$login/mars-suite"
   if [ -d mars-suite/.git ]; then
     step "Reusing ./mars-suite"
     cd mars-suite
     git fetch
+    step "Bringing your fork's main up to date with $UPSTREAM"
+    gh repo sync "$fork" --source "$UPSTREAM" ||
+      die "could not sync $fork with $UPSTREAM; fix or delete your fork on GitHub and rerun"
+    git checkout main
+    git pull --ff-only origin main ||
+      die "local main cannot fast-forward; remove ./mars-suite and rerun this script"
   else
+    if gh repo view "$fork" >/dev/null 2>&1; then
+      step "Bringing your existing fork up to date with $UPSTREAM"
+      gh repo sync "$fork" --source "$UPSTREAM" ||
+        die "could not sync $fork with $UPSTREAM; fix or delete your fork on GitHub and rerun"
+    fi
     step "Forking and cloning $UPSTREAM"
     gh repo fork "$UPSTREAM" --clone --remote
     cd mars-suite
