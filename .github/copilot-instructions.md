@@ -10,14 +10,14 @@ This is a **documentation and coordination hub** for the Phoenix Nest MARS Commu
 
 | Repository | Purpose |
 |------------|---------|
-| `pennington_m110a_demod` | Phoenix Nest MIL-STD-188-110A modem (all 12 modes) |
-| `phoenix_sdr` | SDRplay RSP2 Pro integration for I/Q capture |
-| `phoenix_sdr_control` | SDR control GUI for Windows (tuning, gain, filters) |
-| `hf-modem-rpi4` | Raspberry Pi 4 HF modem implementation |
-| `brain_core` | Charles Brain's Cm110s modem wrapped as TCP server (reference) |
-| `phoenix_nest_mars` | MARS operations suite (under development) |
-| `MARS_GIS` | QGIS project for FEMA region maps |
-| `MARS-History-Project` | SME Interview System - AI-powered knowledge capture from HF experts |
+| `mars-suite` | The index, and the one place for issues |
+| `greybeard-ale-public` | The station: ALE scan and link, 110A/110D modems, Codec2 voice, the operator kiosk, deploy tools |
+| `phoenix_nest_mars` | The station's message core: message store, precedence queue, retries and acks |
+| `gale-web-tutorials` | Operator tutorials for the station kiosk |
+| `phoenix-wwv` | WWV/WWVH time-signal detection, used for station timing |
+| `openALE` | Fork of dl3hc/openALE, used by the station for ALE receive |
+
+Frozen or archived repositories (for example `pennington_m110a_demod`, `PC-ALE`, `brain_core`, `phoenix_sdr`) are history only: new work and issues do not go there. File issues on `mars-suite`.
 
 ## Key Technical Parameters
 
