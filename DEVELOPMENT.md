@@ -60,7 +60,7 @@ The AI is a powerful tool, but it's still a tool. The developer's experience and
 
 See individual repository documentation:
 
-- [Modem Architecture](https://github.com/Alex-Pennington/pennington_m110a_demod/blob/master/README.md)
+- [Modem Architecture](https://github.com/Alex-Pennington/greybeard-ale-public/blob/main/third_party/m110-modem/README.md)
 - [SDR Core](https://github.com/Alex-Pennington/phoenix-sdr-core/blob/main/README.md)
 - [WWV Detection](https://github.com/Alex-Pennington/phoenix-wwv/blob/main/README.md)
 - [Waterfall Display](https://github.com/Alex-Pennington/phoenix-waterfall/blob/main/README.md)
