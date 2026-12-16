@@ -11,6 +11,22 @@ body:
         Help us improve the documentation. Clear docs benefit everyone.
 
   - type: dropdown
+    id: repo
+    attributes:
+      label: "Which repo does this belong in?"
+      description: "Pick the repository this is about. Not sure? Choose the last option; we will sort it out."
+      options:
+        - "mars-suite"
+        - "greybeard-ale-public"
+        - "phoenix_nest_mars"
+        - "gale-web-tutorials"
+        - "phoenix-wwv"
+        - "openALE"
+        - "Not sure"
+    validations:
+      required: false
+
+  - type: dropdown
     id: doc-type
     attributes:
       label: "Type of Documentation Issue"

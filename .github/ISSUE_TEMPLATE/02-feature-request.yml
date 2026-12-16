@@ -10,6 +10,22 @@ body:
         # Feature Request
         Thank you for contributing to the project. Please provide enough detail for the dev team to evaluate and prioritize this request.
 
+  - type: dropdown
+    id: repo
+    attributes:
+      label: "Which repo does this belong in?"
+      description: "Pick the repository this is about. Not sure? Choose the last option; we will sort it out."
+      options:
+        - "mars-suite"
+        - "greybeard-ale-public"
+        - "phoenix_nest_mars"
+        - "gale-web-tutorials"
+        - "phoenix-wwv"
+        - "openALE"
+        - "Not sure"
+    validations:
+      required: false
+
   - type: textarea
     id: problem-statement
     attributes:
