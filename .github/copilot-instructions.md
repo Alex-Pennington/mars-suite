@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This repository, **mars-suite**, is the index and the one place for issues for **MARSCOM APP** (Modular Amateur Radio Station Communications Appliance). The actual code lives in separate repositories; this repo holds project-level documentation, development guides, and AI coding primers.
+This repository, **mars-suite**, is the index and the one place for issues for **MARSCOM APP** (Military Amateur Radio Station Communications Appliance). The actual code lives in separate repositories; this repo holds project-level documentation, development guides, and AI coding primers.
 
 **Goal:** Open-source HF digital station software for the Amateur Radio Service on one appliance. The station is ALE scan and link, 110A/110D modems, Codec2 voice, and the operator kiosk.
 
