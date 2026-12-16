@@ -10,6 +10,22 @@ body:
         # Operational Bug Report (SOP)
         Thank you for following protocol and submitting your issue here. To action this request efficiently, all fields below are mandatory. **Incomplete reports will be closed immediately.**
 
+  - type: dropdown
+    id: repo
+    attributes:
+      label: "Which repo does this belong in?"
+      description: "Pick the repository this is about. Not sure? Choose the last option; we will sort it out."
+      options:
+        - "mars-suite"
+        - "greybeard-ale-public"
+        - "phoenix_nest_mars"
+        - "gale-web-tutorials"
+        - "phoenix-wwv"
+        - "openALE"
+        - "Not sure"
+    validations:
+      required: false
+
   - type: markdown
     attributes:
       value: "## 1. The 3 W's: Required Information"
