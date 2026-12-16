@@ -151,7 +151,7 @@ needs_swap() {
 
 # Small machines hang when the agent starts; give them a swapfile.
 ensure_swap() {
-  needs_swap || return 0
+  needs_swap /proc/meminfo || return 0
   step "Adding 2 GB swap (this machine has under 1.5 GB of memory)"
   if [ ! -e /swapfile ]; then
     $SUDO fallocate -l 2G /swapfile 2>/dev/null ||
