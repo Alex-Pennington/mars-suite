@@ -140,6 +140,30 @@ fork_and_clone() {
   grep -qx 'BRIEF.md' .git/info/exclude 2>/dev/null || echo 'BRIEF.md' >> .git/info/exclude
 }
 
+# True when memory is under 1500 MB and no swap is active.
+# Args (for tests): meminfo file, swap listing text.
+needs_swap() {
+  local meminfo="${1:-/proc/meminfo}" active kb
+  active="${2-$(swapon --noheadings --show 2>/dev/null || true)}"
+  kb=$(awk '/^MemTotal:/ { print $2 }' "$meminfo")
+  [ -n "$kb" ] && [ "$kb" -lt $((1500 * 1024)) ] && [ -z "$active" ]
+}
+
+# Small machines hang when the agent starts; give them a swapfile.
+ensure_swap() {
+  needs_swap /proc/meminfo || return 0
+  step "Adding 2 GB swap (this machine has under 1.5 GB of memory)"
+  if [ ! -e /swapfile ]; then
+    $SUDO fallocate -l 2G /swapfile 2>/dev/null ||
+      $SUDO dd if=/dev/zero of=/swapfile bs=1M count=2048 status=none
+    $SUDO chmod 600 /swapfile
+    $SUDO mkswap /swapfile >/dev/null
+  fi
+  $SUDO swapon /swapfile
+  grep -qE '^/swapfile[[:space:]]' /etc/fstab ||
+    echo '/swapfile none swap sw 0 0' | $SUDO tee -a /etc/fstab >/dev/null
+}
+
 install_agent() {
   local bin=copilot
   [ "$AGENT" = claude ] && bin=claude
@@ -187,6 +211,7 @@ main() {
   github_login
   fetch_brief
   fork_and_clone
+  ensure_swap
   install_agent
   final_message
 }
