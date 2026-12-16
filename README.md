@@ -2,7 +2,7 @@
 
 Open-source HF digital station software for the Amateur Radio Service: ALE, MIL-STD-188-110A data and digital voice, on one appliance.
 
-**Start here: [marscom.app](https://marscom.app)** — what the appliance is, alpha sign-up, supported devices, roadmap, tutorials.
+**Start here: [marscom.app](https://marscom.app)** — what the appliance is, alpha sign-up, supported devices, roadmap, tutorials, and [Skywave Proofs](https://marscom.app/skywaves).
 
 **Developer:** Alex Pennington (KY4OLB, formerly AAR4TE / NNN0VOC)  
 **Contact:** projects@organicengineer.com
