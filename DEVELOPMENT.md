@@ -71,7 +71,7 @@ See individual repository documentation:
 
 ## Contributing
 
-Contributions welcome. Please see individual repository CONTRIBUTING.md files for guidelines.
+Contributions welcome. Pick a [good first issue](https://github.com/Alex-Pennington/mars-suite/issues?q=is%3Aopen+label%3A%22good+first+issue%22) on mars-suite, or file a new issue there.
 
 ---
 
