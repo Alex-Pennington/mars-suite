@@ -1,0 +1,19 @@
+# Ubuntu and Debian packages install/build.sh needs on a bare box, one per line.
+# Compiler and build tools
+build-essential
+cmake
+git
+# The message core (phoenix_nest_mars): SQLite, OpenSSL, zlib and expat headers
+libsqlite3-dev
+libssl-dev
+zlib1g-dev
+libexpat1-dev
+# gale-tx, the burst writer
+python3
+python3-numpy
+python3-scipy
+# gale-web, the operator screen
+nodejs
+npm
+# An RTL-SDR receiver (optional for the build; ale-scan drives one when it is found)
+librtlsdr-dev
