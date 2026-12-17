@@ -23,7 +23,7 @@ Open-source HF digital station software for the Amateur Radio Service: ALE, MIL-
 
 Use this to build the station software on a Linux PC. It is tested on Ubuntu 24.04 only. It took 14 to 18 minutes on a box with 4 cores and 8 GB of memory. Other releases are not tested yet.
 
-**It does not set up a radio. It cannot transmit yet.** You get the message core and the operator screen. To join the alpha with a radio, sign up at [marscom.app](https://marscom.app) instead (see above).
+**A plain run does not set up a radio.** You get the message core and the operator screen, and the box cannot transmit. To add a radio, run the same line with `--radio` (see step 13). That radio step is new and has not been run on a real radio yet. To join the alpha with a radio the tested way, sign up at [marscom.app](https://marscom.app) instead (see above).
 
 1. **Get a PC for it.** Use a spare PC with Ubuntu 24.04, kept for the station.
 2. **Check what you need.** You need about 6 GB of free disk space, an account that can use `sudo`, and an internet connection.
@@ -46,6 +46,7 @@ Use this to build the station software on a Linux PC. It is tested on Ubuntu 24.
         ~/.local/bin/appliance-cli setup YOUR-CALL
 
 12. **Open the operator screen.** In a browser on the same PC, go to http://127.0.0.1:4101/
+13. **To set up a radio too (optional).** Type `bash mars-suite/install/build.sh --radio-list` to see the radio models. Then type the build line again with your model and its PTT line (`rts` or `dtr`), for example `bash mars-suite/install/build.sh --radio ft897d --ptt-line rts`. Run it as that line says, with the radio plugged in by USB and switched on. If the installer needs the ports or sound card named, add `--` and its flags at the end, for example `-- --cat-port /dev/serial/by-id/YOUR-LINK`. The last lines say what to do next. The radio step sets things up and keys nothing.
 
 For options, and for what the build puts on your PC, read [install/README.md](install/README.md).
 
