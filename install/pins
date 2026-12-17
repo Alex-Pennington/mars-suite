@@ -1,0 +1,6 @@
+# The public repos install/build.sh builds, each at the commit we last tested on a bare box.
+# Fields: name, clone URL, branch the commit is on, commit. Move a pin only together with a new
+# bare-box run of install/build.sh (docs/install-report.md).
+greybeard-ale-public  https://github.com/Alex-Pennington/greybeard-ale-public.git  main                 a57d42a3eaf40b7844c9d5538dcb5e652f0fabe3
+phoenix_nest_mars     https://github.com/Alex-Pennington/phoenix_nest_mars.git     feat/appliance-core  34272b778dda400a533e2097dcfaa9175d6cf8f2
+pc-ale-2              https://github.com/Alex-Pennington/pc-ale-2.git              main                 7c6b847002ef17d536434327c9bae27a5041a2ba
