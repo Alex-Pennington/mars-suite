@@ -19,10 +19,71 @@ Open-source HF digital station software for the Amateur Radio Service: ALE, MIL-
 
 ---
 
+## Install from the command line
+
+Use this to build the station software on a Linux PC. It is tested on Ubuntu 24.04 only. It took 14 to 18 minutes on a box with 4 cores and 8 GB of memory. Other releases are not tested yet.
+
+**It does not set up a radio. It cannot transmit yet.** You get the message core and the operator screen. To join the alpha with a radio, sign up at [marscom.app](https://marscom.app) instead (see above).
+
+1. **Get a PC for it.** Use a spare PC with Ubuntu 24.04, kept for the station.
+2. **Check what you need.** You need about 6 GB of free disk space, an account that can use `sudo`, and an internet connection.
+3. **Open a terminal.** On Ubuntu, press Ctrl+Alt+T.
+4. **Type this line.** It copies the files. Do not add `--recursive`.
+
+       git clone https://github.com/Alex-Pennington/mars-suite.git
+
+5. **Type this line.** It builds the station software.
+
+       bash mars-suite/install/build.sh
+
+6. **Type your password when it asks.** It asks once, near the start.
+7. **Wait.** Most of the time is compiling. Lines starting `build.sh: ==` show its progress.
+8. **Check the last lines.** They start with `build.sh: done.` That means it worked.
+9. **If a line says `build.sh: FAILED`,** it names the step. Fix what it says. Then type the `bash mars-suite/install/build.sh` line again. Running it again is safe. If you cannot fix it, report it (see the next section).
+10. **If the last lines say there is no systemd user session,** log out and back in. Then type `systemctl --user enable --now appliance-core`.
+11. **Give your station its call.** Use your own call in place of `YOUR-CALL`.
+
+        ~/.local/bin/appliance-cli setup YOUR-CALL
+
+12. **Open the operator screen.** In a browser on the same PC, go to http://127.0.0.1:4101/
+
+For options, and for what the build puts on your PC, read [install/README.md](install/README.md).
+
+---
+
 ## Report a problem or ask a question
 
-- **Public:** questions and bug reports go in **[mars-suite issues](https://github.com/Alex-Pennington/mars-suite/issues)**: one place, whatever part of the station it is about. Please don't open issues in the other repositories. You need a GitHub account.
-- **Private:** alpha testers can also write to us from their status page on [marscom.app](https://marscom.app).
+**Report a bug**
+
+1. **Open the page.** Go to [mars-suite issues](https://github.com/Alex-Pennington/mars-suite/issues). You need a GitHub account.
+2. **Click "New issue".**
+3. **Choose "Bug Report".**
+4. **Pick the repo.** In the box "Which repo does this belong in?" choose the part of the station the bug is about. If you are not sure, choose "Not sure". A failed install belongs in "mars-suite".
+5. **Fill in the other boxes.** Most are required. They are:
+   - "What Happened? (Actual Result)"
+   - "Where Did It Happen? (Location/Context)"
+   - "What Did You Expect? (Expected Result)"
+   - "Reproduction Steps"
+   - "Software Version"
+   - "Operating System"
+   - "System Hardware"
+
+   For "Software Version", a build from `install/build.sh` is "Development Branch". Choose it, and write `installed with install/build.sh` in "Additional Context".
+6. **For a failed install, paste this in "Logs/Screenshots".**
+   - The `build.sh: FAILED` line, and the lines before it.
+   - The output of `grep PRETTY_NAME /etc/os-release`
+   - The output of `nproc`
+   - The output of `free -h`
+7. **Do not paste secrets.** Leave out passwords, keys, station cards and fingerprints.
+8. **Click "Create".**
+
+**Ask a question**
+
+- Use the same issues page. Please don't open issues in the other repositories.
+
+**Report in private**
+
+- Alpha testers can also write to us from their status page on [marscom.app](https://marscom.app).
 
 ---
 
