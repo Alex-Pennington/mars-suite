@@ -90,6 +90,9 @@ else
 fi
 [ "$LIST_ONLY" = 0 ] || [ -z "$RADIO" ] || { echo "build.sh: use --radio-list alone. Nothing was changed" >&2; exit 2; }
 
+TOTAL_STEPS=10
+[ -z "$RADIO" ] || TOTAL_STEPS=11
+
 STEP="starting"
 step() { STEP="$*"; echo "build.sh: == $*"; }
 refuse() { echo "build.sh: refused: $*. Nothing was changed" >&2; exit 2; }
@@ -132,7 +135,7 @@ if [ "$LIST_ONLY" = 1 ]; then
 fi
 
 # ---- 1. checks, then packages -------------------------------------------------------------------
-step "1/10 checking the system"
+step "1/$TOTAL_STEPS checking the system"
 [ "$(id -u)" -ne 0 ] || refuse "run it as your own user, not as root: it installs the core for the user who runs it"
 command -v sudo >/dev/null 2>&1 || refuse "sudo is needed for apt and for /etc/greybeard-ale and /opt/gale"
 command -v apt-get >/dev/null 2>&1 || refuse "this script is for Ubuntu or Debian (apt-get not found)"
@@ -151,7 +154,7 @@ case "$JOBS" in
 esac
 echo "build.sh: ${PRETTY_NAME:-}, $(nproc) cores, ${JOBS} compile jobs, repos in $DIR"
 
-step "1/10 installing packages (sudo apt-get), then checking Node and OpenSSL"
+step "1/$TOTAL_STEPS installing packages (sudo apt-get), then checking Node and OpenSSL"
 mapfile -t PKGS < <(grep -vE '^[[:space:]]*(#|$)' "$HERE/packages.txt")
 sudo apt-get update -qq
 # The radio installer needs pyserial as well; it is added only for --radio, so a plain run installs
@@ -166,7 +169,7 @@ SSL_MAJOR=$(openssl version 2>/dev/null | awk '{split($2, v, "."); print v[1] + 
 [ "${SSL_MAJOR:-0}" -ge 3 ] || { echo "build.sh: OpenSSL 3 is needed for the message core; this box has $(openssl version 2>/dev/null || echo none)" >&2; exit 1; }
 
 # ---- 2. clones at the pins ----------------------------------------------------------------------
-step "2/10 cloning the public repos at their pins"
+step "2/$TOTAL_STEPS cloning the public repos at their pins"
 mkdir -p "$DIR"
 clone_at greybeard-ale-public
 clone_at phoenix_nest_mars
@@ -177,26 +180,26 @@ CORE="$DIR/phoenix_nest_mars/src/appliance-core"
 export PATH="$HOME/.local/bin:$PATH"
 
 # ---- 3. service tables --------------------------------------------------------------------------
-step "3/10 installing the amateur service table (sudo)"
+step "3/$TOTAL_STEPS installing the amateur service table (sudo)"
 sudo install -d -m 755 /etc/greybeard-ale/services
 sudo install -C -m 644 "$ALE/plans/services/amateur.json" /etc/greybeard-ale/services/amateur.json
 
 # ---- 4. the operator screen ---------------------------------------------------------------------
-step "4/10 building gale-web, the operator screen"
+step "4/$TOTAL_STEPS building gale-web, the operator screen"
 ( cd "$ALE/apps/gale-web" && npm ci --no-audit --no-fund --loglevel=error && npm run build >/dev/null )
 sudo install -d -m 755 /opt/gale/web
 sudo cp -r "$ALE/apps/gale-web/dist/." /opt/gale/web/
 
 # ---- 5, 6. the radio programs, gale-tx and the modem --------------------------------------------
-step "5/10 building greybeard-ale-public"
+step "5/$TOTAL_STEPS building greybeard-ale-public"
 cmake -S "$ALE" -B "$ALE/build" -DCMAKE_BUILD_TYPE=Release >/dev/null
 cmake --build "$ALE/build" -j"$JOBS" >/dev/null
 
-step "6/10 installing gale-tx and building the 110A modem"
+step "6/$TOTAL_STEPS installing gale-tx and building the 110A modem"
 M110A_JOBS=$JOBS "$ALE/scripts/install_dev_modem.sh"
 
 # ---- 7. the message core ------------------------------------------------------------------------
-step "7/10 building, testing and installing the message core"
+step "7/$TOTAL_STEPS building, testing and installing the message core"
 # The core's installer builds with an unlimited job count, which runs a small box out of memory.
 # Building first in the same build folder, with the limit, leaves it nothing to compile.
 CORE_BUILD="${XDG_CACHE_HOME:-$HOME/.cache}/phoenix-nest-mars/build"
@@ -205,7 +208,7 @@ cmake --build "$CORE_BUILD" -j"$JOBS" >/dev/null
 "$CORE/packaging/install.sh"
 
 # ---- 8. the core's settings ---------------------------------------------------------------------
-step "8/10 filling in the core's settings"
+step "8/$TOTAL_STEPS filling in the core's settings"
 CONF="$HOME/.config/phoenix-nest-mars/appliance.conf"
 CAPTURES="$DIR/captures"
 mkdir -p "$CAPTURES"
@@ -216,7 +219,7 @@ grep -E '^(captures|tx-cmd|web-port|web-root)[[:space:]]*=' "$CONF" | sed 's/^/b
 
 # ---- 9. pc-ale-2 --------------------------------------------------------------------------------
 if [ "$PCALE" = 1 ]; then
-    step "9/10 building pc-ale-2"
+    step "9/$TOTAL_STEPS building pc-ale-2"
     # Its .ai-rules submodule is private, so only the two public submodules are fetched.
     git -C "$DIR/pc-ale-2" submodule update --init --force greybeard-ale-public phoenix_nest_mars
     for s in build-core build-ale build-host; do
@@ -224,11 +227,11 @@ if [ "$PCALE" = 1 ]; then
         ( cd "$DIR/pc-ale-2" && CMAKE_BUILD_PARALLEL_LEVEL=$JOBS "scripts/$s.sh" >/dev/null )
     done
 else
-    step "9/10 pc-ale-2 skipped (--no-pc-ale)"
+    step "9/$TOTAL_STEPS pc-ale-2 skipped (--no-pc-ale)"
 fi
 
 # ---- 10. start ----------------------------------------------------------------------------------
-step "10/10 starting the core"
+step "10/$TOTAL_STEPS starting the core"
 appliance-core --config "$CONF" --check | sed 's/^/build.sh:   /'
 if systemctl --user show-environment >/dev/null 2>&1; then
     systemctl --user enable --now appliance-core
@@ -240,7 +243,7 @@ fi
 
 # ---- 11. the radio side, only with --radio -------------------------------------------------------
 if [ -n "$RADIO" ]; then
-    step "11 (--radio) setting up the radio side for $RADIO with tools/radio_install.py"
+    step "11/$TOTAL_STEPS setting up the radio side for $RADIO with tools/radio_install.py"
     RC=0
     python3 "$ALE/tools/radio_install.py" --radio "$RADIO" --ptt-line "$PTT_LINE" ${RADIO_ARGS[@]+"${RADIO_ARGS[@]}"} || RC=$?
     case "$RC" in
