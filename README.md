@@ -27,7 +27,7 @@ Use this to build the station software on a Linux PC. It is tested on Ubuntu 24.
 
 1. **Get a PC for it.** Use a spare PC with Ubuntu 24.04, kept for the station.
 2. **Check what you need.** You need about 6 GB of free disk space, an account that can use `sudo`, and an internet connection.
-3. **Open a terminal.**
+3. **Open a terminal.** On Ubuntu, press Ctrl+Alt+T.
 4. **Type this line.** It copies the files. Do not add `--recursive`.
 
        git clone https://github.com/Alex-Pennington/mars-suite.git
@@ -67,6 +67,8 @@ For options, and for what the build puts on your PC, read [install/README.md](in
    - "Software Version"
    - "Operating System"
    - "System Hardware"
+
+   For "Software Version", a build from `install/build.sh` is "Development Branch". Choose it, and write `installed with install/build.sh` in "Additional Context".
 6. **For a failed install, paste this in "Logs/Screenshots".**
    - The `build.sh: FAILED` line, and the lines before it.
    - The output of `grep PRETTY_NAME /etc/os-release`
