@@ -2,7 +2,7 @@
 # Fields: name, clone URL, branch the commit is on, commit. Move a pin only together with a new
 # bare-box run of install/build.sh (docs/install-report.md).
 # The greybeard-ale-public pin is c58a18f, which adds tools/radio_install.py for build.sh --radio.
-# The bare-box run for this pin is not done yet: the coordinator does it after this change.
+# Bare-box run for this pin, 2026-12-17: fresh Ubuntu 24.04.5, 4 cores, 8 GB, plain build.sh exit 0 in 1035 s; --radio ft897d with no radio stopped at the radio step (installer exit 3, nothing changed), core still active.
 greybeard-ale-public  https://github.com/Alex-Pennington/greybeard-ale-public.git  main                 c58a18f89acf68490972aea0551cd65587bd2ab3
 phoenix_nest_mars     https://github.com/Alex-Pennington/phoenix_nest_mars.git     feat/appliance-core  34272b778dda400a533e2097dcfaa9175d6cf8f2
 pc-ale-2              https://github.com/Alex-Pennington/pc-ale-2.git              main                 7c6b847002ef17d536434327c9bae27a5041a2ba
