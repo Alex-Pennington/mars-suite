@@ -39,7 +39,6 @@ One row per document. Paths are relative to `library/`. Cite as `mars-suite/libr
 | AM 5-406 Digital Electronics - Interface and Control  Circuits | am5 | am5/AM 5-406 Digital Electronics - Interface and Control  Circuits.pdf | 35 | a17407ecd50da7f6a83fd2f78155dfe6b98bc4c942ef2ee5abb162ddd53962d4 | uror:PUBLIC_LIBRARY/AM5/AM 5-406 Digital Electronics - Interface and Control  Circuits.pdf | yes |
 | AM 5-503 Basic Soldering | am5 | am5/AM 5-503 Basic Soldering.pdf | 54 | 1c51988e3b78ab60e8af73db1cad073162ee1ee12327d42736be45f7e3a3a1d9 | uror:PUBLIC_LIBRARY/AM5/AM 5-503 Basic Soldering.pdf | yes |
 | AM 5-602 EMP | am5 | am5/AM 5-602 EMP.pdf | 27 | a09707ed72825d71d8db18bbc37f78bfd1c9b64570244619d7082e1f864e6eae | uror:PUBLIC_LIBRARY/AM5/AM 5-602 EMP.pdf | yes |
-| AM 5-610 Understand Solar Matrix Data ver 1  | am5 | am5/AM 5-610 Understand Solar Matrix Data ver 1 .pdf | ? | 00013f3414eff4d45461f04de2632d22c5823c25b7c931111d150755bb9c7fe5 | uror:PUBLIC_LIBRARY/AM5/AM 5-610 Understand Solar Matrix Data ver 1 .pdf | no (no text layer) |
 | ADP 5-0 The Operations Process 2012 | army | army/ADP 5-0 The Operations Process 2012.pdf | 30 | 64cd754656a2d25718b0e4028de41db1546e1467691de329765811ba16dbb405 | uror:PUBLIC_LIBRARY/Army - Multi-Service Field Manuals - Training Manuals - TTP PUBLIC/ADP 5-0 The Operations Process 2012.pdf | yes |
 | ADP 7-0 Training Units Developing Leaders | army | army/ADP 7-0 Training Units Developing Leaders.pdf | 28 | 21a94c6bab1a3fcc99446961902a6e9cc53b3b49680ce7181a30ba79c2a77566 | uror:PUBLIC_LIBRARY/Army - Multi-Service Field Manuals - Training Manuals - TTP PUBLIC/ADP 7-0 Training Units Developing Leaders.pdf | yes |
 | ADRP 7-0 Training Units and Developing Leaders | army | army/ADRP 7-0 Training Units and Developing Leaders.pdf | 40 | e8792c72c9c76b9cebb999cd2e5d0378559e1eaf30d43114e5dafe97bc21e5a5 | uror:PUBLIC_LIBRARY/Army - Multi-Service Field Manuals - Training Manuals - TTP PUBLIC/ADRP 7-0 Training Units and Developing Leaders.pdf | yes |
@@ -77,6 +76,7 @@ One row per document. Paths are relative to `library/`. Cite as `mars-suite/libr
 
 | Original uror path | Reason |
 |---|---|
+| uror:PUBLIC_LIBRARY/AM5/AM 5-610 Understand Solar Matrix Data ver 1 .pdf | not a PDF: a Google Drive viewer web page saved under a .pdf name (sha256 00013f3414ef), so the document is not in it. Removed 2026-12-17 after secret scanning flagged the Drive viewer's own API keys in the page |
 | uror:PUBLIC_LIBRARY/AM5/AM 5-403 Digital Electronics - Waveshaping and Pulse Circuits (1).pdf | exact duplicate (same sha256 1604fedb7dba) of `AM5/AM 5-403 Digital Electronics - Waveshaping and Pulse Circuits.pdf`, which is kept |
 | uror:PUBLIC_LIBRARY/Allied Communicaiotns Publications PUBLIC/ACP131F09.pdf | exact duplicate (same sha256 b85807cbc5f7) of `Allied Communicaiotns Publications PUBLIC/ACP 131 (F) Operating Signals.pdf`, which is kept |
 | uror:PUBLIC_LIBRARY/DHS/OLD/AUXFOG NOV2013.pdf | DHS/OLD: superseded copy, left out per Alex |
@@ -95,5 +95,4 @@ Category folders were renamed from the share folders: `Allied Communicaiotns Pub
 
 | Path | Reason |
 |---|---|
-| am5/AM 5-610 Understand Solar Matrix Data ver 1 .pdf | no text layer (scanned), no OCR |
 | army/MGRS_Final_Guidance.doc | no text copy: no converter (catdoc, antiword, libreoffice) installed |
