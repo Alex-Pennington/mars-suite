@@ -4,9 +4,10 @@ This builds MARSCOM APP's station software from its public repos and starts the 
 the operator screen. It is tested on Ubuntu 24.04, where it took 14 to 18 minutes on a 4-core box
 with 8 GB of memory, most of it compiling. Other Ubuntu and Debian releases are not tested yet.
 
-**It does not set up a radio yet.** The box will run the operator screen and the message core, but
-it cannot transmit. The radio side has no public installer for a member's station yet. To join the
-alpha with a radio, sign up at [marscom.app](https://marscom.app) instead.
+**A plain run does not set up a radio.** The box will run the operator screen and the message core,
+but it cannot transmit. To add the radio side, run it with `--radio` (see "Setting up a radio"
+below). That step is new: it has not been run on a real radio yet. To join the alpha with a radio the
+tested way, sign up at [marscom.app](https://marscom.app) instead.
 
 ## What you need
 
@@ -74,6 +75,38 @@ It also installs the packages in `packages.txt` with apt.
 - `--jobs N`: compile N files at once. The default is your cores, but never more than one per 2 GB of
   memory, so a small box does not run out of memory.
 - `--no-pc-ale`: skip PC-ALE 2.0, the ALE terminal.
+- `--radio MODEL`, `--ptt-line rts|dtr`, `--radio-list`, and `--` with flags after it: the radio
+  side. See the next section.
+
+## Setting up a radio
+
+Add `--radio` to set up the radio side after the core is running. A plain run without it is
+unchanged.
+
+    bash mars-suite/install/build.sh --radio-list
+    bash mars-suite/install/build.sh --radio ft897d --ptt-line rts
+
+- `--radio-list` fetches the pinned greybeard-ale-public, prints the models its radio installer
+  offers (and whether each can transmit), and stops. It installs nothing and needs no `sudo`.
+- `--radio MODEL` runs that installer (`tools/radio_install.py`, described in greybeard-ale-public
+  `docs/radio-install.md`) as step 11. It sets up gale-rx, and gale-key for a radio that transmits.
+  It also installs the `python3-serial` package. It keys nothing, starts no service and writes no
+  step marker. The services start at the next plug-in of the radio's USB cable or the next boot.
+  Keep the radio on a dummy load.
+- `--ptt-line rts` or `dtr` is required with `--radio`. There is no default. Without it, or with
+  `--ptt-line` and no `--radio`, build.sh refuses before it changes anything (exit 2).
+- Everything after a lone `--` goes to the radio installer as it is, for example
+  `-- --cat-port /dev/serial/by-id/LINK --audio-card CARD`. The installer finds the ports and the
+  sound card itself when there is only one choice.
+- The amateur service table still comes from step 3. The radio installer does not write it.
+- If the radio step fails, build.sh prints what the installer's exit code means (0 ready, 1 failed
+  part way, 2 refused, 3 not found) and exits 1. The core and the screen stay installed. Fix the
+  cause and run the same line again.
+- The last lines then name the next step: the first step on the operator screen, as
+  greybeard-ale-public `docs/gale-tx.md` says.
+
+Not yet run on a real radio. The pin moved to the commit that has this installer, and the bare-box
+run for it is still to be done. The installer's own tests use a fake root and a fake serial port.
 
 ## Which versions it builds
 
