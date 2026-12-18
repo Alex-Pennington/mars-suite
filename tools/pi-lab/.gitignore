@@ -1,0 +1,8 @@
+/local/
+*.json
+*.jsonl
+*.img*
+*.iso
+*.xz
+*.log
+**/__pycache__/
