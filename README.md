@@ -93,8 +93,10 @@ For options, and for what the build puts on your PC, read [install/README.md](in
 | Repository | What it is |
 |------------|------------|
 | [**mars-suite**](https://github.com/Alex-Pennington/mars-suite) | This page. The index, and the one place for issues. Releases will be published here. |
-| [**greybeard-ale-public**](https://github.com/Alex-Pennington/greybeard-ale-public) | The station: ALE scan and link, 110A/110D modems, Codec2 voice, the operator kiosk, deploy tools. |
-| [**phoenix_nest_mars**](https://github.com/Alex-Pennington/phoenix_nest_mars) | The station's message core: message store, precedence queue, retries and acks. Current work is on branch [`feat/appliance-core`](https://github.com/Alex-Pennington/phoenix_nest_mars/tree/feat/appliance-core). |
+| [**mARScom**](https://github.com/Alex-Pennington/mARScom) | The appliance index: tested releases, evidence and the child repositories below. |
+| [mARScom-modem](https://github.com/Alex-Pennington/mARScom-modem) · [mARScom-link](https://github.com/Alex-Pennington/mARScom-link) · [mARScom-station](https://github.com/Alex-Pennington/mARScom-station) | The station: modems and DSP; ALE, LQA and STANAG 5066; radio drivers, scanner, scheduling and transmit interlocks. |
+| [mARScom-network](https://github.com/Alex-Pennington/mARScom-network) · [mARScom-apps](https://github.com/Alex-Pennington/mARScom-apps) | The message core: routing, queue, precedence, retries and receipts; sessions, ACP, files, BBS, forms, voice and the API host. |
+| [mARScom-web](https://github.com/Alex-Pennington/mARScom-web) | The operator terminal and browser client. |
 | [**gale-web-tutorials**](https://github.com/Alex-Pennington/gale-web-tutorials) | Operator tutorials for the station kiosk. |
 | [**phoenix-wwv**](https://github.com/Alex-Pennington/phoenix-wwv) | WWV/WWVH time-signal detection, used for station timing. |
 | [**openALE**](https://github.com/Alex-Pennington/openALE) | Fork of [dl3hc/openALE](https://github.com/dl3hc/openALE), used by the station for ALE receive. openALE began as a fork of PC-ALE (below). |
@@ -108,7 +110,9 @@ For options, and for what the build puts on your PC, read [install/README.md](in
 These repositories are where the work started. They are kept for history; current development is in the repositories above.
 
 - [PC-ALE](https://github.com/Alex-Pennington/PC-ALE) — clean-room ALE (MIL-STD-188-141B) and FS-1052 ARQ, December 2025. The origin of openALE.
-- [pennington_m110a_demod](https://github.com/Alex-Pennington/pennington_m110a_demod) — the MIL-STD-188-110A modem. Frozen; the modem now lives in greybeard-ale.
+- [greybeard-ale-public](https://github.com/Alex-Pennington/greybeard-ale-public) — the station. Archived; its code moved to the mARScom repositories.
+- [phoenix_nest_mars](https://github.com/Alex-Pennington/phoenix_nest_mars) — the message core. Archived; its code moved to the mARScom repositories.
+- [pennington_m110a_demod](https://github.com/Alex-Pennington/pennington_m110a_demod) — the MIL-STD-188-110A modem. Frozen; the modem now lives in [mARScom-modem](https://github.com/Alex-Pennington/mARScom-modem).
 
 ---
 
